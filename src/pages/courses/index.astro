@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const courses = (await getCollection('courses'))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+<Base title="Courses" description="Video courses that walk you through building projects from scratch.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Courses</h1>
+      <p class="lede">
+        Video versions of the tutorials, with the wiring mistakes edited out and
+        the explanations edited in. The kind of thing you can put on a second
+        monitor while you actually build the thing.
+      </p>
+    </header>
+
+    <div class="courses">
+      {courses.map((c) => (
+        <article class="course">
+          <div class="thumb">
+            <div class="play">&#9658;</div>
+            <p class="thumb-meta">{c.data.lessons} lessons &middot; {c.data.hours}h</p>
+          </div>
+          <div class="info">
+            <h2>{c.data.title}</h2>
+            <p>{c.data.summary}</p>
+            <div class="course-meta">
+              <span class="muted">{c.data.lessons} video lessons</span>
+              <span class="muted">~{c.data.hours} hours</span>
+              <span class="price">{c.data.price}</span>
+            </div>
+            <a class="btn" href={c.data.buyUrl}>Enroll &mdash; {c.data.price}</a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+  <style>
+    .page-head { padding: 2rem 0 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+    .lede { font-size: 1.1rem; max-width: 640px; color: var(--fg); }
+    .courses { display: grid; gap: 2rem; }
+    .course {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    @media (max-width: 720px) { .course { grid-template-columns: 1fr; } }
+    .thumb {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.5rem;
+      position: relative;
+    }
+    .play {
+      font-size: 3rem;
+      color: #ffffff;
+      width: 70px;
+      height: 70px;
+      border: 2px solid #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-left: 6px;
+    }
+    .thumb-meta { color: #cbd5e1; font-size: 0.85rem; margin: 0; }
+    .info { padding: 1.5rem; }
+    .info h2 { margin: 0 0 0.5rem; }
+    .info p { color: var(--muted); margin: 0 0 1rem; }
+    .course-meta { display: flex; gap: 1rem; align-items: baseline; flex-wrap: wrap; margin-bottom: 1rem; }
+    .price { color: var(--accent); font-weight: 700; font-size: 1.2rem; }
+  </style>
+</Base>

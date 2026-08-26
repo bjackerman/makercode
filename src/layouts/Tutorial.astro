@@ -1,0 +1,221 @@
+---
+import Base from './Base.astro';
+interface Props {
+  title: string;
+  description?: string;
+  pubDate?: Date;
+  updated?: Date;
+  platform?: string;
+  difficulty?: string;
+  time?: string;
+  tags?: string[];
+  languages?: string[];
+}
+const { title, description, pubDate, updated, platform, difficulty, time, tags = [], languages = [] } = Astro.props;
+const fmt = (d?: Date) =>
+  d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : null;
+const langLabels = {
+  arduino: 'Arduino C',
+  esp32: 'ESP32 Arduino',
+  micropython: 'MicroPython',
+  circuitpython: 'CircuitPython',
+  python: 'Python',
+  platformio: 'PlatformIO',
+  generic: 'No code',
+};
+---
+<Base title={title} description={description} type="article">
+  <article class="wrap tutorial">
+    <header class="tut-head">
+      <div class="meta">
+        {platform && <span class="chip chip-platform">{platform}</span>}
+        {difficulty && <span class="chip">{difficulty}</span>}
+        {time && <span class="chip">{time}</span>}
+      </div>
+      <h1>{title}</h1>
+      {description && <p class="lede">{description}</p>}
+      {languages.length > 0 && (
+        <div class="lang-chips" data-tutorial-langs={languages.join(',')}>
+          <span class="muted small">Code available for:</span>
+          {languages.map((l) => (
+            <span class="chip chip-lang">{langLabels[l] || l}</span>
+          ))}
+        </div>
+      )}
+      <div class="dates">
+        {pubDate && <span>Published {fmt(pubDate)}</span>}
+        {updated && <span>Updated {fmt(updated)}</span>}
+      </div>
+    </header>
+    <div class="prose">
+      <slot />
+    </div>
+    {tags.length > 0 && (
+      <footer class="tut-foot">
+        <span class="muted">Tags:</span>
+        {tags.map((t) => (
+          <a class="tag" href={`/tags/${t}`}>#{t}</a>
+        ))}
+      </footer>
+    )}
+  </article>
+  <style>
+    .tutorial { padding-top: 1rem; padding-bottom: 3rem; }
+    .tut-head { border-bottom: 1px solid var(--border); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+    .tut-head .meta { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+    .chip {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      font-size: 0.8rem;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .chip-platform { color: var(--accent); border-color: var(--accent); }
+    .chip-lang { font-size: 0.75rem; }
+    .lang-chips { display: flex; gap: 0.4rem; align-items: center; margin-top: 0.5rem; flex-wrap: wrap; }
+    .lede { font-size: 1.1rem; color: var(--muted); margin-top: 0.5rem; }
+    .dates { font-size: 0.85rem; color: var(--muted); margin-top: 0.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .prose { max-width: 720px; }
+    .tut-foot { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--border); display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
+    .tag { color: var(--muted); font-family: var(--mono); font-size: 0.85rem; }
+    .tag:hover { color: var(--accent); }
+
+    /* Code tabs: client-side JS groups adjacent <pre> blocks */
+    .code-tabs {
+      margin: 1.25rem 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .code-tabs .tab-list {
+      display: flex;
+      flex-wrap: wrap;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+    .code-tabs .tab-btn {
+      background: transparent;
+      border: 0;
+      border-right: 1px solid var(--border);
+      padding: 0.5rem 0.9rem;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .code-tabs .tab-btn:hover { color: var(--fg); }
+    .code-tabs .tab-btn.active {
+      background: var(--code-bg);
+      color: var(--code-fg);
+      border-bottom: 2px solid var(--accent);
+    }
+    .code-tabs .tab-panel { display: none; }
+    .code-tabs .tab-panel.active { display: block; }
+    .code-tabs .tab-panel pre {
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+    }
+  </style>
+  <script>
+    // Group consecutive <pre> elements whose <code> class starts with
+    // "language-" into a tabbed code block. The first language becomes
+    // the active tab. No build step, no markdown tricks.
+    (function () {
+      function groupCodeBlocks() {
+        const pros = document.querySelectorAll('.tutorial .prose');
+        pros.forEach((prose) => {
+          const blocks = Array.from(prose.children);
+          let i = 0;
+          while (i < blocks.length) {
+            const block = blocks[i];
+            if (block.tagName !== 'PRE') { i++; continue; }
+            // Collect consecutive <pre> siblings (separated by whitespace text nodes)
+            const group = [block];
+            let j = i + 1;
+            while (j < blocks.length) {
+              const next = blocks[j];
+              if (next.tagName === 'PRE') { group.push(next); j++; continue; }
+              if (next.nodeType === 3 && !next.textContent.trim()) { j++; continue; }
+              break;
+            }
+            if (group.length >= 2) {
+              wrapAsTabs(group);
+              i = j;
+            } else {
+              i++;
+            }
+          }
+        });
+      }
+      function langLabel(codeClass) {
+        const m = (codeClass || '').match(/language-(\S+)/);
+        if (!m) return 'code';
+        const map = {
+          arduino: 'Arduino',
+          cpp: 'C/C++',
+          c: 'C',
+          micropython: 'MicroPython',
+          python: 'Python',
+          py: 'Python',
+          bash: 'Bash',
+          shell: 'Shell',
+          sh: 'Shell',
+          text: 'Text',
+        };
+        return map[m[1]] || m[1];
+      }
+      function wrapAsTabs(group) {
+        const tabsId = 'tabs-' + Math.random().toString(36).slice(2, 8);
+        const container = document.createElement('div');
+        container.className = 'code-tabs';
+        container.setAttribute('data-tabs-id', tabsId);
+        const tabList = document.createElement('div');
+        tabList.className = 'tab-list';
+        tabList.setAttribute('role', 'tablist');
+        const panels = [];
+        group.forEach((pre, idx) => {
+          const code = pre.querySelector('code');
+          const label = langLabel(code ? code.className : '');
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'tab-btn' + (idx === 0 ? ' active' : '');
+          btn.textContent = label;
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('data-tab', tabsId + '-' + idx);
+          btn.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+          tabList.appendChild(btn);
+          const panel = document.createElement('div');
+          panel.className = 'tab-panel' + (idx === 0 ? ' active' : '');
+          panel.id = tabsId + '-' + idx;
+          panel.appendChild(pre);
+          panels.push(panel);
+        });
+        container.appendChild(tabList);
+        panels.forEach((p) => container.appendChild(p));
+        group[0].parentNode.insertBefore(container, group[0]);
+        // Click handlers
+        tabList.addEventListener('click', (e) => {
+          const btn = e.target.closest('.tab-btn');
+          if (!btn) return;
+          const tabId = btn.getAttribute('data-tab');
+          container.querySelectorAll('.tab-btn').forEach((b) => {
+            const active = b.getAttribute('data-tab') === tabId;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          container.querySelectorAll('.tab-panel').forEach((p) => {
+            p.classList.toggle('active', p.id === tabId);
+          });
+        });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', groupCodeBlocks);
+      } else {
+        groupCodeBlocks();
+      }
+    })();
+  </script>
+</Base>

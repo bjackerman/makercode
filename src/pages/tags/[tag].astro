@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const tutorials = await getCollection('tutorials', ({ data }) => !data.draft);
+  const allTags = new Set<string>();
+  tutorials.forEach((t) => t.data.tags.forEach((tag) => allTags.add(tag)));
+  return Array.from(allTags).map((tag) => ({ params: { tag } }));
+}
+
+const { tag } = Astro.params;
+const tutorials = (await getCollection('tutorials', ({ data }) => data.tags.includes(tag!) && !data.draft))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+<Base title={`#${tag}`} description={`Tutorials tagged ${tag}.`}>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">Tag</p>
+      <h1>#{tag}</h1>
+      <p class="muted">{tutorials.length} tutorial{tutorials.length === 1 ? '' : 's'}</p>
+    </header>
+    <div class="grid">
+      {tutorials.map((t) => (
+        <article class="card">
+          <div class="meta">
+            <span class="platform">{t.data.platform}</span>
+            <span>{t.data.difficulty}</span>
+            <span>{t.data.time}</span>
+          </div>
+          <h3><a href={`/tutorials/${t.id.replace(/\.md$/, "")}`}>{t.data.title}</a></h3>
+          <p>{t.data.description}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+  <style>
+    .page-head { padding: 2rem 0 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
+    .kicker { color: var(--accent); font-family: var(--mono); margin: 0 0 0.25rem; font-size: 0.85rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem; }
+    .card .meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.5rem; display: flex; gap: 0.5rem; }
+    .card .meta .platform { color: var(--accent); }
+    .card h3 { margin: 0 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
+    .card h3 a { color: var(--fg); }
+    .card h3 a:hover { color: var(--accent-strong); text-decoration: none; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  </style>
+</Base>

@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="About" description="Who writes these tutorials and why.">
+  <div class="wrap">
+    <article class="prose">
+      <h1>About</h1>
+      <p>
+        I am Brian. I build electronics projects with ESP32, Arduino, Raspberry
+        Pi, and Pico. I write these tutorials because I got tired of finding
+        wiring diagrams that almost worked, then debugging the project I was
+        supposed to be debugging.
+      </p>
+      <p>
+        The tutorials here are the ones I wish I had found when I started. They
+        explain the why, not just the how. They include the parts that broke
+        and the part where I sat there for an hour because the baud rate was
+        wrong.
+      </p>
+
+      <h2>What you will find here</h2>
+      <ul>
+        <li>Short tutorials (15-45 minutes) for one specific project or sensor.</li>
+        <li>Longer books that bundle tutorials into a single learning path.</li>
+        <li>Video courses for the projects people ask me about the most.</li>
+      </ul>
+
+      <h2>What you will not find here</h2>
+      <ul>
+        <li>Affiliate links padded into every paragraph.</li>
+        <li>AI slop like "revolutionary" or "next-generation."</li>
+        <li>Wiring diagrams I have not personally built and tested.</li>
+        <li>A newsletter signup modal that appears before you can scroll.</li>
+      </ul>
+
+      <h2>Tools I actually use</h2>
+      <p>
+        Hardware side: ESP32 dev boards (e.g. the ESP32-DevKitC and the WROOM
+        modules), Arduino Uno and Nano, Raspberry Pi 4 and 5, Pico W with
+        MicroPython. A Fluke multimeter that I bought used. A soldering iron
+        that is older than some of my coworkers.
+      </p>
+      <p>
+        Software side: Arduino IDE for the simple stuff, PlatformIO when the
+        project gets past about 200 lines, Thonny for Pico + MicroPython, and
+        plain old SSH into the Raspberry Pi when I need to actually run
+        something for a while.
+      </p>
+
+      <h2>Get in touch</h2>
+      <p>
+        Found a bug in a tutorial? Send me the steps you tried and where you
+        got stuck. Same goes for ideas for the next one.
+      </p>
+      <p>
+        If a book or course is what you need instead, <a href="/books">those
+        are here</a>. They are not required to follow the tutorials. The
+        tutorials are free and will stay free.
+      </p>
+    </article>
+  </div>
+  <style>
+    .prose { max-width: 720px; padding: 2rem 0; }
+  </style>
+</Base>

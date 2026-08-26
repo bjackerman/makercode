@@ -1,0 +1,25 @@
+{
+  "name": "ctrlaltbrian-astro",
+  "version": "1.0.0",
+  "description": "Tutorials site for ESP32, Arduino, Raspberry Pi, and Pico",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "npm run audit && astro build",
+    "preview": "astro preview",
+    "audit": "node scripts/audit.mjs",
+    "audit:fix": "node scripts/audit-fix.mjs",
+    "new-tutorial": "node scripts/new-tutorial.mjs",
+    "astro": "astro"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@astrojs/mdx": "^4.3.14",
+    "@astrojs/sitemap": "^3.7.3",
+    "astro": "^5.18.2",
+    "sharp": "^0.35.3"
+  }
+}

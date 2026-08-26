@@ -1,0 +1,88 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const platforms = [
+  { slug: 'esp32', name: 'ESP32', desc: 'The microcontroller that ate the hobby. Wi-Fi, BLE, dual cores, plenty of GPIO.', tagline: 'Wi-Fi, BLE, dual cores.' },
+  { slug: 'arduino', name: 'Arduino', desc: 'The classic. Cheap, simple, and still the right call when you just need a chip to read a sensor.', tagline: 'The classic.' },
+  { slug: 'raspberry-pi', name: 'Raspberry Pi', desc: 'A full Linux box with GPIO. Good for dashboards, MQTT brokers, and vision projects.', tagline: 'Linux box with GPIO.' },
+  { slug: 'pico', name: 'Pico / RP2040', desc: 'Cheap, fast, surprisingly fun once you wrap your head around PIO. MicroPython or C.', tagline: 'Cheap, fast, MicroPython-friendly.' },
+];
+
+export async function getStaticPaths() {
+  return [
+    { params: { platform: 'esp32' }, props: { name: 'ESP32' } },
+    { params: { platform: 'arduino' }, props: { name: 'Arduino' } },
+    { params: { platform: 'raspberry-pi' }, props: { name: 'Raspberry Pi' } },
+    { params: { platform: 'pico' }, props: { name: 'Pico / RP2040' } },
+  ];
+}
+
+const { platform } = Astro.params;
+const { name } = Astro.props;
+const meta = platforms.find((p) => p.slug === platform)!;
+const tutorials = (await getCollection('tutorials', ({ data }) => data.platform === platform && !data.draft))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+<Base title={`${name} tutorials`} description={meta.desc}>
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">Platform</p>
+      <h1>{name}</h1>
+      <p class="lede">{meta.desc}</p>
+      <p class="muted">{tutorials.length} tutorials</p>
+    </header>
+
+    {tutorials.length === 0 ? (
+      <p class="muted">No tutorials yet for this platform. Check back soon.</p>
+    ) : (
+      <div class="grid">
+        {tutorials.map((t) => (
+          <article class="card">
+            <div class="meta">
+              <span>{t.data.difficulty}</span>
+              <span>{t.data.time}</span>
+            </div>
+            <h3><a href={`/tutorials/${t.id.replace(/\.md$/, "")}`}>{t.data.title}</a></h3>
+            <p>{t.data.description}</p>
+            <div class="footer">
+              {t.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+            </div>
+          </article>
+        ))}
+      </div>
+    )}
+  </div>
+  <style>
+    .page-head { padding: 2rem 0 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
+    .kicker { color: var(--accent); font-family: var(--mono); margin: 0 0 0.25rem; font-size: 0.85rem; }
+    .lede { font-size: 1.1rem; color: var(--muted); max-width: 640px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 120ms, transform 120ms;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card .meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+      display: flex;
+      gap: 0.5rem;
+    }
+    .card h3 { margin: 0 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
+    .card h3 a { color: var(--fg); }
+    .card h3 a:hover { color: var(--accent-strong); text-decoration: none; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin: 0 0 1rem; flex: 1; }
+    .card .footer { font-size: 0.8rem; color: var(--muted); }
+  </style>
+</Base>

@@ -1,0 +1,186 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const books = (await getCollection('books'))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+
+const allTutorials = await getCollection('tutorials', ({ data }) => !data.draft);
+
+function chaptersForBook(book: typeof books[number]) {
+  // Explicit chapter IDs (rare, overrides track discovery)
+  if (book.data.chapters.length > 0) {
+    return book.data.chapters
+      .map((id) => allTutorials.find((t) => t.id === id))
+      .filter((t): t is NonNullable<typeof t> => Boolean(t))
+      .map((t) => ({ id: t.id.replace(/\.md$/, ''), title: t.data.title, time: t.data.time, platform: t.data.platform }));
+  }
+  // Track-based discovery: collect all tutorials matching any (platform, track)
+  const matches = allTutorials.filter((t) =>
+    book.data.tracks.some(
+      (tr) => tr.platform === t.data.platform && tr.track === t.data.track
+    )
+  );
+  // Sort by seriesOrder if present, then by pubDate
+  matches.sort((a, b) => {
+    const ao = a.data.seriesOrder ?? 999;
+    const bo = b.data.seriesOrder ?? 999;
+    if (ao !== bo) return ao - bo;
+    return a.data.pubDate.getTime() - b.data.pubDate.getTime();
+  });
+  return matches.map((t) => ({
+      id: t.id.replace(/\.md$/, ''),
+      title: t.data.title,
+      time: t.data.time,
+      platform: t.data.platform,
+    }));
+}
+
+function statusLabel(status: string, chapterCount: number) {
+  if (status === 'published') return 'Available now';
+  if (status === 'ready') return 'Ready to publish';
+  if (status === 'wip') return `In progress (${chapterCount} chapter${chapterCount === 1 ? '' : 's'})`;
+  return 'Stub';
+}
+---
+<Base title="Books" description="Long-form ebooks that bundle my tutorials into a single path you can read cover to cover.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Books</h1>
+      <p class="lede">
+        The tutorials are free. The books are the same content reorganized into
+        a path that actually makes sense if you read it in order, plus the parts
+        that only make sense once you have read the ones before them.
+      </p>
+      <p class="muted">
+        (e.g. you do not need to wire up a DHT22 three different ways across three
+        different tutorials, you need to wire it up once and understand why the
+        other two ways exist.)
+      </p>
+    </header>
+
+    <div class="books">
+      {books.map((book) => {
+        const chapters = chaptersForBook(book);
+        const minChapters = 5;
+        const ready = chapters.length >= minChapters && book.data.status !== 'stub';
+        const statusText = statusLabel(book.data.status, chapters.length);
+        return (
+          <article class="book">
+            <div class="cover">
+              <div class="cover-inner">
+                <p class="cover-kicker">ctrlaltbrian</p>
+                <h2>{book.data.title}</h2>
+                <p class="cover-sub">{book.data.subtitle}</p>
+              </div>
+            </div>
+            <div class="details">
+              <div class="status-row">
+                <span class={`status status-${book.data.status}`}>{statusText}</span>
+                <span class="muted small">{chapters.length} chapter{chapters.length === 1 ? '' : 's'} ready</span>
+              </div>
+              <h3>{book.data.title}</h3>
+              <p class="muted">{book.data.subtitle}</p>
+              <p><strong>{book.data.price}</strong> &middot; target: {minChapters}+ chapters to ship</p>
+              {chapters.length > 0 && (
+                <details>
+                  <summary>Table of contents ({chapters.length})</summary>
+                  <ol class="toc">
+                    {chapters.map((c, i) => (
+                      <li>
+                        <span class="num">{String(i + 1).padStart(2, '0')}</span>
+                        <a href={`/tutorials/${c.id}`}>{c.title}</a>
+                        <span class="muted">{c.time} &middot; {c.platform}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </details>
+              )}
+              {ready ? (
+                <a class="btn" href={book.data.buyUrl}>Buy the book &mdash; {book.data.price}</a>
+              ) : (
+                <button class="btn btn-disabled" disabled>
+                  Not ready yet ({chapters.length} of {minChapters}+ chapters)
+                </button>
+              )}
+              <p class="muted small">
+                Buy URL placeholder. Drop your Gumroad or Lemon Squeezy link in the book's
+                frontmatter when you are ready.
+              </p>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </div>
+  <style>
+    .page-head { padding: 2rem 0 1.5rem; border-bottom: 1px solid var(--border); margin-bottom: 2rem; }
+    .lede { font-size: 1.1rem; max-width: 640px; color: var(--fg); }
+    .books { display: grid; gap: 2.5rem; }
+    .book {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    @media (max-width: 640px) {
+      .book { grid-template-columns: 1fr; }
+    }
+    .cover {
+      background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      aspect-ratio: 2 / 3;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    }
+    .cover-kicker { color: #93c5fd; font-family: var(--mono); font-size: 0.7rem; margin: 0; letter-spacing: 0.05em; text-transform: uppercase; }
+    .cover h2 { color: #ffffff; margin: 0.4rem 0 0.4rem; font-size: 1.3rem; line-height: 1.15; }
+    .cover-sub { color: #cbd5e1; font-size: 0.85rem; margin: 0; }
+    .details h3 { margin: 0.25rem 0 0.25rem; font-size: 1.3rem; }
+    .details p { margin: 0.5rem 0; }
+    .details summary { cursor: pointer; color: var(--accent); padding: 0.5rem 0; }
+    .toc { list-style: none; padding-left: 0; }
+    .toc li {
+      display: grid;
+      grid-template-columns: 2.5rem 1fr auto;
+      gap: 0.5rem;
+      padding: 0.4rem 0;
+      border-bottom: 1px dashed var(--border);
+      align-items: baseline;
+    }
+    .toc .num { color: var(--muted); font-family: var(--mono); font-size: 0.85rem; }
+    .toc .muted { font-size: 0.8rem; }
+    .small { font-size: 0.85rem; }
+    .status-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+    .status {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .status-stub { background: var(--surface-2); color: var(--muted); }
+    .status-wip { background: #fef3c7; color: #92400e; }
+    .status-ready { background: #d1fae5; color: #065f46; }
+    .status-published { background: #d1fae5; color: #065f46; }
+    .btn-disabled {
+      background: var(--surface-2);
+      color: var(--muted);
+      cursor: not-allowed;
+      border: 1px solid var(--border);
+    }
+    .btn-disabled:hover { background: var(--surface-2); }
+  </style>
+</Base>

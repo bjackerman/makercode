@@ -1,0 +1,130 @@
+---
+import { getCollection } from 'astro:content';
+const tutorials = (await getCollection('tutorials', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+---
+<style>
+  .hero {
+    padding: 4rem 0 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .hero h1 {
+    font-size: 3rem;
+    margin: 0 0 1rem;
+    line-height: 1.05;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero p {
+    font-size: 1.2rem;
+    color: var(--muted);
+    max-width: 640px;
+    margin: 0 0 1.5rem;
+  }
+  .hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+  .platforms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  .platform-card {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.25rem;
+    border-radius: var(--radius);
+    color: var(--fg);
+    transition: border-color 120ms;
+  }
+  .platform-card:hover { border-color: var(--accent); text-decoration: none; }
+  .platform-card h3 { margin: 0 0 0.25rem; color: var(--accent); }
+  .platform-card p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+  .latest-head {
+    margin-top: 2.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .latest-head h2 { margin: 0; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.1rem;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 120ms, transform 120ms;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .card .meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.5rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .card .meta .platform { color: var(--accent); }
+  .card h3 { margin: 0 0 0.5rem; font-size: 1.15rem; line-height: 1.3; }
+  .card h3 a { color: var(--fg); }
+  .card h3 a:hover { color: var(--accent-strong); text-decoration: none; }
+  .card p { color: var(--muted); font-size: 0.95rem; margin: 0 0 1rem; flex: 1; }
+  .card .footer { font-size: 0.8rem; color: var(--muted); }
+</style>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Make it. <span class="accent">Wire it.</span> Ship it.</h1>
+    <p>
+      Hands-on tutorials for ESP32, Arduino, Raspberry Pi, and Pico.
+      The kind where you finish with a working project, not a pile of
+      half-wired parts and a vague sense of guilt.
+    </p>
+    <div class="hero-actions">
+      <a href="/tutorials" class="btn">Browse all tutorials</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="platforms">
+    <a class="platform-card" href="/platforms/esp32">
+      <h3>ESP32</h3>
+      <p>Wi-Fi, BLE, dual cores. The microcontroller that ate the hobby.</p>
+    </a>
+    <a class="platform-card" href="/platforms/arduino">
+      <h3>Arduino</h3>
+      <p>The classic. Still the right call when you just need a chip to read a sensor.</p>
+    </a>
+    <a class="platform-card" href="/platforms/raspberry-pi">
+      <h3>Raspberry Pi</h3>
+      <p>When you want a full Linux box with GPIO. Good for dashboards, MQTT, vision.</p>
+    </a>
+    <a class="platform-card" href="/platforms/pico">
+      <h3>Pico / RP2040</h3>
+      <p>The cheap one. MicroPython or C. PIO is genuinely fun once you stop fighting it.</p>
+    </a>
+  </div>
+
+  <div class="latest-head">
+    <h2>Latest tutorials</h2>
+  </div>
+  <div class="grid">
+    {tutorials.slice(0, 9).map((t) => (
+      <article class="card">
+        <div class="meta">
+          <span class="platform">{t.data.platform}</span>
+          <span>{t.data.difficulty}</span>
+          <span>{t.data.time}</span>
+        </div>
+        <h3><a href={`/tutorials/${t.id.replace(/\.md$/, "")}`}>{t.data.title}</a></h3>
+        <p>{t.data.description}</p>
+        <div class="footer">
+          {t.data.pubDate.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <div style="margin-top: 2rem;">
+    <a href="/tutorials" class="btn btn-ghost">See all {tutorials.length} tutorials &rarr;</a>
+  </div>
+</div>

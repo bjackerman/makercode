@@ -1,0 +1,257 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const tutorials = await getCollection('tutorials', ({ data }) => !data.draft);
+const books = await getCollection('books');
+
+// Status thresholds: a track is "ready" when it has 3+ tutorials. A book is
+// "ready to ship" when 5+ anchor chapters exist.
+const TRACK_MIN_FOR_READY = 3;
+const BOOK_MIN_FOR_SHIP = 5;
+
+const tracks = [
+  'foundations', 'sensors', 'outputs', 'connectivity', 'power', 'projects', 'tools',
+];
+
+// Count tutorials per (platform, track)
+const counts: Record<string, number> = {};
+for (const t of tutorials) {
+  const key = `${t.data.platform}/${t.data.track}`;
+  counts[key] = (counts[key] || 0) + 1;
+}
+
+function trackColor(count: number) {
+  if (count >= 5) return 'track-5';
+  if (count >= 3) return 'track-3';
+  if (count >= 1) return 'track-1';
+  return 'track-0';
+}
+
+function trackPercent(count: number) {
+  // 5 tutorials = 100% of "track is mature enough to bundle"
+  return Math.min(100, Math.round((count / 5) * 100));
+}
+
+const PLATFORMS = [
+  { id: 'esp32', name: 'ESP32' },
+  { id: 'arduino', name: 'Arduino' },
+  { id: 'raspberry-pi', name: 'Raspberry Pi' },
+  { id: 'pico', name: 'Pico' },
+];
+
+function bookStatus(book: typeof books[number]) {
+  // count chapters from tracks
+  const matches = tutorials.filter((t) =>
+    book.data.tracks.some(
+      (tr) => tr.platform === t.data.platform && tr.track === t.data.track
+    )
+  );
+  const count = matches.length;
+  if (book.data.status === 'published') return { label: 'Published', count, ready: true, color: 'ok' };
+  if (count >= BOOK_MIN_FOR_SHIP) return { label: 'Ready to ship', count, ready: true, color: 'ok' };
+  if (count > 0) return { label: `${count}/${BOOK_MIN_FOR_SHIP} chapters`, count, ready: false, color: 'wip' };
+  return { label: 'Stub', count, ready: false, color: 'stub' };
+}
+---
+<Base title="Writing queue" description="What is done, what is next, what is missing. The plan in progress.">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Writing queue</h1>
+      <p class="lede">
+        What is shipped and what is still on the list. Updated automatically from
+        the tutorial catalog. The full plan is at
+        <code>~/.hermes/plans/2026-08-26_120000-ctrlaltbrian-tutorials-site.md</code>.
+      </p>
+    </header>
+
+    <section class="status-row">
+      <div class="big-stat">
+        <span class="big-num">{tutorials.length}</span>
+        <span class="big-label">tutorials live</span>
+      </div>
+      <div class="big-stat">
+        <span class="big-num">{books.length}</span>
+        <span class="big-label">books on the shelf</span>
+      </div>
+      <div class="big-stat">
+        <span class="big-num">{books.filter((b) => bookStatus(b).ready).length}</span>
+        <span class="big-label">books ready to ship</span>
+      </div>
+    </section>
+
+    <h2>Tracks</h2>
+    <p class="muted">Tracks are the natural unit of bundling. A track turns "mature" at 3+ tutorials and is "complete" at 5+.</p>
+
+    <div class="track-grid">
+      {PLATFORMS.map((p) => (
+        <div class="track-platform">
+          <h3>{p.name}</h3>
+          <div class="tracks">
+            {tracks.map((tr) => {
+              const c = counts[`${p.id}/${tr}`] || 0;
+              const pct = trackPercent(c);
+              return (
+                <a class={`track-row ${trackColor(c)}`} href={`/platforms/${p.id}?track=${tr}`}>
+                  <span class="track-name">{tr}</span>
+                  <span class="track-bar"><span style={`width:${pct}%`}></span></span>
+                  <span class="track-count">{c}</span>
+                </a>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <h2>Books</h2>
+    <div class="books-list">
+      {books.map((book) => {
+        const s = bookStatus(book);
+        return (
+          <div class={`book-row book-${s.color}`}>
+            <div class="book-info">
+              <strong>{book.data.title}</strong>
+              <span class="muted">{book.data.subtitle}</span>
+            </div>
+            <div class="book-meta">
+              <span class={`pill pill-${s.color}`}>{s.label}</span>
+              <span class="muted small">{book.data.price}</span>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+
+    <h2>Next up</h2>
+    <p class="muted">These are the foundational tutorials from the plan that fill the cluster gaps. Run <code>npm run new-tutorial -- --list</code> for the full checklist.</p>
+
+    <div class="nextup">
+      <a class="nextup-item" href="/platforms/esp32"><strong>ESP32:</strong> BME280, DS18B20, MPU6050 (sensors)</a>
+      <a class="nextup-item" href="/platforms/esp32"><strong>ESP32:</strong> BLE peripheral + central, HTTPS (connectivity)</a>
+      <a class="nextup-item" href="/platforms/esp32"><strong>ESP32:</strong> dev boards vs bare modules, 18650 + TP4056 (power)</a>
+      <a class="nextup-item" href="/platforms/arduino"><strong>Arduino:</strong> DHT22, HC-SR04, ESP8266 bridge, deep sleep</a>
+      <a class="nextup-item" href="/platforms/raspberry-pi"><strong>Pi:</strong> gpiozero, BME280, Docker, Home Assistant, nginx, WireGuard</a>
+      <a class="nextup-item" href="/platforms/pico"><strong>Pico:</strong> BME280, stepper, LCD, MQTT, uasyncio</a>
+    </div>
+  </div>
+  <style>
+    .page-head { padding: 2rem 0 1rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; }
+    .lede { font-size: 1.1rem; max-width: 720px; color: var(--fg); }
+    .status-row {
+      display: flex;
+      gap: 2rem;
+      margin: 1.5rem 0 2rem;
+      flex-wrap: wrap;
+    }
+    .big-stat {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 2rem;
+      min-width: 160px;
+    }
+    .big-num {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .big-label {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.4rem;
+    }
+    h2 { margin-top: 2rem; }
+
+    .track-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .track-platform {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+    }
+    .track-platform h3 {
+      margin: 0 0 0.75rem;
+      color: var(--accent);
+    }
+    .tracks { display: flex; flex-direction: column; gap: 0.35rem; }
+    .track-row {
+      display: grid;
+      grid-template-columns: 100px 1fr 30px;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.5rem;
+      border-radius: 4px;
+      color: var(--fg);
+      font-size: 0.9rem;
+    }
+    .track-row:hover { background: var(--surface-2); text-decoration: none; }
+    .track-name { color: var(--muted); }
+    .track-bar {
+      background: var(--surface-2);
+      border-radius: 999px;
+      height: 8px;
+      overflow: hidden;
+      display: block;
+    }
+    .track-bar span {
+      display: block;
+      height: 100%;
+      background: var(--accent);
+    }
+    .track-count { text-align: right; font-family: var(--mono); }
+    .track-row.track-0 .track-bar span { background: var(--border); }
+    .track-row.track-1 .track-bar span { background: #fbbf24; }
+    .track-row.track-3 .track-bar span { background: #2563eb; }
+    .track-row.track-5 .track-bar span { background: #059669; }
+
+    .books-list { display: flex; flex-direction: column; gap: 0.5rem; }
+    .book-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.75rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      flex-wrap: wrap;
+    }
+    .book-info { display: flex; flex-direction: column; gap: 0.15rem; }
+    .book-info strong { font-size: 1rem; }
+    .book-info .muted { font-size: 0.85rem; }
+    .book-meta { display: flex; gap: 0.75rem; align-items: center; }
+    .pill {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .pill-stub { background: var(--surface-2); color: var(--muted); }
+    .pill-wip { background: #fef3c7; color: #92400e; }
+    .pill-ok { background: #d1fae5; color: #065f46; }
+    .small { font-size: 0.85rem; }
+
+    .nextup { display: flex; flex-direction: column; gap: 0.4rem; }
+    .nextup-item {
+      padding: 0.5rem 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      color: var(--fg);
+    }
+    .nextup-item:hover { border-color: var(--accent); text-decoration: none; }
+    code { font-size: 0.85em; }
+  </style>
+</Base>
