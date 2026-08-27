@@ -192,6 +192,23 @@ function auditFile(filePath) {
     if (d) {
       if (d[1].length < 40) issues.push({ kind: 'desc-too-short', len: d[1].length });
       if (d[1].length > 220) issues.push({ kind: 'desc-too-long', len: d[1].length });
+      // Detect template placeholders that "look real" by length but are not.
+      if (/FILL IN|^placeholder|TODO:|^TBD\b/i.test(d[1])) {
+        issues.push({ kind: 'desc-template', snippet: d[1].slice(0, 60) });
+      }
+    }
+  }
+
+  // 5. Body word-count floor (catches stub tutorials with empty bodies).
+  // Frontmatter ends at the closing `---`. After that, count words in the
+  // body. The scaffolder's template body is ~250 words; real tutorials are
+  // 600+. Anything under 400 words is a placeholder.
+  const bodyMatch = txt.match(/^---[\s\S]*?\n---\r?\n([\s\S]*)$/);
+  if (bodyMatch) {
+    const body = bodyMatch[1];
+    const wordCount = body.split(/\s+/).filter(Boolean).length;
+    if (wordCount < 400) {
+      issues.push({ kind: 'body-too-short', words: wordCount });
     }
   }
 

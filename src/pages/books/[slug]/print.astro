@@ -1,0 +1,247 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const books = await getCollection('books');
+  return books.map((book) => ({
+    params: { slug: book.id.replace(/\.md$/, '') },
+    props: { book },
+  }));
+}
+
+const { slug } = Astro.params;
+const { book } = Astro.props;
+
+const allTutorials = await getCollection('tutorials');
+
+// Auto-discover chapters by track (same logic as books/index.astro)
+const chapters = book.data.chapters.length > 0
+  ? book.data.chapters
+      .map((id) => allTutorials.find((t) => t.id === id))
+      .filter((t) => Boolean(t))
+  : allTutorials.filter((t) =>
+      book.data.tracks.some(
+        (tr) => tr.platform === t.data.platform && tr.track === t.data.track,
+      ),
+    );
+
+// Sort by seriesOrder, then pubDate
+chapters.sort((a, b) => {
+  const ao = a.data.seriesOrder ?? 999;
+  const bo = b.data.seriesOrder ?? 999;
+  if (ao !== bo) return ao - bo;
+  return a.data.pubDate.getTime() - b.data.pubDate.getTime();
+});
+
+const sortedChapters = chapters.map((t) => ({
+  id: t.id.replace(/\.md$/, ''),
+  title: t.data.title,
+  time: t.data.time,
+  platform: t.data.platform,
+  body: t.body,
+}));
+
+const totalMinutes = sortedChapters.reduce((acc, c) => {
+  const m = c.time?.match(/(\d+)/);
+  return acc + (m ? parseInt(m[1], 10) : 0);
+}, 0);
+const estimatedHours = Math.ceil(totalMinutes / 60);
+const today = new Date().toISOString().slice(0, 10);
+---
+
+<Base title={`${book.data.title} (Print)`} description={book.data.subtitle}>
+  <div class="wrap print-wrap">
+    <header class="print-cover">
+      <p class="print-kicker">ctrlaltbrian</p>
+      <h1>{book.data.title}</h1>
+      <p class="print-sub">{book.data.subtitle}</p>
+      <p class="print-meta">
+        {sortedChapters.length} chapters &middot; ~{estimatedHours} hours &middot; last updated {today}
+      </p>
+      <p class="print-price">{book.data.price}</p>
+    </header>
+
+    {sortedChapters.map((chapter, i) => (
+      <article class="print-chapter" id={`chapter-${chapter.id}`}>
+        <header class="chapter-head">
+          <p class="chapter-number">Chapter {String(i + 1).padStart(2, '0')}</p>
+          <h2>{chapter.title}</h2>
+          <p class="chapter-meta">
+            {chapter.platform} &middot; {chapter.time}
+          </p>
+        </header>
+        <div class="chapter-body" set:html={chapter.body} />
+        <hr class="chapter-break" />
+      </article>
+    ))}
+
+    <footer class="print-footer">
+      <p>&copy; ctrlaltbrian.com</p>
+      <p>Published {today} &middot; Source: ctrlaltbrian.com</p>
+    </footer>
+  </div>
+
+  <style>
+    .print-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0;
+    }
+    .print-cover {
+      text-align: center;
+      padding: 6rem 1rem 4rem;
+      border-bottom: 2px solid var(--border);
+      margin-bottom: 3rem;
+      page-break-after: always;
+    }
+    .print-kicker {
+      color: var(--accent);
+      font-family: var(--mono);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+    .print-cover h1 {
+      font-size: 2.5rem;
+      margin: 0 0 1rem;
+      line-height: 1.15;
+    }
+    .print-sub {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 36em;
+      margin: 0 auto 1.5rem;
+    }
+    .print-meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .print-price {
+      font-family: var(--mono);
+      color: var(--accent);
+      font-size: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .print-chapter {
+      margin: 0 0 3rem;
+      page-break-before: always;
+    }
+    .chapter-head {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .chapter-number {
+      color: var(--accent);
+      font-family: var(--mono);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .chapter-head h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.8rem;
+      line-height: 1.25;
+    }
+    .chapter-meta {
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-family: var(--mono);
+      margin: 0;
+    }
+    .chapter-body {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .chapter-body :global(h2) {
+      font-size: 1.4rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .chapter-body :global(h3) {
+      font-size: 1.15rem;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+    .chapter-body :global(p) {
+      margin: 0 0 1rem;
+    }
+    .chapter-body :global(pre) {
+      background: var(--code-bg);
+      color: var(--code-fg);
+      padding: 1rem;
+      border-radius: 4px;
+      overflow-x: auto;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      page-break-inside: avoid;
+    }
+    .chapter-body :global(code) {
+      background: var(--code-bg);
+      color: var(--code-fg);
+      padding: 0.1rem 0.3rem;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+    .chapter-body :global(pre code) {
+      background: transparent;
+      padding: 0;
+    }
+    .chapter-body :global(table) {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+    .chapter-body :global(th),
+    .chapter-body :global(td) {
+      padding: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .chapter-body :global(ul),
+    .chapter-body :global(ol) {
+      margin: 1rem 0;
+      padding-left: 1.5rem;
+    }
+    .chapter-body :global(li) {
+      margin-bottom: 0.4rem;
+    }
+    .chapter-body :global(blockquote) {
+      border-left: 3px solid var(--accent);
+      padding-left: 1rem;
+      color: var(--muted);
+      font-style: italic;
+      margin: 1rem 0;
+    }
+    .chapter-break {
+      display: none;
+    }
+    .print-footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 2px solid var(--border);
+      margin-top: 4rem;
+    }
+
+    @media print {
+      .print-cover,
+      .print-chapter {
+        page-break-before: always;
+      }
+      .print-chapter:first-of-type {
+        page-break-before: avoid;
+      }
+      .chapter-body :global(pre),
+      .chapter-body :global(table),
+      .chapter-body :global(blockquote) {
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</Base>

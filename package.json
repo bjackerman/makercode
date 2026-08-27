@@ -11,6 +11,7 @@
     "audit": "node scripts/audit.mjs",
     "audit:fix": "node scripts/audit-fix.mjs",
     "new-tutorial": "node scripts/new-tutorial.mjs",
+    "book-export": "node scripts/book-export.mjs",
     "astro": "astro"
   },
   "keywords": [],

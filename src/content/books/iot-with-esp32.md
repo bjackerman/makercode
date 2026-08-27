@@ -109,23 +109,91 @@ You do not need:
   camera) is about $50 in parts. Most are under $20.
 - A workshop. A desk with a USB port is enough.
 
-## The hardware you need
+## What you will need
 
-- One ESP32 dev board (the standard 30-pin model; about $5)
-- A USB cable (Micro-USB or USB-C, depending on the board)
-- A few sensors (DHT22, BME280, button, LED, resistor)
-- A breadboard and jumper wires
-- A computer with the Arduino IDE
+A complete parts list with prices. As of writing this in mid-2026:
 
-That is the minimum. For the later chapters you will add:
+| Part | Approximate price | Where | Notes |
+|---|---|---|---|
+| ESP32 dev board (any "ESP32 DevKit V1" or "ESP32-WROOM-32" board) | $5-10 | Amazon, AliExpress, SparkFun, Adafruit, Digi-Key | Pick one with a USB-C or micro-USB port and the onboard LED on GPIO 2. Avoid bare modules. |
+| USB cable (data, not charge-only) | $3 | Anywhere | The same cable you use to charge your phone, probably. |
+| Breadboard | $5 | Anywhere | 830 tie points is the standard. |
+| Jumper wires (M-M, M-F) | $5 | Anywhere | Two packs. |
+| DHT22 temperature/humidity sensor | $2-3 | Amazon, AliExpress | The 4-pin module is easier than the bare sensor. |
+| BME280 (temperature, humidity, pressure) | $5-8 | Amazon, Adafruit | I2C version. Better than DHT22 if you have a choice. |
+| DS18B20 (one-wire temperature) | $2 | Amazon | Get the waterproof version. |
+| Resistor kit (10 ohm to 1M ohm) | $8 | Amazon | A standard E12 kit is fine. |
+| Tactile buttons | $1 | Amazon | Six or so. |
+| LEDs (assorted colors) | $2 | Amazon | Ten or twenty. |
+| HC-SR04 ultrasonic sensor | $2 | Amazon | The 4-pin module. |
+| PIR motion sensor (HC-SR501) | $2 | Amazon | The 3-pin module. |
+| Soil moisture sensor (capacitive) | $2 | Amazon | Capacitive, not resistive. The resistive ones corrode. |
+| MQ-2 gas sensor | $3 | Amazon | The breakout board version. |
+| BH1750 lux sensor | $2 | Amazon | I2C. |
+| ACS712 current sensor | $3 | Amazon | Get the 5A or 20A version. |
+| MPU6050 accelerometer/gyro | $2 | Amazon | I2C. |
+| WS2812B LED strip (1m, 30 LEDs) | $4 | Amazon | "NeoPixel" compatible. |
+| 16x2 LCD with I2C backpack | $4 | Amazon | The blue/white PCF8574 backpack version. |
+| SSD1306 OLED display (0.96 inch) | $3 | Amazon | I2C version, 128x64. |
+| Servo motor (SG90) | $2 | Amazon | The small blue one. |
+| 28BYJ-48 stepper + ULN2003 driver | $4 | Amazon | The kit with the driver board. |
+| Relay module (5V, single channel) | $2 | Amazon | Optoisolated. |
+| TP4056 charge controller + 18650 cell | $3 | Amazon | The TP4056 with the protection circuit (the board with the small IC next to the USB). |
+| Solar panel (6V, 1W) + battery | $8 | Amazon | For the perpetual-power projects. |
+| Logic level shifter (3.3V to 5V) | $2 | Amazon | For the 5V sensors. |
 
-- A BME280 breakout (for temperature, humidity, pressure)
-- A soil moisture sensor (for plant projects)
-- A PIR motion sensor (for security projects)
-- A 18650 + TP4056 battery board (for portable projects)
-- A small solar panel (for outdoor projects)
+Total for the most expensive project (the trail camera): about $45-50.
+Most projects use under $15 in parts. If you only want to do the
+foundations and one or two sensor projects, $20 covers the ESP32, the
+cable, the breadboard, and a DHT22 or BME280.
 
-All of these are $2-10 each from any electronics supplier.
+You will also need a computer. The Arduino IDE runs on Windows,
+macOS, and Linux. A laptop from the last 10 years is fast enough.
+
+## Skip-ahead
+
+If you already know how to set up the Arduino IDE for the ESP32, skip
+chapter 1. If you already know GPIO, analog read, and PWM, skip the
+relevant foundation tutorials. If you already know MQTT, skip the
+publish layer. The chapters are independent enough that you can read
+in any order; the book is a path, not a script.
+
+The capstone projects assume you have done the foundations and at
+least one sensor tutorial. If you start with a capstone and feel
+lost, go back to chapter 1.
+
+## Safety
+
+This book does not cover mains voltage directly. The HLK-PM01 chapter
+uses a 5V mains-to-DC module, which is safer than working with raw
+mains, but you should still read the warnings in that chapter before
+plugging anything in.
+
+Lithium batteries (the 18650 cell in chapter 6 and elsewhere) can
+vent, catch fire, or explode if shorted, punctured, or charged
+incorrectly. The TP4056 charge controller protects against most of
+these. Do not bypass the protection circuit. Do not use a damaged
+cell. If the battery gets hot while charging, unplug it.
+
+Sensors connected to mains voltage (the HLK-PM01 chapter) are at the
+same voltage as the wall. If you are not comfortable with that, skip
+that chapter and use USB power instead.
+
+ESD is rarely a problem for hobby projects at 3.3V, but if you work
+on carpet in winter, ground yourself before touching the ESP32.
+
+## Production considerations
+
+If you are using this book to onboard to shipping a product, not a
+hobby project, the relevant chapters are the OTA update chapter (for
+over-the-air firmware updates), the deep sleep chapter (for battery
+life math), the MQTT chapter (for backend integration), and the
+power chapters (for safe wiring of lithium cells and solar panels).
+
+This book does not cover secure boot, OTA firmware signing, or
+flash encryption. Those are covered in a separate course (planned,
+not yet written). For hobby projects this is overkill. For shipping a
+commercial product, it is essential.
 
 ## How to read this book
 
