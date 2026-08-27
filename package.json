@@ -21,6 +21,7 @@
     "@astrojs/mdx": "^4.3.14",
     "@astrojs/sitemap": "^3.7.3",
     "astro": "^5.18.2",
+    "marked": "^18.0.11",
     "sharp": "^0.35.3"
   }
 }

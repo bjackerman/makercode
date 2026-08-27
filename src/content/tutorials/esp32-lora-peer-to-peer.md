@@ -186,6 +186,12 @@ Peer-to-peer is the simplest of the three. It is also the dumbest: if the receiv
 - No packets received at all. Check the antennas. The spring antenna must be soldered to the SMA pad, and the boards must be at least a foot apart (a radio right next to its own antenna will desensitize itself). Also check that the receiver is in RX mode (it called `LoRa.receive()`).
 - Packets drop above 50 bytes. That is the air-time math, not a bug. Lower the spreading factor or shorten the payload.
 
+## A note on duty cycle and the law
+
+Most countries have a regulatory limit on how much airtime you can use in a given window. The 868 MHz band in Europe has a 1% duty cycle limit. The 915 MHz band in the US has a 400 ms channel dwell limit. The 433 MHz band in most countries is similarly restricted. The Sandeep Mistry library does not enforce any of this for you. If you set up two boards sending packets every 5 seconds on 868 MHz, you are out of spec after about 50 minutes and your friendly regulator will be unhappy.
+
+For a hobby project, this does not matter. For a product, it matters a lot. Read your local ISM band rules before shipping. The LoRa Alliance has a reasonable summary at their website, and the ETSI rules for 868 MHz are public.
+
 ## What to build next
 
 - The natural next project is a sensor node that sends readings every 5 minutes. Add a BME280 or a soil moisture sensor, send the reading every 5 minutes, and run the whole thing on a 18650 battery with deep sleep.

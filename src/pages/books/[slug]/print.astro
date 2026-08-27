@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { marked } from 'marked';
 
 export async function getStaticPaths() {
   const books = await getCollection('books');
@@ -15,16 +16,20 @@ const { book } = Astro.props;
 
 const allTutorials = await getCollection('tutorials');
 
-// Auto-discover chapters by track (same logic as books/index.astro)
-const chapters = book.data.chapters.length > 0
-  ? book.data.chapters
-      .map((id) => allTutorials.find((t) => t.id === id))
-      .filter((t) => Boolean(t))
-  : allTutorials.filter((t) =>
-      book.data.tracks.some(
-        (tr) => tr.platform === t.data.platform && tr.track === t.data.track,
-      ),
-    );
+// Configure marked: GitHub-flavored for tables, line breaks preserved.
+marked.setOptions({
+  gfm: true,
+  breaks: false,
+});
+
+// Auto-discover chapters by bookIds (matches scripts/book-export.mjs logic).
+// Also skip drafts: draft tutorials are samples for review, not published content.
+const chapters = allTutorials.filter((t) => {
+  const ids = t.data.bookIds || [];
+  const isInBook = Array.isArray(ids) ? ids.includes(slug) : ids === slug;
+  const isDraft = t.data.draft === true || t.data.status === 'draft';
+  return isInBook && !isDraft;
+});
 
 // Sort by seriesOrder, then pubDate
 chapters.sort((a, b) => {
@@ -39,7 +44,7 @@ const sortedChapters = chapters.map((t) => ({
   title: t.data.title,
   time: t.data.time,
   platform: t.data.platform,
-  body: t.body,
+  bodyHtml: marked.parse(t.body || ''),
 }));
 
 const totalMinutes = sortedChapters.reduce((acc, c) => {
@@ -71,7 +76,7 @@ const today = new Date().toISOString().slice(0, 10);
             {chapter.platform} &middot; {chapter.time}
           </p>
         </header>
-        <div class="chapter-body" set:html={chapter.body} />
+        <div class="chapter-body" set:html={chapter.bodyHtml} />
         <hr class="chapter-break" />
       </article>
     ))}
