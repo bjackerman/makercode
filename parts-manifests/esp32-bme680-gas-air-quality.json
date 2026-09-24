@@ -1,0 +1,67 @@
+{
+  "slug": "esp32-bme680-gas-air-quality",
+  "title": "ESP32: long-term air quality with the BME680 (baseline tracking over MQTT)",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32, e.g. DOIT DevKit v1)",
+      "qty": 1,
+      "purpose": "Reads the BME680 over I2C, computes the rolling baseline, and publishes to MQTT",
+      "est_usd": 8.0
+    },
+    {
+      "item": "BME680 breakout (Adafruit 3660 or GY-BME680 clone)",
+      "qty": 1,
+      "purpose": "Temperature, humidity, pressure, and gas resistance readings for baseline tracking",
+      "est_usd": 10.0
+    },
+    {
+      "item": "Jumper wires (female-female recommended)",
+      "qty": 4,
+      "purpose": "I2C wiring: VCC, GND, SCL (GPIO 22), SDA (GPIO 21)",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Raspberry Pi (or any always-on box) running Mosquitto MQTT broker",
+      "qty": 1,
+      "purpose": "Receives the one-minute readings and retained burn-in flags for dashboard graphing",
+      "est_usd": 0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Tidy I2C wiring during the multi-day burn-in run"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the breakout ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the BME680's MEMS element during handling"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verifies 3.3V rail and CS tie-high wiring when the sensor does not enumerate"
+    },
+    {
+      "item": "microSD data logger or small server for 30-day history",
+      "qty": 1,
+      "purpose": "Stores the per-hour downsampled series for seasonal drift comparison"
+    }
+  ]
+}

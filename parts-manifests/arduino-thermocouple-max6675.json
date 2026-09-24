@@ -1,0 +1,67 @@
+{
+  "slug": "arduino-thermocouple-max6675",
+  "title": "Arduino: read high temperatures with a K-type thermocouple and MAX6675",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; reads the MAX6675 over a 3-wire interface and prints temperature",
+      "est_usd": 18.0
+    },
+    {
+      "item": "MAX6675 module (purple board, two-position screw terminal)",
+      "qty": 1,
+      "purpose": "Thermocouple-to-digital converter; 12-bit, 0.25 C resolution, 220 ms per conversion",
+      "est_usd": 3.0
+    },
+    {
+      "item": "K-type thermocouple probe (glass-braid or ceramic tip per range)",
+      "qty": 1,
+      "purpose": "The sensor; red = negative leg, yellow = positive on US K-type wire",
+      "est_usd": 4.0
+    },
+    {
+      "item": "Jumper wires (female-to-male for module header)",
+      "qty": 5,
+      "purpose": "VCC, GND, SCK (D13), CS (D10), SO (D12) connections",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Solidly attaching bare probe leads instead of trapping them under terminal screws"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron during terminal work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the probe steady while tightening the module's screw terminals"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends on bare thermocouple leads"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check probe continuity before blaming the chip on an open-thermocouple flag"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The MAX6675 is a small SO-8 analog part worth the two seconds of caution"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    }
+  ]
+}

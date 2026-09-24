@@ -1,0 +1,68 @@
+{
+  "slug": "arduino-8x8-led-matrix-max7219",
+  "title": "Arduino: animations on an 8x8 LED matrix (MAX7219)",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "The board driving the MAX7219 over SPI.",
+      "est_usd": 25
+    },
+    {
+      "item": "MAX7219 8x8 LED matrix module (FC-16 red, 4-in-1 or single)",
+      "qty": 1,
+      "purpose": "The display module with the MAX7219 driver, resistors, and capacitors already placed.",
+      "est_usd": 4
+    },
+    {
+      "item": "Jumper wires (female-to-male, 10 pack)",
+      "qty": 1,
+      "purpose": "VCC, GND, DIN, CS, CLK connections from module to Arduino.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the module and Arduino steady while testing (only needed with bare-pin modules).",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Second MAX7219 8x8 matrix module",
+      "qty": 1,
+      "purpose": "Daisy-chain two modules for 16x8 scrolling text; same three signal wires.",
+      "est_usd": 4
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Verify 5V actually arrives at the module; the #1 cause of garbage-pixel displays.",
+      "est_usd": 15
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if the module shipped with an unsoldered pin header.",
+      "est_usd": 25
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering it to the module.",
+      "est_usd": 10
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Cutting custom-length jumpers for short, low-noise SPI runs.",
+      "est_usd": 12
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The MAX7219 is static-sensitive; cheap insurance when handling bare boards.",
+      "est_usd": 7
+    }
+  ]
+}

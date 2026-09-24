@@ -1,0 +1,51 @@
+{
+  "slug": "arduino-gps-neo-6m",
+  "title": "Arduino: location and time from a NEO-6M GPS module",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; parses NMEA sentences from the GPS module",
+      "est_usd": 18.0
+    },
+    {
+      "item": "NEO-6M GPS module with ceramic antenna (u-blox, blue breakout)",
+      "qty": 1,
+      "purpose": "Provides position, altitude, and UTC time over serial",
+      "est_usd": 12.0
+    },
+    {
+      "item": "Jumper wires (female-female recommended)",
+      "qty": 4,
+      "purpose": "VCC, GND, and crossed TX/RX serial connection (GPS TX -> D4, GPS RX <- D3)",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "USB-serial adapter (CP2102/FTDI)",
+      "qty": 1,
+      "purpose": "Talk to the GPS directly from a laptop to inspect raw NMEA sentences while debugging"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the module ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for solid serial connections"
+    }
+  ]
+}

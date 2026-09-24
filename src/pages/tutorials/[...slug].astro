@@ -1,15 +1,35 @@
 ---
+import fs from 'node:fs';
+import path from 'node:path';
 import Tutorial from '../../layouts/Tutorial.astro';
 import { getCollection, render } from 'astro:content';
 export async function getStaticPaths() {
   const tutorials = await getCollection('tutorials');
-  return tutorials.map((t) => ({
+  const sorted = [...tutorials].sort((a, b) => a.data.pubDate.getTime() - b.data.pubDate.getTime());
+  return sorted.map((t, i) => ({
     params: { slug: t.id.replace(/\.md$/, '') },
-    props: { tutorial: t },
+    props: {
+      tutorial: t,
+      prev: i > 0 ? sorted[i - 1] : null,
+      next: i < sorted.length - 1 ? sorted[i + 1] : null,
+    },
   }));
 }
-const { tutorial } = Astro.props;
+const { tutorial, prev, next } = Astro.props;
 const { Content } = await render(tutorial);
+const slug = tutorial.id.replace(/\.md$/, '');
+const wiringSvgPath = new URL(`../../../public/wiring/${slug}.svg`, import.meta.url);
+const hasWiringSvg = fs.existsSync(wiringSvgPath);
+
+// Parts manifest: read at build for the cost box
+const manifestPath = path.join(process.cwd(), 'parts-manifests', `${slug}.json`);
+let manifest = null;
+try {
+  manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+} catch { /* no manifest for this tutorial */ }
+const totalCost = manifest
+  ? (manifest.needed || []).reduce((sum, item) => sum + (Number(item.est_usd) || 0), 0)
+  : 0;
 ---
 <Tutorial
   title={tutorial.data.title}
@@ -21,6 +41,14 @@ const { Content } = await render(tutorial);
   time={tutorial.data.time}
   tags={tutorial.data.tags}
   languages={tutorial.data.languages}
+  hasWiringSvg={hasWiringSvg}
+  slug={slug}
+  manifest={manifest}
+  totalUsd={totalCost}
+  prevSlug={prev ? prev.id.replace(/\.md$/, '') : null}
+  prevTitle={prev ? prev.data.title : null}
+  nextSlug={next ? next.id.replace(/\.md$/, '') : null}
+  nextTitle={next ? next.data.title : null}
 >
   <Content />
 </Tutorial>

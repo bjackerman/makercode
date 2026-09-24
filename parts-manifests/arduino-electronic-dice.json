@@ -1,0 +1,92 @@
+{
+  "slug": "arduino-electronic-dice",
+  "title": "Arduino: electronic dice roller with 7-segment display",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "The board: drives the segments directly and debounces the button.",
+      "est_usd": 25
+    },
+    {
+      "item": "1-digit 7-segment display, common cathode (5161AS or equivalent)",
+      "qty": 1,
+      "purpose": "The display. Common cathode keeps segment logic simple (HIGH = lit).",
+      "est_usd": 1
+    },
+    {
+      "item": "220 ohm resistors (7 pack)",
+      "qty": 1,
+      "purpose": "One per segment; a shared resistor makes digits dim unevenly.",
+      "est_usd": 2
+    },
+    {
+      "item": "Momentary pushbutton (tactile 6mm)",
+      "qty": 1,
+      "purpose": "The roll button, wired pin-to-GND with INPUT_PULLUP.",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (9 pack male-to-male)",
+      "qty": 1,
+      "purpose": "Seven segment runs, one button run, plus common-cathode to GND.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the display, resistors, and button while wiring.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "2-digit (or 4-digit) 7-segment display",
+      "qty": 1,
+      "purpose": "For two-dice mode: roll two dice, one digit each.",
+      "est_usd": 2
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Identify which pin is which segment on an unmarked display.",
+      "est_usd": 15
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "The tidiest wiring job of the beginner projects; custom runs help.",
+      "est_usd": 12
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the display and resistor leads while you position them.",
+      "est_usd": 10
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if you bought bare displays without header pins.",
+      "est_usd": 25
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during any display header soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe spot for the hot iron between joints.",
+      "est_usd": 8
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Segment letters are printed tiny on the underside, if at all.",
+      "est_usd": 12
+    }
+  ]
+}

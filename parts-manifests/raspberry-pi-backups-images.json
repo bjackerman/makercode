@@ -1,0 +1,21 @@
+{
+  "slug": "raspberry-pi-backups-images",
+  "title": "Raspberry Pi: back up and clone an SD card the safe way",
+  "needed": [
+    { "item": "USB 3.0 microSD card reader", "qty": 1, "purpose": "Reading the Pi's SD card from a host computer", "est_usd": 8 },
+    { "item": "microSD card 32GB class 10 (spare/warm spare)", "qty": 1, "purpose": "Swap-in replacement and restore target", "est_usd": 8 },
+    { "item": "USB SSD 240GB (backup destination)", "qty": 1, "purpose": "Fast destination for images and rsync copies", "est_usd": 25 }
+  ],
+  "nice_to_have": [
+    { "item": "Soldering iron and solder", "qty": 1, "purpose": "Not needed for this tutorial; workshop completeness" },
+    { "item": "Soldering mat", "qty": 1, "purpose": "Workbench protection" },
+    { "item": "Iron stand", "qty": 1, "purpose": "Safe iron parking" },
+    { "item": "Helping hands (third-hand tool)", "qty": 1, "purpose": "General workshop utility" },
+    { "item": "Anti-static wristband", "qty": 1, "purpose": "Safe card and drive handling" },
+    { "item": "Magnifying goggles", "qty": 1, "purpose": "Reading card labels" },
+    { "item": "Wire stripper", "qty": 1, "purpose": "General workshop utility" },
+    { "item": "Digital multimeter", "qty": 1, "purpose": "Checking USB port power if imaging is flaky" },
+    { "item": "Card reader with write-protect switch", "qty": 1, "purpose": "Archiving golden images safely" },
+    { "item": "Label maker or index cards", "qty": 1, "purpose": "Dating and labeling archived images" }
+  ]
+}

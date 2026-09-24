@@ -1,0 +1,85 @@
+{
+  "slug": "esp32-dac-audio-tones",
+  "title": "ESP32: tones and waveforms from the true DAC",
+  "needed": [
+    {
+      "item": "ESP32 dev board with GPIO25/26 exposed (ESP32-DevKitC; not WROVER)",
+      "qty": 1,
+      "purpose": "Its true 8-bit DAC on GPIO25/26 generates the analog waveforms",
+      "est_usd": 8.0
+    },
+    {
+      "item": "8 ohm speaker or piezo transducer",
+      "qty": 1,
+      "purpose": "Converts the DAC's analog output into sound",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Series resistor, 220 ohm 1/4W",
+      "qty": 1,
+      "purpose": "Protects the DAC pin from overcurrent when driving a speaker",
+      "est_usd": 0.1
+    },
+    {
+      "item": "Electrolytic capacitor, 10 uF",
+      "qty": 1,
+      "purpose": "AC couples the speaker, blocking the DC bias the DAC idles at",
+      "est_usd": 0.2
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Wiring the output circuit",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 4,
+      "purpose": "DAC pin, speaker, and ground connections",
+      "est_usd": 2.0
+    },
+    {
+      "item": "3.5mm aux cable or alligator clips",
+      "qty": 1,
+      "purpose": "Connecting the breadboard circuit to powered speakers or an amp",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Attaching headers to a bare module or soldering speaker leads"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds wires while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare ESP32 module"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading tiny pin labels on compact boards"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protects the desk during soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends on speaker wire"
+    }
+  ]
+}

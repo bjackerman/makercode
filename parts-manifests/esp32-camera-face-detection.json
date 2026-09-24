@@ -1,0 +1,61 @@
+{
+  "slug": "esp32-camera-face-detection",
+  "title": "ESP32-CAM: face detection with the onboard model",
+  "needed": [
+    {
+      "item": "ESP32-CAM board (AI-Thinker, OV2640 camera, 4 MB PSRAM)",
+      "qty": 1,
+      "purpose": "Runs the ESP-WHO face detection model on-board; PSRAM is required for the model working area",
+      "est_usd": 10.0
+    },
+    {
+      "item": "FTDI USB-serial adapter (FT232RL, 5V/3.3V switchable)",
+      "qty": 1,
+      "purpose": "Programming the board (GPIO 0 to GND download mode)",
+      "est_usd": 2.0
+    },
+    {
+      "item": "5V 500mA+ USB power supply with micro-USB cable (short, thick)",
+      "qty": 1,
+      "purpose": "Camera plus radio plus detection bursts pull real current; weak supplies reboot the board",
+      "est_usd": 6.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Attaching the FTDI pin header if it ships bare"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the OV2640 sensor and PSRAM during handling"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Inspecting solder joints on the camera connector's fine pitch"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verifies the 5V rail before blaming the detection code for reboots"
+    },
+    {
+      "item": "Camera mount / adjustable stand",
+      "qty": 1,
+      "purpose": "Aiming the detection frame at the door or porch for threshold tuning"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ track: foundations
 languages: [esp32]
 difficulty: intermediate
 time: "25 min"
-tags: ["esp32", "adc", "analog", "sensors", "potentiometer"]
+tags: ["esp32", "adc", "analog", "sensor", "potentiometer"]
 bookIds: ["iot-with-esp32"]
 ---
 

@@ -1,0 +1,50 @@
+{
+  "slug": "raspberry-pi-email-alerts",
+  "title": "Raspberry Pi: send email alerts from shell scripts with msmtp",
+  "needed": [
+    {
+      "item": "Raspberry Pi 4 (any model works, incl. Zero 2 W)",
+      "qty": 1,
+      "purpose": "Runs the scripts and cron jobs that send the alerts",
+      "est_usd": 55
+    },
+    {
+      "item": "microSD card (16 GB+, A1 class)",
+      "qty": 1,
+      "purpose": "Raspberry Pi OS boot media",
+      "est_usd": 8
+    },
+    {
+      "item": "USB-C power supply (official Pi 4)",
+      "qty": 1,
+      "purpose": "Power for the Pi",
+      "est_usd": 8
+    },
+    {
+      "item": "SMTP relay account or self-hosted mail server (e.g. Postfix on your own VPS)",
+      "qty": 1,
+      "purpose": "The relay msmtp authenticates against; self-hosted, not a platform mail API",
+      "est_usd": 0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Spare microSD card",
+      "qty": 1,
+      "purpose": "Backup image of a known-good OS install",
+      "est_usd": 8
+    },
+    {
+      "item": "Pi case",
+      "qty": 1,
+      "purpose": "Dust protection for an always-on alert box",
+      "est_usd": 7
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check the power supply if the Pi undervolts and drops mail silently",
+      "est_usd": 15
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "esp32-mcp3008-spi-adc",
+  "title": "ESP32: add 8 analog inputs over SPI with the MCP3008",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC or clone)",
+      "qty": 1,
+      "purpose": "The brain; talks SPI on default pins 18/19/23/5",
+      "est_usd": 12.0
+    },
+    {
+      "item": "MCP3008 8-channel 10-bit ADC (DIP chip or breakout)",
+      "qty": 1,
+      "purpose": "Adds 8 analog inputs over SPI that keep working with Wi-Fi on",
+      "est_usd": 5.0
+    },
+    {
+      "item": "10K potentiometer",
+      "qty": 2,
+      "purpose": "Cheap reliable analog test signals while proving the wiring",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Connecting the chip, pots, and unused-channel pulldowns",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 10,
+      "purpose": "SPI bus plus channel connections",
+      "est_usd": 2.0
+    },
+    {
+      "item": "10K resistors (unused channel tie-downs)",
+      "qty": 7,
+      "purpose": "Tie unused channels to GND so the multiplexer does not ghost-read",
+      "est_usd": 0.7
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Confirm the 3.3V rail is actually 3.3V before blaming the chip"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Soldering the breakout header"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron between joints"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header while soldering"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps solder blobs off the desk"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare DIP chip"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading DIP pin markings without guessing"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean leads on the potentiometers"
+    }
+  ]
+}

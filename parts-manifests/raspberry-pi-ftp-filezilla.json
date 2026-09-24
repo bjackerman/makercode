@@ -1,0 +1,50 @@
+{
+  "slug": "raspberry-pi-ftp-filezilla",
+  "title": "Raspberry Pi: transfer files with FileZilla over SFTP",
+  "needed": [
+    {
+      "item": "Raspberry Pi 4 (any model works)",
+      "qty": 1,
+      "purpose": "The target machine you transfer files to and from",
+      "est_usd": 55
+    },
+    {
+      "item": "microSD card (16 GB+, A1 class)",
+      "qty": 1,
+      "purpose": "Raspberry Pi OS boot media with SSH enabled",
+      "est_usd": 8
+    },
+    {
+      "item": "USB-C power supply (official Pi 4)",
+      "qty": 1,
+      "purpose": "Power for the Pi",
+      "est_usd": 8
+    },
+    {
+      "item": "Ethernet cable or 2.4/5 GHz Wi-Fi",
+      "qty": 1,
+      "purpose": "Network connection; transfer speed depends on this",
+      "est_usd": 3
+    },
+    {
+      "item": "Computer with FileZilla Client (Windows/macOS/Linux)",
+      "qty": 1,
+      "purpose": "The free SFTP client on the other end of the transfer",
+      "est_usd": 0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Pi case",
+      "qty": 1,
+      "purpose": "Keeps the always-on file server from collecting dust",
+      "est_usd": 7
+    },
+    {
+      "item": "Spare microSD card",
+      "qty": 1,
+      "purpose": "Backup image of the configured Pi",
+      "est_usd": 8
+    }
+  ]
+}

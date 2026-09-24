@@ -1,0 +1,79 @@
+{
+  "slug": "arduino-nrf24l01",
+  "title": "Arduino: long-range 2.4 GHz radio links with nRF24L01",
+  "needed": [
+    {
+      "item": "Arduino Uno",
+      "qty": 2,
+      "purpose": "Transmitter and receiver pair (Nano better for the sensor node)",
+      "est_usd": 20
+    },
+    {
+      "item": "nRF24L01+ module (PCB antenna)",
+      "qty": 2,
+      "purpose": "The 2.4 GHz radio pair; PA/LNA SMA-antenna version for real range",
+      "est_usd": 4
+    },
+    {
+      "item": "10-100 uF electrolytic capacitor",
+      "qty": 2,
+      "purpose": "Across each module's VCC/GND at the module; prevents the silent power failure",
+      "est_usd": 1
+    },
+    {
+      "item": "LDR with 10k resistor (or any analog sensor)",
+      "qty": 1,
+      "purpose": "The transmitter's sensor payload (e.g. reuse DHT22 wiring)",
+      "est_usd": 2
+    },
+    {
+      "item": "Breadboard and jumper wires",
+      "qty": 1,
+      "purpose": "Bench wiring for the two nodes",
+      "est_usd": 5
+    },
+    {
+      "item": "18650 battery pack",
+      "qty": 1,
+      "purpose": "Untethered power for the sensor node",
+      "est_usd": 8
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Measuring module VCC under load; the power-trap diagnostic"
+    },
+    {
+      "item": "Soldering iron and solder",
+      "qty": 1,
+      "purpose": "The module header pins are push-fit at best; soldering ends intermittent contact"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe soldering bench"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding modules while soldering headers"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "These modules are genuinely static sensitive"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "The silkscreen pin labels are 2 mm tall"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Bench protection during header soldering"
+    }
+  ]
+}

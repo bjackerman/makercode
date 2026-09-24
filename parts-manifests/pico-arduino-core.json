@@ -1,0 +1,65 @@
+{
+  "slug": "pico-arduino-core",
+  "title": "Pico: program the Pico with the Arduino core (when C++ is the right tool)",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico or Pico W",
+      "qty": 1,
+      "purpose": "The board being flashed with sketches from the arduino-pico core",
+      "est_usd": 6.0
+    },
+    {
+      "item": "Micro-USB cable that carries data",
+      "qty": 1,
+      "purpose": "Uploading sketches; charge-only cables are the number one failure",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Breadboard, jumper wires, LED, 220 ohm resistor",
+      "qty": 1,
+      "purpose": "The external-LED blink variant on GP15"
+    },
+    {
+      "item": "USB hub with individual power switches",
+      "qty": 1,
+      "purpose": "Cutting power for BOOTSEL without unplugging cables"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the Pico was bought with bare unsoldered headers"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Parking the iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the header strip square while joints cool"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare board"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Inspecting cold solder joints on the header pins"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Catching solder balls during header work"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Custom sensor leads"
+    }
+  ]
+}

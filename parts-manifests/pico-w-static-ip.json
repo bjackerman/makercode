@@ -1,0 +1,15 @@
+{
+  "slug": "pico-w-static-ip",
+  "title": "Pico W: set a static IP for a reliable local device",
+  "needed": [
+    { "item": "Raspberry Pi Pico W wireless microcontroller board", "qty": 1, "purpose": "The Wi-Fi device getting a fixed address", "est_usd": 7 },
+    { "item": "Micro USB data cable", "qty": 1, "purpose": "Programming and powering the Pico W", "est_usd": 3 },
+    { "item": "USB power adapter 5V 1A", "qty": 1, "purpose": "Standalone deployment power", "est_usd": 6 }
+  ],
+  "nice_to_have": [
+    { "item": "Wireless mini keyboard", "qty": 1, "purpose": "Handy during router admin configuration" },
+    { "item": "Label maker or masking tape", "qty": 1, "purpose": "Marking the assigned IP on the cable" },
+    { "item": "Anti-static wristband", "qty": 1, "purpose": "Grounded handling of the Pico W" },
+    { "item": "USB card reader", "qty": 1, "purpose": "Reading MicroPython files from a spare card if needed" }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "pico-dc-motor-l298n",
+  "title": "Pico: drive DC motors with the L298N",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico",
+      "qty": 1,
+      "purpose": "The brain; sends direction and PWM speed signals to the L298N",
+      "est_usd": 7.0
+    },
+    {
+      "item": "L298N motor driver board (red 2-channel with heatsink and terminal blocks)",
+      "qty": 1,
+      "purpose": "Drives two DC motors from the Pico's low-current GPIO signals; onboard 5V regulator can power the Pico from the motor battery",
+      "est_usd": 3.0
+    },
+    {
+      "item": "DC gear motors, yellow TT type (3-6V, double-axis gearbox)",
+      "qty": 2,
+      "purpose": "Left and right drive motors for a differential-drive robot",
+      "est_usd": 4.0
+    },
+    {
+      "item": "6 AA battery holder with leads",
+      "qty": 1,
+      "purpose": "Motor power rail, separate from the Pico; avoids the brownout reset loop",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires (male-female and male-male)",
+      "qty": 12,
+      "purpose": "ENA/IN1-4 and ENB/IN3-4 signal wiring plus shared ground",
+      "est_usd": 3.0
+    },
+    {
+      "item": "100uF electrolytic capacitor",
+      "qty": 1,
+      "purpose": "Across the motor power input to absorb stall-current spikes",
+      "est_usd": 1.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verifying battery voltage and the L298N's 5V regulator output before connecting the Pico"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends on the battery holder leads"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the motor or battery-holder leads need permanent connections"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during lead work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds motor terminals steady while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare Pico board"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny ENA/ENB jumper labels on the L298N"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps the desk clean during any soldering"
+    }
+  ]
+}

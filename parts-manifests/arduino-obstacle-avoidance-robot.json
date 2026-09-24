@@ -1,0 +1,104 @@
+{
+  "slug": "arduino-obstacle-avoidance-robot",
+  "title": "Arduino: build an obstacle-avoiding robot from scratch",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "The brain: pings the sensor, sweeps the servo, drives the motors.",
+      "est_usd": 20
+    },
+    {
+      "item": "2WD robot chassis kit with TT gear motors and wheels",
+      "qty": 1,
+      "purpose": "The body; two driven wheels plus a caster is the whole drivetrain.",
+      "est_usd": 15
+    },
+    {
+      "item": "L298N motor driver module",
+      "qty": 1,
+      "purpose": "Routes battery power to the motors under Arduino control.",
+      "est_usd": 2
+    },
+    {
+      "item": "HC-SR04 ultrasonic distance sensor",
+      "qty": 1,
+      "purpose": "Measures clearance in front of the robot.",
+      "est_usd": 2
+    },
+    {
+      "item": "SG90 micro servo (9g)",
+      "qty": 1,
+      "purpose": "Sweeps the sensor left and right so the robot can compare directions.",
+      "est_usd": 2
+    },
+    {
+      "item": "2x 18650 batteries with 2-slot holder (7.4V)",
+      "qty": 1,
+      "purpose": "Motor supply that clears the L298N dropout voltage.",
+      "est_usd": 8
+    },
+    {
+      "item": "Jumper wires (male-male and male-female, 20 pack)",
+      "qty": 1,
+      "purpose": "Sensor, servo, driver, and power connections.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points (bench testing only)",
+      "qty": 1,
+      "purpose": "Wiring check before anything is mounted to the chassis.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "TT motor leads and battery holder tabs need real joints on a vibrating robot.",
+      "est_usd": 25
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Protects the desk during chassis soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe parking for the hot iron between joints.",
+      "est_usd": 8
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds servo horns and motor leads while soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Custom-length battery and motor runs, cleanly cut.",
+      "est_usd": 12
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Battery voltage check before blaming the code for a dead robot.",
+      "est_usd": 15
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Grounded handling for the sensor and servo electronics.",
+      "est_usd": 8
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Silkscreen labels on the L298N and servo connectors are small.",
+      "est_usd": 12
+    }
+  ]
+}

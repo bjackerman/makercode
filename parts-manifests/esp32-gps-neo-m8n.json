@@ -1,0 +1,71 @@
+{
+  "slug": "esp32-gps-neo-m8n",
+  "title": "ESP32: location and time from a NEO-M8N GPS module",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC)",
+      "qty": 1,
+      "purpose": "Parses NMEA sentences from the GPS module over UART2",
+      "est_usd": 8.0
+    },
+    {
+      "item": "NEO-M8N GPS module with ceramic patch antenna (u-blox, blue breakout)",
+      "qty": 1,
+      "purpose": "Provides position, altitude, and UTC time over serial; GLONASS/Galileo means faster fixes than the older NEO-6M",
+      "est_usd": 15.0
+    },
+    {
+      "item": "Jumper wires, female-female",
+      "qty": 4,
+      "purpose": "VCC, GND, and crossed TX/RX serial connection (GPS TX -> GPIO16, GPS RX <- GPIO17)",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Active external antenna (u.FL connector)",
+      "qty": 1,
+      "purpose": "When the ESP32 is mounted somewhere the patch antenna cannot see the sky"
+    },
+    {
+      "item": "USB-serial adapter (CP2102/FTDI)",
+      "qty": 1,
+      "purpose": "Talk to the GPS directly from a laptop to inspect raw NMEA sentences while debugging"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the module ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare GPS module"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny u.FL silkscreen labels"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps the desk clean during header work"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for solid serial connections"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "esp32-lvgl-touch-display",
+  "title": "ESP32: build a UI with LVGL on a touch display",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32, e.g. ESP32 DevKitC)",
+      "qty": 1,
+      "purpose": "Runs LVGL and the two FreeRTOS tasks",
+      "est_usd": 8
+    },
+    {
+      "item": "2.4 inch ILI9341 SPI display module with XPT2046 resistive touch, 320x240",
+      "qty": 1,
+      "purpose": "The touch display LVGL renders to",
+      "est_usd": 10
+    },
+    {
+      "item": "Female-to-female jumper wires (20-pack)",
+      "qty": 1,
+      "purpose": "The module uses every pin; direct header-to-header wiring",
+      "est_usd": 4
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Some modules ship with an unsoldered header strip"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protect the bench while soldering headers"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Helping hands (third hand tool)",
+      "qty": 1,
+      "purpose": "Hold the module steady while probing or soldering"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Read the tiny, inconsistent silkscreen labels on the module"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Safe handling of the display module"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify 3.3 V at the module before first power-up"
+    },
+    {
+      "item": "Stylus",
+      "qty": 1,
+      "purpose": "Resistive touch is far more accurate with a stylus than a finger",
+      "est_usd": 2
+    }
+  ]
+}

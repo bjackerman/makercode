@@ -6,7 +6,7 @@ platform: esp32
 track: connectivity
 difficulty: intermediate
 time: "30 min"
-tags: ["esp32", "esp-now", "wireless", "mesh", "peer-to-peer"]
+tags: ["esp32", "esp-now", "mesh", "peer-to-peer"]
 bookIds: ["iot-with-esp32"]
 languages: [esp32]
 ---

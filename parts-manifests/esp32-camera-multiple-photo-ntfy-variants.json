@@ -1,0 +1,61 @@
+{
+  "slug": "esp32-camera-multiple-photo-ntfy-variants",
+  "title": "ESP32-CAM: photo delivery patterns over ntfy (attach, caption, thumbnail)",
+  "needed": [
+    {
+      "item": "ESP32-CAM board (AI-Thinker, OV2640 camera included)",
+      "qty": 1,
+      "purpose": "Captures the JPEG frames pushed through the three ntfy delivery patterns",
+      "est_usd": 10.0
+    },
+    {
+      "item": "FTDI USB-serial adapter (FT232RL, 5V/3.3V switchable)",
+      "qty": 1,
+      "purpose": "Programming the board (GPIO 0 to GND download mode)",
+      "est_usd": 2.0
+    },
+    {
+      "item": "5V 500mA+ USB power supply with micro-USB cable (short, thick)",
+      "qty": 1,
+      "purpose": "Camera bursts draw 300+ mA; weak supplies cause camera init failure",
+      "est_usd": 6.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "HC-SR501 PIR motion sensor",
+      "qty": 1,
+      "purpose": "Real motion trigger on GPIO 13 (the tutorial uses a loop timer; the photo-on-motion tutorial wires the PIR)"
+    },
+    {
+      "item": "Jumper wires (female-female)",
+      "qty": 3,
+      "purpose": "PIR wiring when adding the motion trigger"
+    },
+    {
+      "item": "Raspberry Pi for self-hosted ntfy server",
+      "qty": 1,
+      "purpose": "Removes public-server rate limits on attachment bursts and keeps photos on your LAN"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the FTDI adapter ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the OV2640 sensor during handling"
+    },
+    {
+      "item": "External antenna ESP32-CAM variant (IPEX connector + antenna)",
+      "qty": 1,
+      "purpose": "Larger attachment payloads and longer sends reward a real antenna at the edge of Wi-Fi range"
+    }
+  ]
+}

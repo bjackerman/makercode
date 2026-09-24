@@ -1,0 +1,62 @@
+{
+  "slug": "esp32-timer-interrupts",
+  "title": "ESP32: timer interrupts and why loop() timing drifts",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit, onboard LED on GPIO 2)",
+      "qty": 1,
+      "purpose": "The chip with the four hardware timers; onboard LED shows the timing.",
+      "est_usd": 10
+    },
+    {
+      "item": "220 ohm resistor (1/4W)",
+      "qty": 1,
+      "purpose": "LED current limiter if you use an external LED instead of the onboard one.",
+      "est_usd": 1
+    },
+    {
+      "item": "5mm LED (any color)",
+      "qty": 1,
+      "purpose": "External visual output; optional if relying on the onboard LED.",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (2x) + solderless breadboard",
+      "qty": 1,
+      "purpose": "Only needed for the external LED variant.",
+      "est_usd": 4
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Second ESP32 dev board (drift probe)",
+      "qty": 1,
+      "purpose": "Measures the real intervals the first board produces.",
+      "est_usd": 10
+    },
+    {
+      "item": "Cheap USB oscilloscope (e.g. the oscilloscope-basics tutorial's kit)",
+      "qty": 1,
+      "purpose": "Sees drift and jitter as a picture instead of a suspicion.",
+      "est_usd": 30
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Checks LED resistor math before power-up.",
+      "est_usd": 15
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Trimming LED legs and jumper ends for the breadboard.",
+      "est_usd": 12
+    },
+    {
+      "item": "Logic analyzer (e.g. 24 MHz 8-channel clone)",
+      "qty": 1,
+      "purpose": "Timing verification with protocol decoders at higher precision than a scope clone.",
+      "est_usd": 10
+    }
+  ]
+}

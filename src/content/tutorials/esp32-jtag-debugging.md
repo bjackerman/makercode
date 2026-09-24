@@ -7,7 +7,7 @@ track: tools
 languages: [esp32, arduino]
 difficulty: advanced
 time: "45 min"
-tags: ["esp32", "debugging", "jtag", "openocd", "gdb", "tools"]
+tags: ["esp32", "debugging", "jtag", "openocd", "gdb"]
 bookIds: ["iot-with-esp32"]
 ---
 

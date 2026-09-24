@@ -1,0 +1,73 @@
+{
+  "slug": "esp32-camera-email-photo",
+  "title": "ESP32-CAM: take and email a photo on motion (SMTP)",
+  "needed": [
+    {
+      "item": "ESP32-CAM board (AI-Thinker, OV2640 camera included)",
+      "qty": 1,
+      "purpose": "Captures the JPEG frame on PIR trigger",
+      "est_usd": 10.0
+    },
+    {
+      "item": "FTDI USB-serial adapter (FT232RL, 5V/3.3V switchable)",
+      "qty": 1,
+      "purpose": "Programming the board (GPIO 0 to GND download mode), no USB port on the ESP32-CAM",
+      "est_usd": 2.0
+    },
+    {
+      "item": "HC-SR501 PIR motion sensor",
+      "qty": 1,
+      "purpose": "Motion trigger on GPIO 13; 3.3V logic output, no level shifter",
+      "est_usd": 2.0
+    },
+    {
+      "item": "5V 500mA+ USB power supply with micro-USB cable (short, thick)",
+      "qty": 1,
+      "purpose": "Camera bursts draw 300+ mA; weak supplies cause camera init failure and garbage frames",
+      "est_usd": 6.0
+    },
+    {
+      "item": "Jumper wires (female-female)",
+      "qty": 3,
+      "purpose": "PIR VCC/GND/OUT to ESP32-CAM",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the PIR or FTDI ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds headers straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the OV2640 sensor during handling"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verifies the 5V rail and PIR output voltage before blaming code"
+    },
+    {
+      "item": "Weatherproof enclosure (IP65 junction box)",
+      "qty": 1,
+      "purpose": "Outdoor driveway installs keep the board and PIR dry"
+    },
+    {
+      "item": "External antenna ESP32-CAM variant (with IPEX connector + antenna)",
+      "qty": 1,
+      "purpose": "PCB-trace antenna rarely reaches a driveway; the IPEX version does"
+    }
+  ]
+}

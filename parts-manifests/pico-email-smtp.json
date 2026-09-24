@@ -1,0 +1,36 @@
+{
+  "slug": "pico-email-smtp",
+  "title": "Pico W: send email alerts over SMTP",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico W",
+      "qty": 1,
+      "purpose": "The board; Wi-Fi radio connects to the network and the MicroPython ussl module handles the TLS handshake",
+      "est_usd": 7.0
+    },
+    {
+      "item": "MicroUSB data cable",
+      "qty": 1,
+      "purpose": "Programming the Pico W from a computer running Thonny (charge-only cables will not work)",
+      "est_usd": 3.0
+    },
+    {
+      "item": "SMTP account (own mail server, local MailHog relay, or provider app password)",
+      "qty": 1,
+      "purpose": "The credentials the Pico W logs in with; app passwords are revocable per device",
+      "est_usd": 0.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Raspberry Pi running MailHog (test rig)",
+      "qty": 1,
+      "purpose": "A local fake SMTP server that decouples 'is my code right' from 'is the mail provider right'"
+    },
+    {
+      "item": "MicroSD datalogger parts",
+      "qty": 1,
+      "purpose": "Optional: log the same alert events to a card as a durable offline history"
+    }
+  ]
+}

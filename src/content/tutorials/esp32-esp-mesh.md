@@ -6,7 +6,7 @@ platform: esp32
 track: connectivity
 difficulty: advanced
 time: "45 min"
-tags: ["esp32", "mesh", "esp-mesh", "wireless", "iot", "self-healing"]
+tags: ["esp32", "mesh", "esp-mesh", "iot", "self-healing"]
 bookIds: ["iot-with-esp32"]
 languages: [esp32]
 ---

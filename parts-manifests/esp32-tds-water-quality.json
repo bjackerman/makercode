@@ -1,0 +1,92 @@
+{
+  "slug": "esp32-tds-water-quality",
+  "title": "ESP32: measure water quality (TDS) with the analog TDS sensor",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Reads the analog TDS signal on ADC1 and runs the conversion math.",
+      "est_usd": 10
+    },
+    {
+      "item": "Analog TDS sensor module with waterproof probe (DFRobot SEN0244 or generic TDS Meter V1)",
+      "qty": 1,
+      "purpose": "The conductivity probe and driver board; outputs 0-2.3V for 0-1000 ppm.",
+      "est_usd": 13
+    },
+    {
+      "item": "DS18B20 waterproof temperature probe",
+      "qty": 1,
+      "purpose": "Water temperature input for the 2%/degC compensation.",
+      "est_usd": 3
+    },
+    {
+      "item": "4.7k ohm resistor (1/4W)",
+      "qty": 1,
+      "purpose": "OneWire pull-up required by the DS18B20.",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (male-to-male + female-to-male, pack of 10+)",
+      "qty": 1,
+      "purpose": "Module-to-board connections.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the pull-up resistor and connections.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Hand-held TDS meter (e.g. HM Digital TDS-3 pocket meter)",
+      "qty": 1,
+      "purpose": "The reference meter you calibrate the module against.",
+      "est_usd": 12
+    },
+    {
+      "item": "Calibration solution, 342 ppm KCl",
+      "qty": 1,
+      "purpose": "A solution of known ppm for honest one-point calibration.",
+      "est_usd": 8
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Confirms module VCC and that AOUT moves when the probe leaves the water.",
+      "est_usd": 15
+    },
+    {
+      "item": "Wire stripper + heat-shrink tubing",
+      "qty": 1,
+      "purpose": "Strain relief on the probe's thin pigtail wires.",
+      "est_usd": 14
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Generic modules often ship with an unsoldered 3-pin header.",
+      "est_usd": 25
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the pigtail while you solder it.",
+      "est_usd": 10
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Cheap insurance when handling the bare driver board.",
+      "est_usd": 7
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the small silkscreen labels on the driver board.",
+      "est_usd": 12
+    }
+  ]
+}

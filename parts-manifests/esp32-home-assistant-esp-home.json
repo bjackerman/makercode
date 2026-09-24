@@ -1,0 +1,67 @@
+{
+  "slug": "esp32-home-assistant-esp-home",
+  "title": "ESP32: connect to Home Assistant two ways (ESPHome and MQTT)",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "The device being integrated; same board for both the ESPHome and MQTT paths",
+      "est_usd": 10.0
+    },
+    {
+      "item": "BME280 breakout module",
+      "qty": 1,
+      "purpose": "The example sensor both paths publish to Home Assistant (any I2C sensor works)",
+      "est_usd": 5.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 4,
+      "purpose": "I2C bus: SDA 21, SCL 22, VCC, GND",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Clean sensor wiring during flashing and testing",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Header pins on the BME280 breakout if they came unsoldered"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the header while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The ESP32 flash chip and BME280 are static-sensitive parts worth the two seconds of caution"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny BME280 silkscreen to confirm the 0x76 address jumper"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify 3.3 V reaches the sensor before blaming the config"
+    }
+  ]
+}

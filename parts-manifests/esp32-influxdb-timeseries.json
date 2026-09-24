@@ -1,0 +1,72 @@
+{
+  "slug": "esp32-influxdb-timeseries",
+  "title": "ESP32: push readings into InfluxDB over HTTP",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Reads the sensor and POSTs line protocol to the InfluxDB HTTP endpoint",
+      "est_usd": 10.0
+    },
+    {
+      "item": "BME280 breakout module",
+      "qty": 1,
+      "purpose": "The example sensor written into the home bucket (any sensor swaps in)",
+      "est_usd": 5.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 4,
+      "purpose": "I2C bus: SDA 21, SCL 22, VCC, GND",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Clean sensor wiring while testing the write path",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Header pins on the BME280 breakout"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the header while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The BME280 front end is a static-sensitive part worth the two seconds of caution"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the BME280 address jumper silkscreen (0x76 vs 0x77)"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean jumper ends that seat properly in the breadboard"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify 3.3 V on the sensor rail before blaming the HTTP write"
+    }
+  ]
+}

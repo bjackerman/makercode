@@ -7,7 +7,7 @@ track: foundations
 languages: [micropython, arduino]
 difficulty: beginner
 time: "15 min"
-tags: ["pico", "micropython", "setup", "beginner"]
+tags: ["pico", "micropython", "setup"]
 bookIds: ["pico-micropython"]
 ---
 

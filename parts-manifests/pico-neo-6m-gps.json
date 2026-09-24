@@ -1,0 +1,76 @@
+{
+  "slug": "pico-neo-6m-gps",
+  "title": "Pico: GPS location and time with the NEO-6M",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico",
+      "qty": 1,
+      "purpose": "The brain; reads NMEA sentences over UART and parses position and UTC time",
+      "est_usd": 7.0
+    },
+    {
+      "item": "NEO-6M GPS module with ceramic patch antenna (u-blox, blue breakout)",
+      "qty": 1,
+      "purpose": "Provides position, altitude, and atomic-clock UTC time over serial at 9600 baud",
+      "est_usd": 12.0
+    },
+    {
+      "item": "Jumper wires (female-female recommended)",
+      "qty": 4,
+      "purpose": "VCC, GND, and crossed TX/RX serial connection (GPS TX -> GP1, GPS RX <- GP0)",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Active external antenna (u.FL connector)",
+      "qty": 1,
+      "purpose": "When the module is mounted somewhere the patch antenna cannot see the sky"
+    },
+    {
+      "item": "USB-serial adapter (CP2102/FTDI)",
+      "qty": 1,
+      "purpose": "Talk to the GPS directly from a laptop to inspect raw NMEA sentences while debugging"
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Holds the wiring steady while the module sits on a windowsill"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the module ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare GPS module"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny 1.5 mm pin labels and the u.FL silkscreen"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps the desk clean during header work"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for solid serial connections"
+    }
+  ]
+}

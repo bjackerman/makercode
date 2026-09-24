@@ -1,0 +1,96 @@
+{
+  "slug": "esp32-ir-transmitter",
+  "title": "ESP32: send IR codes with an IR LED",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Generates the 38 kHz IR protocol bursts with the IRremoteESP8266 library",
+      "est_usd": 10.0
+    },
+    {
+      "item": "940 nm IR LED (5 mm)",
+      "qty": 1,
+      "purpose": "The transmitter diode; the same kind inside a TV remote",
+      "est_usd": 1.0
+    },
+    {
+      "item": "2N2222 or BC337 NPN transistor",
+      "qty": 1,
+      "purpose": "Switches the LED from 5 V; the range fix that a bare GPIO cannot provide",
+      "est_usd": 0.5
+    },
+    {
+      "item": "220 ohm resistor",
+      "qty": 1,
+      "purpose": "Limits LED current",
+      "est_usd": 0.1
+    },
+    {
+      "item": "1k ohm resistor",
+      "qty": 1,
+      "purpose": "Limits transistor base current from GPIO 12",
+      "est_usd": 0.1
+    },
+    {
+      "item": "VS1838B IR receiver module",
+      "qty": 1,
+      "purpose": "Captures the codes you replay (the receiver tutorial's input half)",
+      "est_usd": 1.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 6,
+      "purpose": "LED drive circuit and receiver wiring",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Prototyping the LED drive circuit before a permanent install",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Permanent installs: soldering the LED pigtail instead of breadboarding"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the LED and transistor leads while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The IR LED and transistor are cheap, but the ESP32 behind them is not"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Telling the LED's long leg (anode) from the short one before soldering"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Prepping the LED pigtail and transistor leads"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify LED polarity and the 5 V rail before blaming the code"
+    }
+  ]
+}

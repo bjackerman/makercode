@@ -1,0 +1,94 @@
+{
+  "slug": "arduino-sound-voice-module",
+  "title": "Arduino: voice control with a DFPlayer or voice-recognition module",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; polls the DF2301Q over I2C and drives the DFPlayer over serial",
+      "est_usd": 18.0
+    },
+    {
+      "item": "DFRobot Gravity DF2301Q offline voice-recognition module",
+      "qty": 1,
+      "purpose": "Listens for the fixed offline command vocabulary, no cloud",
+      "est_usd": 12.0
+    },
+    {
+      "item": "DFPlayer Mini MP3 module",
+      "qty": 1,
+      "purpose": "Plays spoken confirmations and clips from a microSD card",
+      "est_usd": 4.0
+    },
+    {
+      "item": "3W 8 ohm speaker",
+      "qty": 1,
+      "purpose": "Sound output for the DFPlayer (SPK1/SPK2)",
+      "est_usd": 3.0
+    },
+    {
+      "item": "1k ohm resistor",
+      "qty": 1,
+      "purpose": "Series resistor on the DFPlayer RX line (5V TX into a 3.3V-logic module)"
+    },
+    {
+      "item": "MicroSD card (8 GB or smaller, FAT32)",
+      "qty": 1,
+      "purpose": "Holds the /mp3/ numbered clips the DFPlayer plays",
+      "est_usd": 5.0
+    },
+    {
+      "item": "LED + 220 ohm resistor",
+      "qty": 1,
+      "purpose": "The switched load the voice commands control"
+    },
+    {
+      "item": "Breadboard + jumper wires",
+      "qty": 1,
+      "purpose": "Connections",
+      "est_usd": 4.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Both modules usually ship with bare headers to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds headers straight while soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for the speaker and serial runs"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check supply sag when the speaker plays loudly"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the voice module's mic front end"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Close-up header work"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protects the bench"
+    }
+  ]
+}

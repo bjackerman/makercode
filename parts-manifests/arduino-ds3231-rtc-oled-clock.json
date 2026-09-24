@@ -1,0 +1,98 @@
+{
+  "slug": "arduino-ds3231-rtc-oled-clock",
+  "title": "Arduino: build a digital clock with DS3231 + OLED",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "The board: formats the time from the RTC and draws the display.",
+      "est_usd": 25
+    },
+    {
+      "item": "DS3231 RTC module (ZS-042 red breakout, CR2032 holder)",
+      "qty": 1,
+      "purpose": "The timekeeper; keeps time to about 2 minutes a year on its coin cell.",
+      "est_usd": 3
+    },
+    {
+      "item": "0.96 inch OLED display, SSD1306, I2C (4-pin VCC/GND/SCL/SDA)",
+      "qty": 1,
+      "purpose": "The screen for the big digits. Buy the I2C version, not SPI.",
+      "est_usd": 4
+    },
+    {
+      "item": "CR2032 coin cell battery",
+      "qty": 1,
+      "purpose": "Backup power for the RTC so the clock survives an unplug.",
+      "est_usd": 2
+    },
+    {
+      "item": "Momentary pushbutton (tactile 6mm)",
+      "qty": 1,
+      "purpose": "The set-mode button: hold to enter set mode, click to change, hold to save.",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (6 pack male-to-male)",
+      "qty": 1,
+      "purpose": "Both I2C devices share the same SDA/SCL lines plus power.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Shared rail for two I2C devices and the button.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "If the OLED or RTC module shipped with unsoldered headers.",
+      "est_usd": 25
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Keeps the header at 90 degrees while soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Protects the desk during the header-soldering session.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe parking spot for the hot iron between joints.",
+      "est_usd": 8
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The OLED glass panel does not love static discharge.",
+      "est_usd": 7
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "The OLED pin labels are tiny; so are the RTC board silkscreen markings.",
+      "est_usd": 12
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Meter the coin cell when the clock starts losing time.",
+      "est_usd": 15
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Tidy custom-length runs for the shared I2C rail.",
+      "est_usd": 12
+    }
+  ]
+}

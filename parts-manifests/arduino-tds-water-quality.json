@@ -1,0 +1,87 @@
+{
+  "slug": "arduino-tds-water-quality",
+  "title": "Arduino: read water quality with the TDS module",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; reads the TDS analog voltage and the DS18B20, runs the compensation math",
+      "est_usd": 18.0
+    },
+    {
+      "item": "Gravity analog TDS sensor kit (probe + interface board)",
+      "qty": 1,
+      "purpose": "Measures total dissolved solids via conductivity",
+      "est_usd": 20.0
+    },
+    {
+      "item": "DS18B20 waterproof temperature probe",
+      "qty": 1,
+      "purpose": "Water temperature for the 2% per degree C compensation",
+      "est_usd": 3.0
+    },
+    {
+      "item": "4.7k ohm resistor",
+      "qty": 1,
+      "purpose": "Pull-up on the DS18B20 OneWire bus"
+    },
+    {
+      "item": "Breadboard + jumper wires",
+      "qty": 1,
+      "purpose": "Connections",
+      "est_usd": 4.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Header work on the TDS interface board if it ships bare"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds headers straight while soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for probe and sensor leads"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify the analog signal voltage range"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Standard handling protection"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Close-up header work"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protects the bench"
+    },
+    {
+      "item": "342 ppm conductivity standard solution",
+      "qty": 1,
+      "purpose": "One-point calibration check against a known value"
+    },
+    {
+      "item": "Distilled water",
+      "qty": 1,
+      "purpose": "Zero-point rinse and probe cleaning between samples"
+    }
+  ]
+}

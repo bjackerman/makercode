@@ -1,0 +1,43 @@
+{
+  "slug": "esp32-littlefs-web-server",
+  "title": "ESP32: serve a real web app from LittleFS instead of string-built HTML",
+  "needed": [
+    {
+      "item": "ESP32 dev board with 4 MB flash (ESP32-WROOM-32, e.g. ESP32 DevKitC)",
+      "qty": 1,
+      "purpose": "The chip serving the web app from flash",
+      "est_usd": 8
+    },
+    {
+      "item": "USB data cable (micro-USB or USB-C per board)",
+      "qty": 1,
+      "purpose": "Flash code and upload the LittleFS data partition",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Second ESP32 dev board running the sensor dashboard",
+      "qty": 1,
+      "purpose": "A real data source for the web app's /api/reading endpoint",
+      "est_usd": 8
+    },
+    {
+      "item": "BME280 breakout module",
+      "qty": 1,
+      "purpose": "Serve real sensor data from the same chip as the web app",
+      "est_usd": 6
+    },
+    {
+      "item": "Female-to-male jumper wires",
+      "qty": 1,
+      "purpose": "Wire the BME280 to the ESP32 if you add the sensor",
+      "est_usd": 3
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "General troubleshooting if the board will not boot"
+    }
+  ]
+}

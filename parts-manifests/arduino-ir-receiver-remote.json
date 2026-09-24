@@ -1,0 +1,52 @@
+{
+  "slug": "arduino-ir-receiver-remote",
+  "title": "Arduino: decode any IR remote with the IRremote library",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; runs IRremote and maps button codes to actions",
+      "est_usd": 18.0
+    },
+    {
+      "item": "VS1838B IR receiver module (3-pin, metal can; TSOP38238 equivalent)",
+      "qty": 1,
+      "purpose": "Demodulates 38 kHz IR signals from any remote into a digital pulse train",
+      "est_usd": 1.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 3,
+      "purpose": "VCC(5V), GND, OUT -> D2 (interrupt-capable pin, required)",
+      "est_usd": 1.0
+    },
+    {
+      "item": "Any IR remote (TV, AC, LED strip remote)",
+      "qty": 1,
+      "purpose": "The input device; most households already have one",
+      "est_usd": 0.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "The module's 3 pins straddle the center channel cleanly"
+    },
+    {
+      "item": "Magnifying goggles or loupe",
+      "qty": 1,
+      "purpose": "Pin labels on the metal can are small and clone pin orders vary"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check VCC/GND polarity before blaming the library for silence"
+    },
+    {
+      "item": "100 nF ceramic capacitor",
+      "qty": 1,
+      "purpose": "Across VCC/GND on the receiver to kill electrical noise when using cheap supplies"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "arduino-ds3231-rtc-alarms",
+  "title": "Arduino: real timekeeping and alarms with the DS3231 RTC",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "The board reading the RTC over I2C and handling the alarm interrupt.",
+      "est_usd": 25
+    },
+    {
+      "item": "DS3231 RTC module (ZS-042 red breakout, CR2032 holder)",
+      "qty": 1,
+      "purpose": "The temperature-compensated real-time clock with two hardware alarms.",
+      "est_usd": 3
+    },
+    {
+      "item": "CR2032 coin cell battery",
+      "qty": 1,
+      "purpose": "Backup power so the time survives USB unplug (or a LIR2032 if your board has the charging circuit).",
+      "est_usd": 2
+    },
+    {
+      "item": "Jumper wires (4 pack male-to-male)",
+      "qty": 1,
+      "purpose": "VCC, GND, SDA (A4), SCL (A5) plus SQW-to-D2 for the alarm interrupt.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the module and shares the I2C lines while testing.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Meter the coin cell (3.0V+ healthy) when the clock starts losing time on power cycles.",
+      "est_usd": 15
+    },
+    {
+      "item": "LIR2032 rechargeable coin cell",
+      "qty": 1,
+      "purpose": "The cell the ZS-042 charging circuit expects; removes the CR2032-on-charger leak worry.",
+      "est_usd": 2
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if the header pins on the module came loose or unsoldered.",
+      "est_usd": 25
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Tidying the I2C leads if you make custom-length runs.",
+      "est_usd": 12
+    },
+    {
+      "item": "Second DS3231 module",
+      "qty": 1,
+      "purpose": "Comparing two clocks' drift teaches more than one ever will.",
+      "est_usd": 3
+    }
+  ]
+}

@@ -7,7 +7,7 @@ track: foundations
 languages: [arduino, esp32, micropython, python]
 difficulty: beginner
 time: "10 min"
-tags: ["arduino", "beginner", "led", "gpio"]
+tags: ["arduino", "led", "gpio"]
 bookIds: ["arduino-robotics"]
 ---
 

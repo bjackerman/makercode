@@ -170,6 +170,59 @@ const canonical = new URL(Astro.url.pathname, Astro.site).toString();
         color: var(--muted);
         border-radius: 0 var(--radius) var(--radius) 0;
       }
+      .prose table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.25rem 0;
+        font-size: 0.95rem;
+      }
+      .prose th, .prose td {
+        border: 1px solid var(--border);
+        padding: 0.5rem 0.75rem;
+        text-align: left;
+      }
+      .prose th {
+        background: var(--surface);
+        font-weight: 600;
+      }
+      /* wiring table enrichment */
+      .prose .wiring-table { border: 2px solid var(--fg); border-width: 2px 1px; }
+      .prose .wiring-table th { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+      .prose .wiring-table td { position: relative; }
+      .prose .wf-row td:first-child { border-left: 4px solid var(--wire, transparent); }
+      .pin-chip {
+        display: inline-block;
+        font-family: var(--mono);
+        font-size: 0.82em;
+        font-weight: 600;
+        padding: 0.05rem 0.45rem;
+        border-radius: 4px;
+        background: var(--pc, #eceff3);
+        color: #fff;
+        border: 1px solid rgba(0,0,0,0.18);
+      }
+      .pf-gnd, .pf-en { color: #fff; }
+      .wire-legend {
+        display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem;
+        align-items: center;
+        font-size: 0.8rem; color: var(--muted);
+        padding: 0.35rem 0.6rem;
+        border: 1px dashed var(--border);
+        border-bottom: 0;
+        border-radius: var(--radius) var(--radius) 0 0;
+        background: var(--surface);
+      }
+      .wl-title { font-weight: 600; }
+      .wl-item { display: inline-flex; align-items: center; gap: 0.3rem; }
+      .wl-dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; background: var(--c); }
+      .prose tbody tr:nth-child(even) {
+        background: var(--surface);
+      }
+      .prose img {
+        max-width: 100%;
+        border-radius: var(--radius);
+        border: 1px solid var(--border);
+      }
       ul, ol { padding-left: 1.4rem; }
       li { margin: 0.25rem 0; }
       .btn {

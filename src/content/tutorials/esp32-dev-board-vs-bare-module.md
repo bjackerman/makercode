@@ -7,7 +7,7 @@ track: power
 languages: [esp32, arduino]
 difficulty: beginner
 time: "15 min"
-tags: ["esp32", "battery", "hardware", "modules", "low-power"]
+tags: ["esp32", "battery", "modules", "low-power"]
 bookIds: ["iot-with-esp32"]
 ---
 

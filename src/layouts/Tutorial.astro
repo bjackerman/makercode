@@ -10,8 +10,21 @@ interface Props {
   time?: string;
   tags?: string[];
   languages?: string[];
+  hasWiringSvg?: boolean;
+  slug?: string;
+  manifest?: { needed?: { item: string; qty: number; purpose?: string; est_usd?: number }[]; nice_to_have?: { item: string; est_usd?: number }[] } | null;
+  totalUsd?: number;
+  prevSlug?: string | null;
+  prevTitle?: string | null;
+  nextSlug?: string | null;
+  nextTitle?: string | null;
 }
-const { title, description, pubDate, updated, platform, difficulty, time, tags = [], languages = [] } = Astro.props;
+const {
+  title, description, pubDate, updated, platform, difficulty, time,
+  tags = [], languages = [], hasWiringSvg = false, slug,
+  manifest = null, totalUsd = 0,
+  prevSlug = null, prevTitle = null, nextSlug = null, nextTitle = null,
+} = Astro.props;
 const fmt = (d?: Date) =>
   d ? d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }) : null;
 const langLabels = {
@@ -49,6 +62,12 @@ const langLabels = {
     </header>
     <div class="prose">
       <slot />
+      {hasWiringSvg && slug && (
+        <figure class="wiring-fig" id="wiring-fig" data-slug={slug} hidden>
+          <img src={`/wiring/${slug}.svg`} alt={`Wiring diagram for ${title}`} loading="lazy" width="780" height="400" />
+          <figcaption>Wiring diagram (auto-generated from the table below).</figcaption>
+        </figure>
+      )}
     </div>
     {tags.length > 0 && (
       <footer class="tut-foot">
@@ -57,6 +76,40 @@ const langLabels = {
           <a class="tag" href={`/tags/${t}`}>#{t}</a>
         ))}
       </footer>
+    )}
+    {manifest && manifest.needed && manifest.needed.length > 0 && (
+      <aside class="cost-box">
+        <div class="cost-head">
+          <span class="cost-title">What this build costs</span>
+          <span class="cost-total">~${totalUsd}</span>
+        </div>
+        <ul class="cost-list">
+          {manifest.needed.map((item) => (
+            <li>
+              <span class="cost-item">{item.item}</span>
+              <span class="cost-qty">×{item.qty}</span>
+              <span class="cost-usd">{item.est_usd ? `$${item.est_usd}` : ''}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="cost-note">Prices are rough street prices in USD; parts are reused across tutorials. The workshop extras (soldering iron, helping hands, multimeter) are one-time buys listed in the Nice to have section.</p>
+      </aside>
+    )}
+    {(prevSlug || nextSlug) && (
+      <nav class="tut-nav">
+        {prevSlug && (
+          <a class="tut-nav-prev" href={`/tutorials/${prevSlug}`}>
+            <span class="tut-nav-label">Previous</span>
+            <span class="tut-nav-title">{prevTitle}</span>
+          </a>
+        )}
+        {nextSlug && (
+          <a class="tut-nav-next" href={`/tutorials/${nextSlug}`}>
+            <span class="tut-nav-label">Next</span>
+            <span class="tut-nav-title">{nextTitle}</span>
+          </a>
+        )}
+      </nav>
     )}
   </article>
   <style>
@@ -118,8 +171,111 @@ const langLabels = {
       border: 0;
       border-radius: 0;
     }
+
+    /* Parts cost box */
+    .cost-box {
+      margin-top: 2rem;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+    }
+    .cost-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.6rem;
+    }
+    .cost-title { font-weight: 650; }
+    .cost-total {
+      font-family: var(--mono);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .cost-list { list-style: none; padding: 0; margin: 0; }
+    .cost-list li {
+      display: flex;
+      gap: 0.6rem;
+      align-items: baseline;
+      padding: 0.22rem 0;
+      font-size: 0.92rem;
+    }
+    .cost-item { flex: 1; }
+    .cost-qty { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+    .cost-usd { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); min-width: 3rem; text-align: right; }
+    .cost-note { font-size: 0.8rem; color: var(--muted); margin: 0.6rem 0 0; }
+
+    /* Prev/next tutorial nav */
+    .tut-nav {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .tut-nav a {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.8rem 1rem;
+      text-decoration: none;
+    }
+    .tut-nav a:hover { border-color: var(--accent); text-decoration: none; }
+    .tut-nav-next { text-align: right; }
+    .tut-nav-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .tut-nav-title { color: var(--accent); font-weight: 600; font-size: 0.95rem; line-height: 1.3; }
+    @media (max-width: 640px) {
+      .tut-nav { grid-template-columns: 1fr; }
+      .tut-nav-next { text-align: left; }
+    }
+  </style>
+  <style>
+    .copy-btn {
+      position: absolute;
+      top: 0.5rem;
+      right: 0.5rem;
+      background: rgba(255,255,255,0.08);
+      color: #c9d1d9;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 4px;
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      padding: 0.2rem 0.55rem;
+      cursor: pointer;
+      opacity: 0.85;
+    }
+    .copy-btn:hover { background: rgba(255,255,255,0.15); color: #fff; }
+    .copy-btn.copied { color: #7ee787; border-color: #7ee78755; }
+    .wiring-fig { margin: 1.5rem 0; }
+    .wiring-fig img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius); background: #fafbfc; }
+    .wiring-fig figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
   </style>
   <script>
+    // Place the auto-generated wiring diagram right after the 'Wiring' heading.
+    function placeWiringFig() {
+      const fig = document.getElementById('wiring-fig');
+      if (!fig) return;
+      const headings = document.querySelectorAll('.prose h2');
+      for (const h of headings) {
+        if (/wiring|connection|hook/i.test(h.textContent || '')) {
+          h.insertAdjacentElement('afterend', fig);
+          fig.hidden = false;
+          return;
+        }
+      }
+      // No wiring heading found: leave hidden (stays at bottom, harmless).
+      fig.hidden = false;
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', placeWiringFig);
+    } else {
+      placeWiringFig();
+    }
     // Group consecutive <pre> elements whose <code> class starts with
     // "language-" into a tabbed code block. The first language becomes
     // the active tab. No build step, no markdown tricks.
@@ -215,6 +371,41 @@ const langLabels = {
         document.addEventListener('DOMContentLoaded', groupCodeBlocks);
       } else {
         groupCodeBlocks();
+      }
+    })();
+
+    // Copy buttons on standalone code blocks
+    (function () {
+      function addCopyButtons() {
+        document.querySelectorAll('.tutorial .prose pre').forEach((pre) => {
+          if (pre.closest('.code-tabs')) return; // tabs handle their own
+          if (pre.querySelector('.copy-btn')) return;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'copy-btn';
+          btn.textContent = 'Copy';
+          btn.setAttribute('aria-label', 'Copy code');
+          btn.addEventListener('click', async () => {
+            const code = pre.querySelector('code');
+            const text = code ? code.textContent : pre.textContent;
+            try {
+              await navigator.clipboard.writeText(text || '');
+              btn.textContent = 'Copied!';
+              btn.classList.add('copied');
+              setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1600);
+            } catch {
+              btn.textContent = 'Ctrl+C';
+              setTimeout(() => { btn.textContent = 'Copy'; }, 1600);
+            }
+          });
+          pre.style.position = 'relative';
+          pre.appendChild(btn);
+        });
+      }
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', addCopyButtons);
+      } else {
+        addCopyButtons();
       }
     })();
   </script>

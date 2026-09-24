@@ -7,7 +7,7 @@ track: outputs
 languages: [esp32, arduino]
 difficulty: beginner
 time: "30 min"
-tags: ["esp32", "ws2812b", "neopixels", "leds"]
+tags: ["esp32", "ws2812b", "neopixels", "led"]
 bookIds: []
 ---
 

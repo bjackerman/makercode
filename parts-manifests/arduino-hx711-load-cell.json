@@ -1,0 +1,68 @@
+{
+  "slug": "arduino-hx711-load-cell",
+  "title": "Arduino: build a digital scale with a load cell and HX711",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; reads the HX711 and converts counts to grams",
+      "est_usd": 18.0
+    },
+    {
+      "item": "Load cell, 5 kg bar type (four wire: red/black/white/green)",
+      "qty": 1,
+      "purpose": "The weight sensor; strain gauge bridge, pick capacity for the job",
+      "est_usd": 8.0
+    },
+    {
+      "item": "HX711 breakout board (green, 24-bit ADC amp)",
+      "qty": 1,
+      "purpose": "Amplifies and digitizes the load cell's millivolt signal",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Rigid mounting plate + 4 spacers (or 3D printed load cell brackets)",
+      "qty": 1,
+      "purpose": "Lets the cell flex; flat-screwed cells read nothing useful",
+      "est_usd": 4.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 6,
+      "purpose": "HX711 to Arduino: VCC, GND, DT(D3), SCK(D2), plus load cell terminal connections",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Crimping/soldering load cell wires into the HX711 screw terminals for a durable build"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for the screw terminals"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify continuity between load cell wires and HX711 terminals after assembly"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The HX711's analog front end is a sensitive part worth the two seconds of caution"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "esp32-static-ip-mdns",
+  "title": "ESP32: assign a static IP and reserve it in the router",
+  "needed": [
+    {
+      "item": "ESP32 dev board with Wi-Fi (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "The device getting the fixed IP address.",
+      "est_usd": 10
+    },
+    {
+      "item": "Micro-USB (or USB-C, board-dependent) power cable + USB power supply",
+      "qty": 1,
+      "purpose": "Powering the board; the tutorial's only hardware requirement.",
+      "est_usd": 5
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Rules out brown-out reboots masquerading as network problems.",
+      "est_usd": 15
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Only needed if this tutorial is combined with a wired sensor project.",
+      "est_usd": 12
+    }
+  ]
+}

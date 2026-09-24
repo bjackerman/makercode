@@ -7,7 +7,7 @@ track: foundations
 languages: [arduino, esp32, micropython, python]
 difficulty: beginner
 time: "15 min"
-tags: ["arduino", "analog", "potentiometer", "beginner"]
+tags: ["arduino", "analog", "potentiometer"]
 bookIds: ["arduino-robotics"]
 ---
 

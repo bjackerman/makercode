@@ -1,0 +1,84 @@
+{
+  "slug": "esp32-pulse-counter-energy-meter",
+  "title": "ESP32: count LED pulses on your utility meter to track kWh",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC or clone)",
+      "qty": 1,
+      "purpose": "Counts meter LED pulses on a hardware interrupt and computes kWh and watts",
+      "est_usd": 12.0
+    },
+    {
+      "item": "Photoresistor module (LM393 comparator LDR board)",
+      "qty": 1,
+      "purpose": "Sees the meter's blinking imp/kWh LED and outputs a clean digital edge",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Bare LDR (GL5528) + 10K resistor",
+      "qty": 1,
+      "purpose": "Alternative to the module: divider version of the same sensor",
+      "est_usd": 1.1
+    },
+    {
+      "item": "Tape or opaque cover (e.g. a film canister)",
+      "qty": 1,
+      "purpose": "Blocks room light so only the meter LED triggers pulses",
+      "est_usd": 0.0
+    },
+    {
+      "item": "USB cable + phone charger",
+      "qty": 1,
+      "purpose": "Power near the meter, long-term",
+      "est_usd": 5.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 3,
+      "purpose": "Sensor module to ESP32 connections",
+      "est_usd": 1.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Attaching long leads to the LDR for the meter cabinet run"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron between joints"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds LDR leads while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare board"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the fine imp/kWh marking on the meter face"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps solder blobs off the desk"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean leads on the sensor run"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check the sensor module's output swings when the LED blinks"
+    }
+  ]
+}

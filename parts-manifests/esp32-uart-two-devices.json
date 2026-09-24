@@ -1,0 +1,78 @@
+{
+  "slug": "esp32-uart-two-devices",
+  "title": "ESP32: talk to GPS, GSM, or another MCU over UART2",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC or DOIT clone)",
+      "qty": 1,
+      "purpose": "The board providing UART2 (GPIO 16 RX / GPIO 17 TX) for the serial link",
+      "est_usd": 8.0
+    },
+    {
+      "item": "NEO-6M or NEO-M8N GPS module with patch antenna",
+      "qty": 1,
+      "purpose": "Option A UART device: streams NMEA sentences at 9600 baud for the location demo",
+      "est_usd": 12.0
+    },
+    {
+      "item": "SIM800L GSM module",
+      "qty": 1,
+      "purpose": "Option B UART device: AT-command modem for the no-Wi-Fi path",
+      "est_usd": 10.0
+    },
+    {
+      "item": "Second ESP32 dev board (for the chip-to-chip demo)",
+      "qty": 1,
+      "purpose": "Option C UART device: the other end of the crossed TX/RX link",
+      "est_usd": 8.0
+    },
+    {
+      "item": "Jumper wires, female-female",
+      "qty": 4,
+      "purpose": "VCC, GND, and the two crossed signal wires between the boards",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the module ships with a bare header strip"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe parking spot for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while joints cool"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling bare GSM and GPS modules"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny pin silkscreen on cheap breakouts"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps solder splashes off the desk"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends on power leads for the SIM800L"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Confirm 4 V reaches the GSM module under transmit load"
+    }
+  ]
+}

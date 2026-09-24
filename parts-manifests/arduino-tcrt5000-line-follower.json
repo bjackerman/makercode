@@ -1,0 +1,89 @@
+{
+  "slug": "arduino-tcrt5000-line-follower",
+  "title": "Arduino: line-follower with the TCRT5000 array and PID",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "Runs the PID control loop on a fixed sample time",
+      "est_usd": 18.0
+    },
+    {
+      "item": "2WD robot chassis kit (yellow TT motors, wheels, battery holder)",
+      "qty": 1,
+      "purpose": "The differential-drive base",
+      "est_usd": 15.0
+    },
+    {
+      "item": "L298N motor driver module",
+      "qty": 1,
+      "purpose": "Drives the two DC motors with PWM speed control",
+      "est_usd": 2.0
+    },
+    {
+      "item": "TCRT5000 IR reflectance sensor module with AO pin (x3, or one 3-channel board)",
+      "qty": 3,
+      "purpose": "Analog line-position sensing for the weighted error signal",
+      "est_usd": 4.0
+    },
+    {
+      "item": "2x 18650 cells + holder (7.4V)",
+      "qty": 1,
+      "purpose": "Motor supply; the L298N needs more than 4x AA can give",
+      "est_usd": 8.0
+    },
+    {
+      "item": "Black electrical tape + white poster board",
+      "qty": 1,
+      "purpose": "The track",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 10,
+      "purpose": "Sensor AO lines, L298N control lines, power"
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Header work on the TCRT5000 sensor boards"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds headers straight while soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for motor and battery leads"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Check battery voltage under motor load"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Standard handling protection"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Close-up sensor pot adjustment"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protects the bench"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "esp32-apds9960-gesture",
+  "title": "ESP32: gesture, proximity, and color sensing with the APDS9960",
+  "needed": [
+    {
+      "item": "ESP32 dev board",
+      "qty": 1,
+      "purpose": "The brain; drives the APDS9960 over I2C (SDA 21, SCL 22) and handles the IRQ line",
+      "est_usd": 10.0
+    },
+    {
+      "item": "APDS9960 breakout (SparkFun or GY-9960 clone)",
+      "qty": 1,
+      "purpose": "Gesture, proximity, and RGB sensing behind one fixed 0x39 I2C address",
+      "est_usd": 4.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 5,
+      "purpose": "VCC (3.3V only), GND, SCL, SDA, and IRQ (GPIO 4) connections",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Confirm the module's VCC rail is actually 3.3V before first power-up"
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Tidy I2C bus while testing gestures at the bench"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends for solid I2C connections"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the breakout has an unsoldered header"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while the joints cool"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The sensor die is exposed on these boards; worth the caution"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    }
+  ]
+}

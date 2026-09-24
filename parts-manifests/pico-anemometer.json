@@ -1,0 +1,76 @@
+{
+  "slug": "pico-anemometer",
+  "title": "Pico: measure wind speed with an anemometer",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico or Pico W",
+      "qty": 1,
+      "purpose": "Counts reed-switch pulses on GP14 with an interrupt and converts to wind speed",
+      "est_usd": 6.0
+    },
+    {
+      "item": "Cup anemometer with reed-switch output (SPG-30 style or Davis 6410)",
+      "qty": 1,
+      "purpose": "The wind sensor: one contact closure per rotor revolution",
+      "est_usd": 15.0
+    },
+    {
+      "item": "2-core outdoor cable or jumper wires",
+      "qty": 1,
+      "purpose": "Switch terminals to GP14 and GND (sensor kits usually include a lead)",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Pole mount (1 inch PVC pipe section + hose clamp)",
+      "qty": 1,
+      "purpose": "Gets the cups into clean air above roofline clutter"
+    },
+    {
+      "item": "Weatherproof junction box or cable gland",
+      "qty": 1,
+      "purpose": "Permanent install: keeps rain off the terminals"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the sensor cable needs attaching to the terminal block"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Parking the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the cable while tinning"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare Pico"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny terminal labels"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps resin off the bench"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends on the 2-core cable"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Continuity test to find the switch pair that clicks"
+    }
+  ]
+}

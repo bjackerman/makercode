@@ -7,7 +7,7 @@ track: sensors
 languages: [esp32, arduino, micropython, python]
 difficulty: beginner
 time: "20 min"
-tags: ["esp32", "dht22", "sensors", "arduino"]
+tags: ["esp32", "dht22", "sensor", "arduino"]
 bookIds: ["iot-with-esp32"]
 ---
 
@@ -211,3 +211,9 @@ one of:
 
 The MQTT version is in the book *IoT with ESP32* (linked from the books page).
 The OLED version is one of the next tutorials on this site.
+
+## What to build next
+
+- The **BME280 tutorial** is the I2C upgrade when accuracy matters.
+- The **OLED tutorial** displays the readings.
+- The book *IoT with ESP32* bundles the sensor tutorials.

@@ -1,0 +1,67 @@
+{
+  "slug": "esp32-ads1115-16bit-adc",
+  "title": "ESP32: read bridge sensors with the ADS1115 in differential mode",
+  "needed": [
+    {
+      "item": "ESP32 dev board",
+      "qty": 1,
+      "purpose": "The brain; drives the ADS1115 over I2C (SDA 21, SCL 22) and runs the benchmark",
+      "est_usd": 10.0
+    },
+    {
+      "item": "ADS1115 breakout (Adafruit or GY-ADS1115 clone)",
+      "qty": 1,
+      "purpose": "16-bit ADC with programmable gain amplifier and differential inputs",
+      "est_usd": 4.0
+    },
+    {
+      "item": "Bridge-type sensor (bare load cell, strain gauge, or instrumentation-amp module)",
+      "qty": 1,
+      "purpose": "The differential signal source; a 10k potentiometer + series resistor stands in for bench testing",
+      "est_usd": 8.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 6,
+      "purpose": "I2C bus plus A0/A1 differential sensor connections",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Measure the bridge's actual output span before picking a gain"
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Short, clean sensor runs during testing"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean ends and twisted A+/A- pairs"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the breakout came with an unsoldered header"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The ADS1115's analog front end is a sensitive part worth the two seconds of caution"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    }
+  ]
+}

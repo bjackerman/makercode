@@ -1,0 +1,75 @@
+{
+  "slug": "arduino-light-follower-robot",
+  "title": "Arduino: build a light-following robot with LDRs",
+  "needed": [
+    {
+      "item": "Arduino Uno",
+      "qty": 1,
+      "purpose": "Reads both LDR eyes and drives the motors (Nano works with same code)",
+      "est_usd": 10
+    },
+    {
+      "item": "2WD robot chassis kit (yellow TT motors, wheels, battery holder)",
+      "qty": 1,
+      "purpose": "The drivetrain; same kit as the line-follower robot",
+      "est_usd": 15
+    },
+    {
+      "item": "L298N motor driver module",
+      "qty": 1,
+      "purpose": "Drives the two DC motors from Arduino logic",
+      "est_usd": 2
+    },
+    {
+      "item": "LDR (photoresistor) or analog-output LDR module",
+      "qty": 2,
+      "purpose": "Left and right light eyes; must be analog, not comparator boards",
+      "est_usd": 2
+    },
+    {
+      "item": "10k ohm resistors",
+      "qty": 2,
+      "purpose": "Voltage divider legs for the two LDRs",
+      "est_usd": 1
+    },
+    {
+      "item": "18650 battery pack (2-cell, 7.4V)",
+      "qty": 1,
+      "purpose": "Motor power on the chassis",
+      "est_usd": 8
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 12,
+      "purpose": "Module and sensor wiring",
+      "est_usd": 2
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Trimming LDR legs and battery leads"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Confirming the divider actually divides before the robot runs"
+    },
+    {
+      "item": "Helping hands / small vise",
+      "qty": 1,
+      "purpose": "Holding the baffle while glue sets"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Bench discipline while handling the Uno"
+    },
+    {
+      "item": "Hot glue gun",
+      "qty": 1,
+      "purpose": "Mounting LDRs, baffle, and leads on the chassis"
+    }
+  ]
+}

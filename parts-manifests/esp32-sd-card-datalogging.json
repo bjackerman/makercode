@@ -1,0 +1,83 @@
+{
+  "slug": "esp32-sd-card-datalogging",
+  "title": "ESP32: log sensor data to a microSD card",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Reads sensors and writes files over SPI with the built-in SD library.",
+      "est_usd": 10
+    },
+    {
+      "item": "MicroSD card module (SPI, level-shifted)",
+      "qty": 1,
+      "purpose": "The card socket with level shifting; CS/SCK/MOSI/MISO interface.",
+      "est_usd": 2
+    },
+    {
+      "item": "MicroSD card, 8-16 GB, Class 10",
+      "qty": 1,
+      "purpose": "The storage; FAT32 format required (32 GB is the FAT32 ceiling).",
+      "est_usd": 8
+    },
+    {
+      "item": "10k potentiometer",
+      "qty": 1,
+      "purpose": "Demo analog sensor for the logging sketch (stands in for your real sensor).",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (6)",
+      "qty": 6,
+      "purpose": "SPI bus (CS, SCK, MOSI, MISO) plus power and the analog demo input.",
+      "est_usd": 2
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "SD modules often ship with unsoldered pin headers."
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron."
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the header pins while soldering."
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during the header-soldering step."
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Cards and modules survive carelessness, the ESP32 behind them does not."
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "The silkscreen pin labels on these modules are tiny."
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "For cut-to-length permanent wiring."
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Check the module's VCC requirement (3.3 V vs 5 V input) before first power-up."
+    },
+    {
+      "item": "DS3231 RTC module",
+      "qty": 1,
+      "purpose": "Battery-backed timestamps for loggers that boot with no Wi-Fi."
+    }
+  ]
+}

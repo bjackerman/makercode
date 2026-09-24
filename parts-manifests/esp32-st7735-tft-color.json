@@ -1,0 +1,68 @@
+{
+  "slug": "esp32-st7735-tft-color",
+  "title": "ESP32: draw graphics and text on a color TFT (ST7735/ST7789)",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit, e.g. DOIT ESP32 DevKit V1)",
+      "qty": 1,
+      "purpose": "The board driving the TFT over hardware SPI.",
+      "est_usd": 10
+    },
+    {
+      "item": "ST7735 1.8 inch TFT module, 128x160 (pre-soldered header)",
+      "qty": 1,
+      "purpose": "The color display; the tutorial's init-flag variants (BLACKTAB/GREENTAB) map to these modules.",
+      "est_usd": 6
+    },
+    {
+      "item": "Jumper wires (female-to-male, pack of 10+)",
+      "qty": 1,
+      "purpose": "Eight signal/power connections from module to board.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the module steady while testing.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Second TFT module (one ST7735, one ST7789 240x240)",
+      "qty": 1,
+      "purpose": "Comparing two panels makes the init-variant problem obvious and cheap to solve.",
+      "est_usd": 9
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Confirm VCC is really 3.3V before the first power-up.",
+      "est_usd": 15
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if the module shipped with an unsoldered header.",
+      "est_usd": 25
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering it to the module.",
+      "est_usd": 10
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Cheap insurance when handling bare display driver boards.",
+      "est_usd": 7
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny silkscreen pin labels on the TFT module's header.",
+      "est_usd": 12
+    }
+  ]
+}

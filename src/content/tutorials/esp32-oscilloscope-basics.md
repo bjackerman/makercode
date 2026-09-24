@@ -7,7 +7,7 @@ track: tools
 languages: [esp32, arduino]
 difficulty: beginner
 time: "25 min"
-tags: ["esp32", "debugging", "oscilloscope", "pwm", "tools"]
+tags: ["esp32", "debugging", "oscilloscope", "pwm"]
 bookIds: ["iot-with-esp32"]
 ---
 

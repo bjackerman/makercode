@@ -1,0 +1,62 @@
+{
+  "slug": "raspberry-pi-mjpeg-stream",
+  "title": "Raspberry Pi: live camera stream in the browser with Picamera2 MJPEG",
+  "needed": [
+    {
+      "item": "Raspberry Pi 4 or Pi 5 (Pi 3 / Zero 2 W works at 720p)",
+      "qty": 1,
+      "purpose": "Serves the MJPEG stream; CPU load is mostly the per-frame JPEG encode",
+      "est_usd": 55
+    },
+    {
+      "item": "Camera Module v3 (or v2)",
+      "qty": 1,
+      "purpose": "The video source",
+      "est_usd": 25
+    },
+    {
+      "item": "CSI ribbon cable (ships with camera; 22-to-15-pin adapter on Pi 5 with v1/v2 cams)",
+      "qty": 1,
+      "purpose": "Connects camera module to the Pi's CSI port",
+      "est_usd": 5
+    },
+    {
+      "item": "microSD card (32 GB, A1 class)",
+      "qty": 1,
+      "purpose": "Raspberry Pi OS Bookworm boot media with python3-picamera2",
+      "est_usd": 10
+    },
+    {
+      "item": "USB-C power supply (official, 3A+)",
+      "qty": 1,
+      "purpose": "Always-on streaming needs stable power; undervolts show up as dropped frames",
+      "est_usd": 8
+    },
+    {
+      "item": "microSD card reader",
+      "qty": 1,
+      "purpose": "Flashing the OS image from a computer",
+      "est_usd": 7
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Pi case with camera mount",
+      "qty": 1,
+      "purpose": "Positions the camera at a useful angle for a door/porch/workbench cam",
+      "est_usd": 12
+    },
+    {
+      "item": "Spare microSD card",
+      "qty": 1,
+      "purpose": "Backup of the configured streamer image",
+      "est_usd": 10
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify the PSU if frames drop under load",
+      "est_usd": 15
+    }
+  ]
+}

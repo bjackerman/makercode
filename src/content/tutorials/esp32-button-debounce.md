@@ -7,7 +7,7 @@ track: foundations
 languages: [esp32, arduino, micropython]
 difficulty: beginner
 time: "20 min"
-tags: ["esp32", "buttons", "gpio", "debounce"]
+tags: ["esp32", "button", "gpio", "debounce"]
 bookIds: ["iot-with-esp32"]
 ---
 

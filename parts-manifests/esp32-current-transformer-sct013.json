@@ -1,0 +1,97 @@
+{
+  "slug": "esp32-current-transformer-sct013",
+  "title": "ESP32: measure whole-house AC current with an SCT-013",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC)",
+      "qty": 1,
+      "purpose": "Reads the biased CT signal on ADC1 and computes RMS amps",
+      "est_usd": 8.0
+    },
+    {
+      "item": "SCT-013-030 current transformer (30A, built-in burden, 1V output)",
+      "qty": 1,
+      "purpose": "Clamps around one main-feed conductor; simplest variant to wire",
+      "est_usd": 12.0
+    },
+    {
+      "item": "SCT-013-000 current transformer (100A, no burden)",
+      "qty": 1,
+      "purpose": "Alternative for mains feeds above 30A; needs the external burden resistor",
+      "est_usd": 11.0
+    },
+    {
+      "item": "Burden resistor, 33 ohm 1/4W",
+      "qty": 1,
+      "purpose": "Converts CT secondary current to voltage (SCT-013-000 variant only)",
+      "est_usd": 0.1
+    },
+    {
+      "item": "Bias divider resistors, 10K ohm 1/4W",
+      "qty": 2,
+      "purpose": "Lifts the AC signal to 1.65V mid-rail so the full AC waveform fits the 0-3.3V ADC window",
+      "est_usd": 0.2
+    },
+    {
+      "item": "Electrolytic capacitor, 10 uF",
+      "qty": 1,
+      "purpose": "Stabilizes the bias midpoint against ADC sampling noise",
+      "est_usd": 0.2
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Assembling the bias network without soldering",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 6,
+      "purpose": "Bias network to ESP32 connections",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify the divider midpoint reads 1.65V before trusting any readings",
+      "est_usd": 20.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Hardwiring the bias network for permanent installation"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron between joints"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds resistor leads while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare ESP32 module"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading resistor color bands accurately (33R vs 330R misreads)"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps solder blobs off the desk"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean leads on the resistor network and sensor wires"
+    }
+  ]
+}

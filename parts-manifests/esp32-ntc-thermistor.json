@@ -1,0 +1,78 @@
+{
+  "slug": "esp32-ntc-thermistor",
+  "title": "ESP32: read temperature with a $1 NTC thermistor (Steinhart-Hart done simply)",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC or clone)",
+      "qty": 1,
+      "purpose": "Reads the divider on an ADC1 pin and runs the beta equation",
+      "est_usd": 12.0
+    },
+    {
+      "item": "10K NTC thermistor, B = 3950 (MF52 or MF58 bead type)",
+      "qty": 1,
+      "purpose": "The temperature sensor itself; $1 and nearly indestructible",
+      "est_usd": 1.0
+    },
+    {
+      "item": "10K resistor, 1%",
+      "qty": 1,
+      "purpose": "The fixed half of the divider; its error is your permanent error so buy 1%",
+      "est_usd": 0.1
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Assembling the divider without soldering",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 3,
+      "purpose": "Divider to ESP32 connections",
+      "est_usd": 1.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Sanity-check the divider voltage against the printed millivolts and measure the real 3.3V rail"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Attaching longer leads to the thermistor for a remote location"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron between joints"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds thermistor leads while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare board"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading resistor color bands (1% vs 5% band misread)"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Keeps solder blobs off the desk"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean leads on the thermistor"
+    }
+  ]
+}

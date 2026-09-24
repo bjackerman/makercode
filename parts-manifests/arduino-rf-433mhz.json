@@ -1,0 +1,98 @@
+{
+  "slug": "arduino-rf-433mhz",
+  "title": "Arduino: receive 433 MHz RF remote signals and replay them",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "Decodes received signals and drives the transmitter.",
+      "est_usd": 20
+    },
+    {
+      "item": "RXB6 / WL101-100-243 superheterodyne 433 MHz receiver",
+      "qty": 1,
+      "purpose": "The listen half. Superhet sensitivity is the difference between working and flaky.",
+      "est_usd": 3
+    },
+    {
+      "item": "FS1000A 433 MHz transmitter module",
+      "qty": 1,
+      "purpose": "Replays the captured protocol/value to 433 MHz devices.",
+      "est_usd": 2
+    },
+    {
+      "item": "17.3 cm single-strand wire antennas (2)",
+      "qty": 1,
+      "purpose": "Quarter-wave antennas; without them range is centimeters.",
+      "est_usd": 1
+    },
+    {
+      "item": "433 MHz wireless plug sockets or remote (EV1527 style)",
+      "qty": 1,
+      "purpose": "The signal source to capture and replay.",
+      "est_usd": 8
+    },
+    {
+      "item": "Jumper wires (male-male, 10 pack)",
+      "qty": 1,
+      "purpose": "VCC, GND, DATA for both modules.",
+      "est_usd": 3
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds both modules spaced apart on the bench.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "ANT pad takes a soldered antenna far better than a jammed jumper pin.",
+      "est_usd": 25
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during antenna soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe parking spot for the hot iron.",
+      "est_usd": 8
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the wire antenna vertical while soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Cutting two exact 17.3 cm quarter-wave antennas.",
+      "est_usd": 12
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Confirm 5V rails before blaming the library for dead air.",
+      "est_usd": 15
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Pin silkscreen on the modules is small and occasionally mislabeled.",
+      "est_usd": 12
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Grounded handling for the receiver front end.",
+      "est_usd": 8
+    }
+  ]
+}

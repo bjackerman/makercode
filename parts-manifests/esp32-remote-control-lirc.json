@@ -1,0 +1,101 @@
+{
+  "slug": "esp32-remote-control-lirc",
+  "title": "ESP32: one web page to replace five remotes (web IR blaster)",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Serves the button web page and fires the IR protocol bursts.",
+      "est_usd": 10
+    },
+    {
+      "item": "940 nm IR LED (5 mm)",
+      "qty": 1,
+      "purpose": "The transmitter diode; the same kind inside a TV remote.",
+      "est_usd": 1
+    },
+    {
+      "item": "2N2222 or BC337 NPN transistor",
+      "qty": 1,
+      "purpose": "Switches the LED from 5 V; the range fix a bare GPIO cannot provide.",
+      "est_usd": 0.5
+    },
+    {
+      "item": "220 ohm resistor",
+      "qty": 1,
+      "purpose": "Limits LED current.",
+      "est_usd": 0.1
+    },
+    {
+      "item": "1k ohm resistor",
+      "qty": 1,
+      "purpose": "Limits transistor base current from GPIO 12.",
+      "est_usd": 0.1
+    },
+    {
+      "item": "VS1838B IR receiver module",
+      "qty": 1,
+      "purpose": "Captures the codes you replay (used once, up front; the receiver tutorial's input half).",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (6)",
+      "qty": 6,
+      "purpose": "LED drive circuit and capture-step receiver wiring.",
+      "est_usd": 2
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Prototyping the LED drive circuit before a permanent install.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Soldering the LED pigtail and transistor leads for a permanent install."
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron."
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the LED and transistor leads while soldering."
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering."
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The LED is cheap, the ESP32 behind it is not."
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Telling the LED's long leg (anode) from the short one before soldering."
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Prepping the LED pigtail and transistor leads."
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Verify LED polarity and the 5 V rail before blaming the code."
+    },
+    {
+      "item": "Phone camera",
+      "qty": 1,
+      "purpose": "Shows the IR LED flash as a purple dot: the fastest 'is it firing at all' test."
+    }
+  ]
+}

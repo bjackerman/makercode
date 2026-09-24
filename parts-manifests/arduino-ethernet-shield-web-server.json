@@ -1,0 +1,48 @@
+{
+  "slug": "arduino-ethernet-shield-web-server",
+  "title": "Arduino: Ethernet web server when Wi-Fi is not an option",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; runs the Ethernet library and serves the web page",
+      "est_usd": 18.0
+    },
+    {
+      "item": "W5500 Ethernet module (SPI, 6-pin or magjack version)",
+      "qty": 1,
+      "purpose": "Wired LAN connection; the wired path when Wi-Fi is unavailable or not allowed",
+      "est_usd": 9.0
+    },
+    {
+      "item": "Ethernet patch cable (Cat5e/Cat6)",
+      "qty": 1,
+      "purpose": "Connects the module to a router/switch port",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Breadboard",
+      "qty": 1,
+      "purpose": "Prototype wiring between the Uno and the W5500 module",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Jumper wires (male-male)",
+      "qty": 7,
+      "purpose": "SPI + power connections: VCC, GND, CS(D10), SCK(D13), MOSI(D11), MISO(D12), sensor input",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify the module's 3.3V rail before blaming code; check for brownouts"
+    },
+    {
+      "item": "Helping hands / small vise",
+      "qty": 1,
+      "purpose": "Holds the module steady while jumpering the SPI pins"
+    }
+  ]
+}

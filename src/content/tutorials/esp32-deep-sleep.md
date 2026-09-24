@@ -146,3 +146,9 @@ For "weekend project on a power bank," items 1-3 do not matter.
 
 This is the project I do not cut corners on. The dev board is fine for
 testing; the bare module is what ships.
+
+## What to build next
+
+- The **18650 + TP4056 tutorial** pairs with sleep for multi-month battery builds.
+- The **weather station project** uses deep sleep between readings.
+- The book *IoT with ESP32* bundles the power tutorials.

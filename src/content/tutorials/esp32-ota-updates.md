@@ -167,3 +167,9 @@ version is in the *Learn ESP-IDF* book.
 The single most useful deployment feature for ESP32 projects. Combine this
 with deep sleep (covered in a separate tutorial) and you have a sensor
 network that you can update without unplugging anything.
+
+## What to build next
+
+- The **OTA signing tutorial** secures the update channel.
+- The **NVS storage tutorial** persists state across updates.
+- The book *IoT with ESP32* bundles the foundations.

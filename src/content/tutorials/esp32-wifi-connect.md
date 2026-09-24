@@ -186,3 +186,9 @@ is almost always the router. Two settings to check:
 
 You usually do not need to change these. But if you are deploying ESP32s
 across multiple sites and some of them are flaky, these are the levers.
+
+## What to build next
+
+- The **MQTT tutorial** publishes your first data.
+- The **web server tutorial** serves it to the LAN.
+- The book *IoT with ESP32* bundles the foundations.

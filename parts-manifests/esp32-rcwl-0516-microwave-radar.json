@@ -1,0 +1,77 @@
+{
+  "slug": "esp32-rcwl-0516-microwave-radar",
+  "title": "ESP32: detect motion through walls with the RCWL-0516 radar",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Reads the OUT pin, adds Wi-Fi reporting (ntfy/MQTT) and deep sleep wake-on-motion.",
+      "est_usd": 10
+    },
+    {
+      "item": "RCWL-0516 microwave Doppler radar module",
+      "qty": 1,
+      "purpose": "The motion sensor: 3.18 GHz Doppler radar that fires through plastic and drywall.",
+      "est_usd": 2
+    },
+    {
+      "item": "Jumper wires (3, male-male or male-female)",
+      "qty": 1,
+      "purpose": "VIN, GND, and OUT connections.",
+      "est_usd": 1
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Bench testing and placement experiments before final mounting.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Plastic project enclosure",
+      "qty": 1,
+      "purpose": "The radar fires through plastic, so the finished build hides inside a box (metal kills it)."
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Verify 5V at VIN before blaming anything else."
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "The sensitivity pot and C-T solder pad markings are tiny on the silkscreen."
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if you move the module to soldered leads for a permanent mount."
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe spot for the iron between joints."
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the module leads while soldering."
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during the lead-soldering step."
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Grounded handling while moving the bare module around."
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "For cut-to-length permanent mount leads."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "raspberry-pi-4g-lte-hat",
+  "title": "Raspberry Pi: internet anywhere with a 4G/LTE HAT",
+  "needed": [
+    { "item": "Raspberry Pi 4 Model B (2GB or more)", "qty": 1, "purpose": "The computer getting cellular internet", "est_usd": 45 },
+    { "item": "Waveshare SIM7600E-H 4G DTE HAT", "qty": 1, "purpose": "LTE modem board on the GPIO header", "est_usd": 75 },
+    { "item": "Active data SIM card (data plan)", "qty": 1, "purpose": "Cellular service; APN documented in plan details", "est_usd": 10 },
+    { "item": "LTE magnetic-mount external antenna (SMA)", "qty": 1, "purpose": "Antenna near a window while the Pi sits in the cabinet", "est_usd": 15 },
+    { "item": "Official Raspberry Pi 5V/3A USB-C power supply", "qty": 1, "purpose": "Modem pulls 2A transmit bursts; weak supplies brown out", "est_usd": 12 },
+    { "item": "microSD card 32GB class 10", "qty": 1, "purpose": "OS and logs", "est_usd": 8 }
+  ],
+  "nice_to_have": [
+    { "item": "USB SSD (240GB)", "qty": 1, "purpose": "Durable local log storage that survives link drops" },
+    { "item": "Soldering iron and solder", "qty": 1, "purpose": "Only if headers need soldering (Waveshare ships pre-soldered)" },
+    { "item": "Soldering mat", "qty": 1, "purpose": "Workbench protection" },
+    { "item": "Iron stand", "qty": 1, "purpose": "Safe iron parking" },
+    { "item": "Helping hands (third-hand tool)", "qty": 1, "purpose": "Antenna connector work" },
+    { "item": "Anti-static wristband", "qty": 1, "purpose": "Modem boards are ESD-sensitive" },
+    { "item": "Magnifying goggles", "qty": 1, "purpose": "Reading HAT jumper positions" },
+    { "item": "Wire stripper", "qty": 1, "purpose": "Power pigtail work if needed" },
+    { "item": "Digital multimeter", "qty": 1, "purpose": "Confirming the 5V rail stays above 4.8V during transmit" },
+    { "item": "USB microSD card reader", "qty": 1, "purpose": "Flashing the OS" }
+  ]
+}

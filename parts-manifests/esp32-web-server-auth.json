@@ -1,0 +1,65 @@
+{
+  "slug": "esp32-web-server-auth",
+  "title": "ESP32: add login auth to your web server (session cookies, the right way)",
+  "needed": [
+    {
+      "item": "ESP32 dev board with Wi-Fi (ESP32-DevKitC or DOIT clone)",
+      "qty": 1,
+      "purpose": "Runs the WebServer sketch with session-cookie auth protecting the routes",
+      "est_usd": 8.0
+    },
+    {
+      "item": "Micro-USB data cable",
+      "qty": 1,
+      "purpose": "Uploading the sketch and watching the Serial Monitor",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Relay module (opto-isolated, 1-channel)",
+      "qty": 1,
+      "purpose": "The physical output worth protecting (e.g. a garage door toggle on GPIO 26)"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify relay coil voltage before trusting it with a real door"
+    },
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If the relay module ships with a bare header"
+    },
+    {
+      "item": "Iron stand and helping hands",
+      "qty": 1,
+      "purpose": "For that header work"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling the bare ESP32 module"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading pin labels on relay boards"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "When the iron comes out"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Relay wiring ends"
+    },
+    {
+      "item": "Breadboard and jumper wires",
+      "qty": 1,
+      "purpose": "The relay test circuit before it touches a real door"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "raspberry-pi-mediapipe-gestures",
+  "title": "Raspberry Pi: gesture recognition with MediaPipe",
+  "needed": [
+    {
+      "item": "Raspberry Pi 4 or Pi 5 (64-bit Raspberry Pi OS required)",
+      "qty": 1,
+      "purpose": "Runs MediaPipe hand tracking on the camera feed; 64-bit userland is a hard requirement for the wheel",
+      "est_usd": 55
+    },
+    {
+      "item": "Camera Module v3 (or v2, or USB webcam)",
+      "qty": 1,
+      "purpose": "The video source for hand detection",
+      "est_usd": 25
+    },
+    {
+      "item": "microSD card (32 GB, A1 class)",
+      "qty": 1,
+      "purpose": "Raspberry Pi OS Bookworm 64-bit boot media",
+      "est_usd": 10
+    },
+    {
+      "item": "USB-C power supply (official, 3A+)",
+      "qty": 1,
+      "purpose": "Sustained computer-vision load needs clean power",
+      "est_usd": 8
+    },
+    {
+      "item": "microSD card reader",
+      "qty": 1,
+      "purpose": "Flashing the OS image from a computer",
+      "est_usd": 7
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "If you attach a relay or LED via header pins to wire the gesture actions to real hardware",
+      "est_usd": 30
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds headers steady while soldering",
+      "est_usd": 12
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the camera board during handling",
+      "est_usd": 8
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify relay/LED wiring before the gesture fires it",
+      "est_usd": 15
+    },
+    {
+      "item": "Pi case with camera mount",
+      "qty": 1,
+      "purpose": "Aims the camera consistently so thresholds stay calibrated",
+      "est_usd": 12
+    },
+    {
+      "item": "Spare microSD card",
+      "qty": 1,
+      "purpose": "Snapshot of the working venv and model setup",
+      "est_usd": 10
+    }
+  ]
+}

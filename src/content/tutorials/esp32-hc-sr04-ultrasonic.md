@@ -7,7 +7,7 @@ track: sensors
 languages: [esp32, arduino, micropython, python]
 difficulty: beginner
 time: "20 min"
-tags: ["esp32", "ultrasonic", "hc-sr04", "sensors"]
+tags: ["esp32", "ultrasonic", "hc-sr04", "sensor"]
 bookIds: ["iot-with-esp32"]
 ---
 

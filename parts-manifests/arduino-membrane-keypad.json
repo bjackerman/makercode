@@ -1,0 +1,63 @@
+{
+  "slug": "arduino-membrane-keypad",
+  "title": "Arduino: read a 4x4 membrane keypad with 8 pins",
+  "needed": [
+    {
+      "item": "Arduino Uno",
+      "qty": 1,
+      "purpose": "Runs the matrix scan (Nano works with same code)",
+      "est_usd": 10
+    },
+    {
+      "item": "4x4 membrane keypad matrix",
+      "qty": 1,
+      "purpose": "16 keys on 8 pins, the standard adhesive-back membrane type",
+      "est_usd": 2
+    },
+    {
+      "item": "Jumper wires (female-to-female or female-to-male)",
+      "qty": 8,
+      "purpose": "Keypad ribbon to Arduino header",
+      "est_usd": 2
+    },
+    {
+      "item": "Piezo buzzer",
+      "qty": 1,
+      "purpose": "Key-press beep feedback (membrane keys have no click)",
+      "est_usd": 1
+    },
+    {
+      "item": "Relay module (1-channel 5V)",
+      "qty": 1,
+      "purpose": "The code-lock output: strike, lock, or any switched device",
+      "est_usd": 2
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Continuity-tracing the unlabeled ribbon pinout"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "General bench prep"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding eight wires while probing"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Reading the tiny printed ribbon conductors"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Bench discipline"
+    }
+  ]
+}

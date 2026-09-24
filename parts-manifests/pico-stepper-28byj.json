@@ -1,0 +1,21 @@
+{
+  "slug": "pico-stepper-28byj",
+  "title": "Pico: drive a 28BYJ-48 stepper motor with a ULN2003 driver",
+  "needed": [
+    { "item": "Raspberry Pi Pico RP2040 microcontroller board", "qty": 1, "purpose": "The controller running MicroPython", "est_usd": 4 },
+    { "item": "28BYJ-48 5V unipolar stepper motor with ULN2003 driver board", "qty": 1, "purpose": "The geared stepper and its Darlington-array driver", "est_usd": 3 },
+    { "item": "Female-to-male jumper wires (10-pack)", "qty": 1, "purpose": "Driver board to Pico header connections", "est_usd": 3 },
+    { "item": "5V 2A USB power supply", "qty": 1, "purpose": "Stable power for the motor's 240-320 mA draw through VBUS", "est_usd": 8 }
+  ],
+  "nice_to_have": [
+    { "item": "Soldering iron and solder", "qty": 1, "purpose": "Only if soldering headers; not needed for jumper-wire builds" },
+    { "item": "Silicone soldering mat", "qty": 1, "purpose": "Workbench protection" },
+    { "item": "Iron stand", "qty": 1, "purpose": "Safe iron parking" },
+    { "item": "Helping hands (third-hand tool)", "qty": 1, "purpose": "Holding wires while probing" },
+    { "item": "Anti-static wristband", "qty": 1, "purpose": "Grounded handling of the Pico" },
+    { "item": "Magnifying goggles", "qty": 1, "purpose": "Reading the ULN2003 pin silkscreen" },
+    { "item": "Wire stripper", "qty": 1, "purpose": "Trimming and re-terminating jumpers" },
+    { "item": "Digital multimeter", "qty": 1, "purpose": "Verifying 5V rail and coil continuity" },
+    { "item": "100-470 uF electrolytic capacitor", "qty": 1, "purpose": "Across ULN2003 power pins to buffer motor inrush" }
+  ]
+}

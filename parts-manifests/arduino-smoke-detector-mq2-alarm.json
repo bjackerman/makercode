@@ -1,0 +1,78 @@
+{
+  "slug": "arduino-smoke-detector-mq2-alarm",
+  "title": "Arduino: build a gas alarm with the MQ-2",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; reads the MQ-2's analog and digital outputs and drives the alarm",
+      "est_usd": 18.0
+    },
+    {
+      "item": "MQ-2 gas sensor module (4-pin breakout, DO + AO)",
+      "qty": 1,
+      "purpose": "Smells smoke and combustible gases (LPG, propane, methane, butane)",
+      "est_usd": 3.0
+    },
+    {
+      "item": "Active 5V buzzer",
+      "qty": 1,
+      "purpose": "The alarm sound; beeps on a plain HIGH, no tone() waveform needed",
+      "est_usd": 1.0
+    },
+    {
+      "item": "Red LED + 220 ohm resistor",
+      "qty": 1,
+      "purpose": "Visual alarm indicator",
+      "est_usd": 0.5
+    },
+    {
+      "item": "Breadboard + jumper wires",
+      "qty": 1,
+      "purpose": "Connections between sensor, buzzer, LED, and Arduino",
+      "est_usd": 4.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the module ships with a bare pin header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for solid connections"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify the 5V rail and buzzer polarity"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Protects the sensor element during handling"
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Close-up work on small header pins"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protects the bench from solder splatter"
+    }
+  ]
+}

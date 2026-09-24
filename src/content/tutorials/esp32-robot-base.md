@@ -6,7 +6,7 @@ platform: esp32
 track: projects
 difficulty: advanced
 time: "60 min"
-tags: ["esp32", "robot", "l298n", "motors", "ultrasonic", "project"]
+tags: ["esp32", "robot", "l298n", "motor", "ultrasonic", "project"]
 bookIds: ["iot-with-esp32"]
 languages: [esp32]
 ---

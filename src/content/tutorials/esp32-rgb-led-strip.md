@@ -7,7 +7,7 @@ track: outputs
 languages: [esp32, arduino]
 difficulty: intermediate
 time: "30 min"
-tags: ["esp32", "ws2812b", "neopixels", "leds", "rmt"]
+tags: ["esp32", "ws2812b", "neopixels", "led", "rmt"]
 bookIds: ["iot-with-esp32"]
 ---
 

@@ -7,7 +7,7 @@ track: connectivity
 languages: [arduino, esp32, micropython, python]
 difficulty: intermediate
 time: "30 min"
-tags: ["arduino", "i2c", "wire", "sensors"]
+tags: ["arduino", "i2c", "wire", "sensor"]
 bookIds: ["arduino-robotics"]
 ---
 

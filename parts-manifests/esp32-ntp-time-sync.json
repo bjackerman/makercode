@@ -1,0 +1,30 @@
+{
+  "slug": "esp32-ntp-time-sync",
+  "title": "ESP32: sync time over NTP and handle timezones + DST correctly",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC or clone)",
+      "qty": 1,
+      "purpose": "The brain; syncs wall-clock time over UDP 123",
+      "est_usd": 12.0
+    },
+    {
+      "item": "USB cable + phone charger",
+      "qty": 1,
+      "purpose": "Power; no other hardware needed for this software tutorial",
+      "est_usd": 5.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Raspberry Pi (any always-on Linux box)",
+      "qty": 1,
+      "purpose": "Self-hosted NTP server with chrony so timestamps survive internet outages"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Only if this block is being wired into a larger sensor build"
+    }
+  ]
+}

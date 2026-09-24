@@ -7,7 +7,7 @@ track: outputs
 languages: [arduino, esp32, micropython, python]
 difficulty: beginner
 time: "20 min"
-tags: ["arduino", "servo", "motor", "beginner"]
+tags: ["arduino", "servo", "motor"]
 bookIds: ["arduino-robotics"]
 ---
 

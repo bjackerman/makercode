@@ -1,0 +1,72 @@
+{
+  "slug": "esp32-sound-sensor-analog",
+  "title": "ESP32: read sound level with an analog microphone module",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32 devkit)",
+      "qty": 1,
+      "purpose": "Reads the ADC pin and runs the peak/RMS level math.",
+      "est_usd": 10
+    },
+    {
+      "item": "MAX4466 adjustable-gain electret mic module",
+      "qty": 1,
+      "purpose": "Electret capsule plus amplifier with gain trimpot; outputs the real waveform for level math.",
+      "est_usd": 3
+    },
+    {
+      "item": "Jumper wires (3)",
+      "qty": 3,
+      "purpose": "VCC, GND, and OUT to an ADC1 pin.",
+      "est_usd": 1
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holding the module while you test levels and tune the threshold.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Verify the module's VCC and that OUT idles near the midpoint voltage."
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "The MAX4466 usually ships with the header unsoldered."
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron."
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the module and header while soldering."
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering."
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The electret capsule is happier not zapped."
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "The gain pot and pin labels are small."
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "For the permanent install."
+    }
+  ]
+}

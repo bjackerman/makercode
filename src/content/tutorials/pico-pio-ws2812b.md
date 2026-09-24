@@ -7,7 +7,7 @@ track: outputs
 languages: [micropython, arduino]
 difficulty: advanced
 time: "45 min"
-tags: ["pico", "pio", "ws2812b", "neopixels", "leds"]
+tags: ["pico", "pio", "ws2812b", "neopixels", "led"]
 bookIds: ["pico-micropython"]
 ---
 

@@ -1,0 +1,74 @@
+{
+  "slug": "esp32-load-cell-battery-fuel-gauge",
+  "title": "ESP32: read battery voltage and fuel gauge (MAX17048) instead of guessing",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32, e.g. ESP32 DevKitC)",
+      "qty": 1,
+      "purpose": "The microcontroller reading the fuel gauge over I2C",
+      "est_usd": 8
+    },
+    {
+      "item": "MAX17048 fuel gauge breakout module (e.g. Adafruit MAX17048)",
+      "qty": 1,
+      "purpose": "Real state-of-charge model for the LiPo cell",
+      "est_usd": 2
+    },
+    {
+      "item": "3.7 V single-cell LiPo battery with JST-PH connector (e.g. 1200 mAh)",
+      "qty": 1,
+      "purpose": "The cell the gauge measures",
+      "est_usd": 7
+    },
+    {
+      "item": "Female-to-female jumper wires (10-pack)",
+      "qty": 1,
+      "purpose": "Connect the MAX17048 breakout to the ESP32 I2C pins",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Crimp or solder a JST connector onto bare battery leads"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Prep battery leads before adding the connector"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protect the bench while working on battery leads"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Cross-check gauge voltage at the BAT pin (should agree within 20 mV)"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Safe handling of the fuel gauge breakout"
+    },
+    {
+      "item": "USB inline power meter",
+      "qty": 1,
+      "purpose": "Watch real charge current while testing chargeRate()",
+      "est_usd": 10
+    },
+    {
+      "item": "TP4056 charge board with protection",
+      "qty": 1,
+      "purpose": "Safe charging path for the LiPo (pairs with the 18650/TP4056 tutorial)",
+      "est_usd": 2
+    }
+  ]
+}

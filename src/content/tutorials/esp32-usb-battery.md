@@ -6,7 +6,7 @@ platform: esp32
 track: power
 difficulty: intermediate
 time: "20 min"
-tags: ["esp32", "usb", "battery-bank", "power", "troubleshooting"]
+tags: ["esp32", "usb", "battery-bank", "power"]
 bookIds: ["iot-with-esp32"]
 languages: [esp32, arduino, micropython, python]
 ---

@@ -1,0 +1,56 @@
+{
+  "slug": "esp32-k-type-thermocouple-max6675",
+  "title": "ESP32: read high temperatures with a K-type thermocouple and MAX6675",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-WROOM-32, e.g. ESP32 DevKitC)",
+      "qty": 1,
+      "purpose": "The microcontroller reading the thermocouple",
+      "est_usd": 8
+    },
+    {
+      "item": "MAX6675 breakout module with K-type thermocouple probe",
+      "qty": 1,
+      "purpose": "Cold-junction-compensated ADC for the thermocouple",
+      "est_usd": 5
+    },
+    {
+      "item": "Female-to-female jumper wires (10-pack)",
+      "qty": 1,
+      "purpose": "Connect MAX6675 module to the ESP32 without soldering",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Crimp or solder the probe leads at the terminal block"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Protect the bench while soldering probe leads"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron while working"
+    },
+    {
+      "item": "Multimeter with thermocouple input",
+      "qty": 1,
+      "purpose": "Cross-check MAX6675 readings against a second measurement"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Safe handling of the MAX6675 module"
+    },
+    {
+      "item": "Spare K-type thermocouple probe",
+      "qty": 1,
+      "purpose": "Probes snap at the tip; a $2 spare saves the project"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ track: connectivity
 languages: [esp32]
 difficulty: intermediate
 time: "30 min"
-tags: ["esp32", "https", "tls", "wifi", "api", "cloud"]
+tags: ["esp32", "http", "tls", "wifi", "api", "cloud"]
 bookIds: ["iot-with-esp32"]
 ---
 

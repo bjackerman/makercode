@@ -221,3 +221,9 @@ book. Once you can publish and subscribe, you can wire up dashboards
 ("if temperature > 28 and time is between 14:00 and 18:00, turn on the fan"),
 and you can build a sensor network that does not depend on any cloud
 provider staying in business.
+
+## What to build next
+
+- The **home sensor hub project** ties MQTT into a full dashboard.
+- The **ntfy tutorial** is the notification-side companion.
+- The book *IoT with ESP32* bundles the connectivity tutorials.

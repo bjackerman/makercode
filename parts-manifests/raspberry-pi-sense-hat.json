@@ -1,0 +1,62 @@
+{
+  "slug": "raspberry-pi-sense-hat",
+  "title": "Raspberry Pi: Sense HAT (LEDs, sensors, joystick)",
+  "needed": [
+    {
+      "item": "Raspberry Pi with 40-pin header (Pi 3, 4, or 5)",
+      "qty": 1,
+      "purpose": "The host board; the Sense HAT stacks directly onto its GPIO header with no wiring.",
+      "est_usd": 35
+    },
+    {
+      "item": "Sense HAT board (official Raspberry Pi)",
+      "qty": 1,
+      "purpose": "8x8 LED matrix, 5-way joystick, and four sensors (temperature, humidity, pressure, IMU) on one I2C board.",
+      "est_usd": 40
+    },
+    {
+      "item": "Spare microSD card (16 GB or larger) with Raspberry Pi OS",
+      "qty": 1,
+      "purpose": "Dedicated OS card for the experiment so existing services on the main Pi stay untouched.",
+      "est_usd": 8
+    },
+    {
+      "item": "Official Raspberry Pi USB-C power supply",
+      "qty": 1,
+      "purpose": "Clean 5V/3A supply; aftermarket supplies cause brownouts when the LED matrix is at full brightness.",
+      "est_usd": 10
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Case or mounting plate for Pi + HAT",
+      "qty": 1,
+      "purpose": "Keeps the stacked board flat and protects the exposed joystick and matrix during handling.",
+      "est_usd": 12
+    },
+    {
+      "item": "Heatsink set for the Pi CPU",
+      "qty": 1,
+      "purpose": "Lowers CPU temperature, which slightly shrinks the Sense HAT's self-heating sensor error.",
+      "est_usd": 5
+    },
+    {
+      "item": "Small precision screwdriver kit",
+      "qty": 1,
+      "purpose": "Case screws and standoffs when mounting the HAT into an enclosure.",
+      "est_usd": 15
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The Sense HAT is a bare PCB before mounting; standard static-safe handling.",
+      "est_usd": 8
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Check the 5V pin under load if stacking a second HAT on top of the Sense HAT.",
+      "est_usd": 20
+    }
+  ]
+}

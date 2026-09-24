@@ -7,7 +7,7 @@ track: connectivity
 languages: [esp32]   # Wi-Fi web server is an ESP32 pattern; Uno doesn't do this
 difficulty: intermediate
 time: "45 min"
-tags: ["esp32", "wifi", "web-server", "sensors"]
+tags: ["esp32", "wifi", "web-server", "sensor"]
 bookIds: ["iot-with-esp32"]
 ---
 
@@ -142,3 +142,9 @@ A self-contained sensor dashboard that:
 This is the foundation for a lot of home automation projects. The next steps
 are usually adding more sensors, logging to MQTT, or replacing the HTML
 refresh with WebSockets for smoother updates. All of those are in the books.
+
+## What to build next
+
+- The **LittleFS web server tutorial** replaces string-built HTML.
+- The **MQTT tutorial** moves the data to a broker.
+- The book *IoT with ESP32* bundles the connectivity tutorials.

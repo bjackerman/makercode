@@ -1,0 +1,30 @@
+{
+  "slug": "pico-internal-temp-sensor",
+  "title": "Pico: read the RP2040's built-in temperature sensor",
+  "needed": [
+    {
+      "item": "Raspberry Pi Pico (any version: Pico, Pico W, or Pico 2)",
+      "qty": 1,
+      "purpose": "The RP2040/RP2350 has the temperature sensor inside the chip on ADC channel 4; no external parts required",
+      "est_usd": 7.0
+    },
+    {
+      "item": "MicroUSB data cable",
+      "qty": 1,
+      "purpose": "Programming and REPL access from a computer running Thonny",
+      "est_usd": 3.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "DHT22 or BME280 sensor",
+      "qty": 1,
+      "purpose": "External sensor for actual ambient room temperature; the internal sensor reads silicon, not the room"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Cross-checking the internal sensor reading against a real thermometer to quantify the self-heating offset"
+    }
+  ]
+}

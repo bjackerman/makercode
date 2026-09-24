@@ -1,0 +1,57 @@
+{
+  "slug": "esp32-cloud-mqtt-brokers",
+  "title": "ESP32: hosted MQTT brokers vs self-hosting",
+  "needed": [
+    {
+      "item": "ESP32 dev board (ESP32-DevKitC)",
+      "qty": 1,
+      "purpose": "The MQTT client; publishes heartbeats to whichever broker is configured",
+      "est_usd": 8.0
+    },
+    {
+      "item": "Raspberry Pi (3B+ or newer) with power supply",
+      "qty": 1,
+      "purpose": "Runs Mosquitto, the self-hosted broker; can double duty with Pi-hole or Home Assistant",
+      "est_usd": 55.0
+    },
+    {
+      "item": "MicroSD card (16 GB+)",
+      "qty": 1,
+      "purpose": "OS and persistent storage for the Pi's broker",
+      "est_usd": 6.0
+    },
+    {
+      "item": "Jumper wires, female-female",
+      "qty": 2,
+      "purpose": "Generic hookup (the tutorial is mostly network config)",
+      "est_usd": 2.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Needed if the ESP32 board ships with a bare header to attach"
+    },
+    {
+      "item": "Soldering iron stand",
+      "qty": 1,
+      "purpose": "Safe place for the hot iron during header work"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while soldering"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Handling bare ESP32 modules on dry days"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Clean wire ends for solid connections"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "arduino-rtc-sd-datalogger",
+  "title": "Arduino: datalogger with RTC + SD card for timestamped sensor files",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "Reads the sensor and the RTC, writes CSV lines to the card.",
+      "est_usd": 20
+    },
+    {
+      "item": "DS3231 RTC module (ZS-042 blue board)",
+      "qty": 1,
+      "purpose": "Battery-backed accurate timestamps that survive power cuts.",
+      "est_usd": 2
+    },
+    {
+      "item": "MicroSD SPI card module (with 3.3V regulator + level shifter)",
+      "qty": 1,
+      "purpose": "The storage half; the regulated module runs on 5V logic safely.",
+      "est_usd": 2
+    },
+    {
+      "item": "MicroSD card 8-32 GB Class 10 (SanDisk or Kingston)",
+      "qty": 1,
+      "purpose": "The log itself; name-brand cards survive the write cycle.",
+      "est_usd": 6
+    },
+    {
+      "item": "LDR (photoresistor) + 10k ohm resistor",
+      "qty": 1,
+      "purpose": "The demo sensor on A0; any analog sensor slots into the same line.",
+      "est_usd": 1
+    },
+    {
+      "item": "CR2032 coin cell (for the RTC holder)",
+      "qty": 1,
+      "purpose": "Keeps the DS3231 running when mains power is gone.",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires (male-male, 10 pack)",
+      "qty": 1,
+      "purpose": "I2C bus (A4/A5), SPI bus (D10-D13), and the sensor divider.",
+      "est_usd": 2
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Holds the RTC, SD module, and sensor divider while wiring.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Second microSD card (spare)",
+      "qty": 1,
+      "purpose": "Turns a card failure from a project stopper into a two-minute swap.",
+      "est_usd": 6
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Coin cell voltage check; under 2.8V is a dying RTC battery.",
+      "est_usd": 15
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "ZS-042 silkscreen labels are tiny and mirrored when flipped.",
+      "est_usd": 12
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "SD module header pins frequently arrive unsoldered.",
+      "est_usd": 25
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during header-pin soldering.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe spot for the hot iron between joints.",
+      "est_usd": 8
+    },
+    {
+      "item": "Helping hands (alligator clip jig)",
+      "qty": 1,
+      "purpose": "Holds the SD module steady while its pins are soldered.",
+      "est_usd": 10
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Custom power runs when the logger moves from breadboard to a box.",
+      "est_usd": 12
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Grounded handling for SD cards, which hold grudges against static.",
+      "est_usd": 8
+    }
+  ]
+}

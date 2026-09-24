@@ -1,0 +1,80 @@
+{
+  "slug": "arduino-rcwl-0516-radar",
+  "title": "Arduino: microwave radar motion detection with the RCWL-0516",
+  "needed": [
+    {
+      "item": "Arduino Uno R3 (or Nano)",
+      "qty": 1,
+      "purpose": "Reads the sensor's OUT pin and timestamps triggers.",
+      "est_usd": 20
+    },
+    {
+      "item": "RCWL-0516 microwave Doppler radar module",
+      "qty": 1,
+      "purpose": "The motion sensor: 3.18 GHz Doppler radar on a breakout board.",
+      "est_usd": 2
+    },
+    {
+      "item": "Jumper wires (3, male-male or male-female)",
+      "qty": 1,
+      "purpose": "VIN, GND, and OUT connections.",
+      "est_usd": 1
+    },
+    {
+      "item": "Solderless breadboard 400 tie points",
+      "qty": 1,
+      "purpose": "Bench testing and placement experiments before final mounting.",
+      "est_usd": 3
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Plastic project enclosure",
+      "qty": 1,
+      "purpose": "The radar fires through plastic, so the finished build can hide inside a box.",
+      "est_usd": 6
+    },
+    {
+      "item": "Digital multimeter",
+      "qty": 1,
+      "purpose": "Verify 5V at VIN and watch the OUT pin swing before coding.",
+      "est_usd": 15
+    },
+    {
+      "item": "Magnifying goggles",
+      "qty": 1,
+      "purpose": "Pot markings and silkscreen labels are tiny.",
+      "est_usd": 12
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "For a permanent mount with cut-to-length leads instead of jumpers.",
+      "est_usd": 12
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Grounded handling while moving the bare module around.",
+      "est_usd": 8
+    },
+    {
+      "item": "Soldering iron (60W adjustable) + 60/40 solder",
+      "qty": 1,
+      "purpose": "Only if you move the module to soldered leads for the final mount.",
+      "est_usd": 25
+    },
+    {
+      "item": "Soldering mat (silicone, heat resistant)",
+      "qty": 1,
+      "purpose": "Desk protection during the lead-soldering step.",
+      "est_usd": 10
+    },
+    {
+      "item": "Iron stand with sponge",
+      "qty": 1,
+      "purpose": "Safe spot for the iron between joints.",
+      "est_usd": 8
+    }
+  ]
+}

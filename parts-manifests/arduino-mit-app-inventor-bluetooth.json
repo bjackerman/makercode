@@ -1,0 +1,75 @@
+{
+  "slug": "arduino-mit-app-inventor-bluetooth",
+  "title": "Arduino: control it from an Android app with MIT App Inventor",
+  "needed": [
+    {
+      "item": "Arduino Uno",
+      "qty": 1,
+      "purpose": "Runs the Bluetooth command loop (Nano works with same code)",
+      "est_usd": 10
+    },
+    {
+      "item": "HC-06 Bluetooth module",
+      "qty": 1,
+      "purpose": "Bluetooth-Classic-to-serial bridge (HC-05 also works)",
+      "est_usd": 4
+    },
+    {
+      "item": "1k ohm resistor",
+      "qty": 1,
+      "purpose": "Voltage divider top leg into HC-06 RXD (3.3V logic)",
+      "est_usd": 1
+    },
+    {
+      "item": "2k ohm resistor",
+      "qty": 1,
+      "purpose": "Voltage divider bottom leg to GND",
+      "est_usd": 1
+    },
+    {
+      "item": "Jumper wires",
+      "qty": 8,
+      "purpose": "Module, divider, and output wiring",
+      "est_usd": 2
+    },
+    {
+      "item": "Relay module (1-channel 5V)",
+      "qty": 1,
+      "purpose": "Switching a real device with the LAMP ON command (LED on D13 for the demo)",
+      "est_usd": 2
+    },
+    {
+      "item": "LDR with 10k resistor (or any analog sensor)",
+      "qty": 1,
+      "purpose": "The S? sensor reading the app displays",
+      "est_usd": 2
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verifying the divider gives 3.3V before connecting RXD"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "General bench prep"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "The HC-06 is a bare PCB; treat it like one"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holding the module while jumpering"
+    },
+    {
+      "item": "USB-serial adapter",
+      "qty": 1,
+      "purpose": "Debugging the protocol from a plain terminal without the module"
+    }
+  ]
+}

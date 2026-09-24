@@ -1,0 +1,61 @@
+{
+  "slug": "arduino-tm1637-display",
+  "title": "Arduino: drive a 4-digit display with the TM1637",
+  "needed": [
+    {
+      "item": "Arduino Uno or Nano",
+      "qty": 1,
+      "purpose": "The brain; bit-bangs the TM1637's two-wire protocol on any two digital pins",
+      "est_usd": 18.0
+    },
+    {
+      "item": "TM1637 4-digit display module (0.36 or 0.56 inch, red or blue)",
+      "qty": 1,
+      "purpose": "The readout; 0.56-inch version has the colon for clock projects",
+      "est_usd": 2.0
+    },
+    {
+      "item": "Jumper wires (female-to-male for module header)",
+      "qty": 4,
+      "purpose": "CLK (D2), DIO (D3), VCC, GND connections",
+      "est_usd": 1.0
+    }
+  ],
+  "nice_to_have": [
+    {
+      "item": "Soldering iron + solder",
+      "qty": 1,
+      "purpose": "Only if the module came with an unsoldered header"
+    },
+    {
+      "item": "Iron stand",
+      "qty": 1,
+      "purpose": "Safe rest for the hot iron"
+    },
+    {
+      "item": "Helping hands",
+      "qty": 1,
+      "purpose": "Holds the header straight while the joints cool"
+    },
+    {
+      "item": "Wire stripper",
+      "qty": 1,
+      "purpose": "Custom-length jumpers for a clean build"
+    },
+    {
+      "item": "Multimeter",
+      "qty": 1,
+      "purpose": "Verify 5V actually arrives at the module when the display looks dim"
+    },
+    {
+      "item": "Anti-static wristband",
+      "qty": 1,
+      "purpose": "Standard bench caution when handling bare display driver boards"
+    },
+    {
+      "item": "Soldering mat",
+      "qty": 1,
+      "purpose": "Heat-resistant work surface during soldering"
+    }
+  ]
+}
