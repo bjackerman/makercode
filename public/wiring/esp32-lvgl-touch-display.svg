@@ -1,96 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 798" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
-<rect width="780" height="798" fill="#fafbfc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 506" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+<rect width="780" height="506" fill="#fafbfc"/>
 <text x="40" y="34" font-size="17" font-weight="700" fill="#1a1f28">Wiring: Display pin &#8596; Connects to</text>
 <text x="40" y="54" font-size="11.5" fill="#6b7280">Auto-generated from the wiring table. Colors: red=3.3V, orange=5V, black=GND.</text>
-<rect x="40" y="80" width="240" height="320" rx="10" fill="#249c47" stroke="#1b5e20" stroke-width="2"/>
+<rect x="40" y="80" width="240" height="414" rx="10" fill="#249c47" stroke="#1b5e20" stroke-width="2"/>
 <text x="160.0" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ESP32</text>
-<rect x="132.0" y="218.0" width="56" height="44" rx="4" fill="#263238"/>
-<circle cx="142.0" cy="228.0" r="2.5" fill="#78909c"/>
-<rect x="500" y="80" width="240" height="320" rx="10" fill="#546e7a" stroke="#37474f" stroke-width="2"/>
+<rect x="132.0" y="265.0" width="56" height="44" rx="4" fill="#263238"/>
+<circle cx="142.0" cy="275.0" r="2.5" fill="#78909c"/>
+<rect x="500" y="80" width="240" height="414" rx="10" fill="#546e7a" stroke="#37474f" stroke-width="2"/>
 <text x="620.0" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Display pin</text>
-<circle cx="280" cy="140" r="5" fill="#ffc107"/>
-<text x="268" y="144" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 3.3V</text>
-<circle cx="500" cy="140" r="5" fill="#ffc107"/>
-<text x="512" y="144" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VCC</text>
-<path d="M 286 140 C 390.0 154, 390.0 154, 494 140" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="174" r="5" fill="#ffc107"/>
-<text x="268" y="178" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GND</text>
-<circle cx="500" cy="174" r="5" fill="#ffc107"/>
-<text x="512" y="178" font-size="11.5" font-family="Consolas, monospace" fill="#fff">GND</text>
-<path d="M 286 174 C 390.0 196, 390.0 196, 494 174" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="208" r="5" fill="#ffc107"/>
-<text x="268" y="212" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 5</text>
-<circle cx="500" cy="208" r="5" fill="#ffc107"/>
-<text x="512" y="212" font-size="11.5" font-family="Consolas, monospace" fill="#fff">CS</text>
-<path d="M 286 208 C 390.0 238, 390.0 238, 494 208" stroke="#795548" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="242" r="5" fill="#ffc107"/>
-<text x="268" y="246" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 4</text>
-<circle cx="500" cy="242" r="5" fill="#ffc107"/>
-<text x="512" y="246" font-size="11.5" font-family="Consolas, monospace" fill="#fff">RESET</text>
-<path d="M 286 242 C 390.0 256, 390.0 256, 494 242" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="276" r="5" fill="#ffc107"/>
-<text x="268" y="280" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 2</text>
-<circle cx="500" cy="276" r="5" fill="#ffc107"/>
-<text x="512" y="280" font-size="11.5" font-family="Consolas, monospace" fill="#fff">DC</text>
-<path d="M 286 276 C 390.0 298, 390.0 298, 494 276" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="310" r="5" fill="#ffc107"/>
-<text x="268" y="314" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 23</text>
-<circle cx="500" cy="310" r="5" fill="#ffc107"/>
-<text x="512" y="314" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SDI (MOSI)</text>
-<path d="M 286 310 C 390.0 340, 390.0 340, 494 310" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="344" r="5" fill="#ffc107"/>
-<text x="268" y="348" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 18</text>
-<circle cx="500" cy="344" r="5" fill="#ffc107"/>
-<text x="512" y="348" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SCK</text>
-<path d="M 286 344 C 390.0 358, 390.0 358, 494 344" stroke="#388e3c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="378" r="5" fill="#ffc107"/>
-<text x="268" y="382" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 3.3V</text>
-<circle cx="500" cy="378" r="5" fill="#ffc107"/>
-<text x="512" y="382" font-size="11.5" font-family="Consolas, monospace" fill="#fff">LED</text>
-<path d="M 286 378 C 390.0 400, 390.0 400, 494 378" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 19</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SDO (MISO)</text>
-<path d="M 286 384 C 390.0 414, 390.0 414, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">Connects to</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">Touch pin</text>
-<path d="M 286 384 C 390.0 398, 390.0 398, 494 384" stroke="#8d6e63" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">-------------</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">-----------</text>
-<path d="M 286 384 C 390.0 406, 390.0 406, 494 384" stroke="#78909c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 18 (...</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_CLK</text>
-<path d="M 286 384 C 390.0 414, 390.0 414, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 15</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_CS</text>
-<path d="M 286 384 C 390.0 398, 390.0 398, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 23 (...</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_DI (MOSI)</text>
-<path d="M 286 384 C 390.0 406, 390.0 406, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 19 (...</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_DO (MISO)</text>
-<path d="M 286 384 C 390.0 414, 390.0 414, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 25</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_IRQ</text>
-<path d="M 286 384 C 390.0 398, 390.0 398, 494 384" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">leave unconnect...</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">T_CTRL</text>
-<path d="M 286 384 C 390.0 406, 390.0 406, 494 384" stroke="#78909c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="140.0" r="5" fill="#ffc107"/>
+<text x="268" y="144.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 3.3V</text>
+<circle cx="500" cy="140.0" r="5" fill="#ffc107"/>
+<text x="512" y="144.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VCC</text>
+<path d="M 286 140.0 C 390.0 154.0, 390.0 154.0, 494 140.0" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="166.0" r="5" fill="#ffc107"/>
+<text x="268" y="170.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GND</text>
+<circle cx="500" cy="166.0" r="5" fill="#ffc107"/>
+<text x="512" y="170.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">GND</text>
+<path d="M 286 166.0 C 390.0 188.0, 390.0 188.0, 494 166.0" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="192.0" r="5" fill="#ffc107"/>
+<text x="268" y="196.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 5</text>
+<circle cx="500" cy="192.0" r="5" fill="#ffc107"/>
+<text x="512" y="196.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">CS</text>
+<path d="M 286 192.0 C 390.0 222.0, 390.0 222.0, 494 192.0" stroke="#795548" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="218.0" r="5" fill="#ffc107"/>
+<text x="268" y="222.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 4</text>
+<circle cx="500" cy="218.0" r="5" fill="#ffc107"/>
+<text x="512" y="222.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">RESET</text>
+<path d="M 286 218.0 C 390.0 232.0, 390.0 232.0, 494 218.0" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="244.0" r="5" fill="#ffc107"/>
+<text x="268" y="248.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 2</text>
+<circle cx="500" cy="244.0" r="5" fill="#ffc107"/>
+<text x="512" y="248.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">DC</text>
+<path d="M 286 244.0 C 390.0 266.0, 390.0 266.0, 494 244.0" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="270.0" r="5" fill="#ffc107"/>
+<text x="268" y="274.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 23</text>
+<circle cx="500" cy="270.0" r="5" fill="#ffc107"/>
+<text x="512" y="274.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SDI (MOSI)</text>
+<path d="M 286 270.0 C 390.0 300.0, 390.0 300.0, 494 270.0" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="296.0" r="5" fill="#ffc107"/>
+<text x="268" y="300.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 18</text>
+<circle cx="500" cy="296.0" r="5" fill="#ffc107"/>
+<text x="512" y="300.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SCK</text>
+<path d="M 286 296.0 C 390.0 310.0, 390.0 310.0, 494 296.0" stroke="#388e3c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="322.0" r="5" fill="#ffc107"/>
+<text x="268" y="326.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 3.3V</text>
+<circle cx="500" cy="322.0" r="5" fill="#ffc107"/>
+<text x="512" y="326.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">LED</text>
+<path d="M 286 322.0 C 390.0 344.0, 390.0 344.0, 494 322.0" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="348.0" r="5" fill="#ffc107"/>
+<text x="268" y="352.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">ESP32 GPIO 19</text>
+<circle cx="500" cy="348.0" r="5" fill="#ffc107"/>
+<text x="512" y="352.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SDO (MISO)</text>
+<path d="M 286 348.0 C 390.0 378.0, 390.0 378.0, 494 348.0" stroke="#00838f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
 </svg>

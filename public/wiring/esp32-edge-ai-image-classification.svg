@@ -1,66 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 594" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
-<rect width="780" height="594" fill="#fafbfc"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 574" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+<rect width="780" height="574" fill="#fafbfc"/>
 <text x="40" y="34" font-size="17" font-weight="700" fill="#1a1f28">Wiring: Notes &#8596; OV2640 pin</text>
 <text x="40" y="54" font-size="11.5" fill="#6b7280">Auto-generated from the wiring table. Colors: red=3.3V, orange=5V, black=GND.</text>
-<rect x="40" y="80" width="240" height="320" rx="10" fill="#249c47" stroke="#1b5e20" stroke-width="2"/>
+<rect x="40" y="80" width="240" height="414" rx="10" fill="#249c47" stroke="#1b5e20" stroke-width="2"/>
 <text x="160.0" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ESP32</text>
-<rect x="132.0" y="218.0" width="56" height="44" rx="4" fill="#263238"/>
-<circle cx="142.0" cy="228.0" r="2.5" fill="#78909c"/>
-<rect x="500" y="80" width="240" height="320" rx="10" fill="#546e7a" stroke="#37474f" stroke-width="2"/>
+<rect x="132.0" y="265.0" width="56" height="44" rx="4" fill="#263238"/>
+<circle cx="142.0" cy="275.0" r="2.5" fill="#78909c"/>
+<rect x="500" y="80" width="240" height="414" rx="10" fill="#546e7a" stroke="#37474f" stroke-width="2"/>
 <text x="620.0" y="110" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Notes</text>
-<circle cx="280" cy="140" r="5" fill="#ffc107"/>
-<text x="268" y="144" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VCC</text>
-<circle cx="500" cy="140" r="5" fill="#ffc107"/>
-<text x="512" y="144" font-size="11.5" font-family="Consolas, monospace" fill="#fff">NOT 5V</text>
-<path d="M 286 140 C 390.0 154, 390.0 154, 494 140" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="174" r="5" fill="#ffc107"/>
-<text x="268" y="178" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">GND</text>
-<circle cx="500" cy="174" r="5" fill="#ffc107"/>
-<text x="512" y="178" font-size="11.5" font-family="Consolas, monospace" fill="#fff"></text>
-<path d="M 286 174 C 390.0 196, 390.0 196, 494 174" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="208" r="5" fill="#ffc107"/>
-<text x="268" y="212" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SIO_C (SCL)</text>
-<circle cx="500" cy="208" r="5" fill="#ffc107"/>
-<text x="512" y="212" font-size="11.5" font-family="Consolas, monospace" fill="#fff">I2C clock for cam...</text>
-<path d="M 286 208 C 390.0 238, 390.0 238, 494 208" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="242" r="5" fill="#ffc107"/>
-<text x="268" y="246" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SIO_D (SDA)</text>
-<circle cx="500" cy="242" r="5" fill="#ffc107"/>
-<text x="512" y="246" font-size="11.5" font-family="Consolas, monospace" fill="#fff">I2C data for came...</text>
-<path d="M 286 242 C 390.0 256, 390.0 256, 494 242" stroke="#1976d2" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="276" r="5" fill="#ffc107"/>
-<text x="268" y="280" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VSYNC</text>
-<circle cx="500" cy="276" r="5" fill="#ffc107"/>
-<text x="512" y="280" font-size="11.5" font-family="Consolas, monospace" fill="#fff">vertical sync</text>
-<path d="M 286 276 C 390.0 298, 390.0 298, 494 276" stroke="#78909c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="310" r="5" fill="#ffc107"/>
-<text x="268" y="314" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">HREF</text>
-<circle cx="500" cy="310" r="5" fill="#ffc107"/>
-<text x="512" y="314" font-size="11.5" font-family="Consolas, monospace" fill="#fff">horizontal refere...</text>
-<path d="M 286 310 C 390.0 340, 390.0 340, 494 310" stroke="#37474f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="344" r="5" fill="#ffc107"/>
-<text x="268" y="348" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">PCLK</text>
-<circle cx="500" cy="344" r="5" fill="#ffc107"/>
-<text x="512" y="348" font-size="11.5" font-family="Consolas, monospace" fill="#fff">pixel clock</text>
-<path d="M 286 344 C 390.0 358, 390.0 358, 494 344" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="378" r="5" fill="#ffc107"/>
-<text x="268" y="382" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">XCLK</text>
-<circle cx="500" cy="378" r="5" fill="#ffc107"/>
-<text x="512" y="382" font-size="11.5" font-family="Consolas, monospace" fill="#fff">clock out to came...</text>
-<path d="M 286 378 C 390.0 400, 390.0 400, 494 378" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">D0-D7</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">parallel data, an...</text>
-<path d="M 286 384 C 390.0 414, 390.0 414, 494 384" stroke="#5d4037" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">RESET</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">optional, can tie...</text>
-<path d="M 286 384 C 390.0 398, 390.0 398, 494 384" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
-<circle cx="280" cy="384" r="5" fill="#ffc107"/>
-<text x="268" y="388" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">PWDN</text>
-<circle cx="500" cy="384" r="5" fill="#ffc107"/>
-<text x="512" y="388" font-size="11.5" font-family="Consolas, monospace" fill="#fff">optional, can tie...</text>
-<path d="M 286 384 C 390.0 406, 390.0 406, 494 384" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="140.0" r="5" fill="#ffc107"/>
+<text x="268" y="144.0" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VCC</text>
+<circle cx="500" cy="140.0" r="5" fill="#ffc107"/>
+<text x="512" y="144.0" font-size="11.5" font-family="Consolas, monospace" fill="#fff">NOT 5V</text>
+<path d="M 286 140.0 C 390.0 154.0, 390.0 154.0, 494 140.0" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="161.27272727272728" r="5" fill="#ffc107"/>
+<text x="268" y="165.27272727272728" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">GND</text>
+<circle cx="500" cy="161.27272727272728" r="5" fill="#ffc107"/>
+<text x="512" y="165.27272727272728" font-size="11.5" font-family="Consolas, monospace" fill="#fff"></text>
+<path d="M 286 161.27272727272728 C 390.0 183.27272727272728, 390.0 183.27272727272728, 494 161.27272727272728" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="182.54545454545456" r="5" fill="#ffc107"/>
+<text x="268" y="186.54545454545456" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SIO_C (SCL)</text>
+<circle cx="500" cy="182.54545454545456" r="5" fill="#ffc107"/>
+<text x="512" y="186.54545454545456" font-size="11.5" font-family="Consolas, monospace" fill="#fff">I2C clock for cam...</text>
+<path d="M 286 182.54545454545456 C 390.0 212.54545454545456, 390.0 212.54545454545456, 494 182.54545454545456" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="203.8181818181818" r="5" fill="#ffc107"/>
+<text x="268" y="207.8181818181818" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">SIO_D (SDA)</text>
+<circle cx="500" cy="203.8181818181818" r="5" fill="#ffc107"/>
+<text x="512" y="207.8181818181818" font-size="11.5" font-family="Consolas, monospace" fill="#fff">I2C data for came...</text>
+<path d="M 286 203.8181818181818 C 390.0 217.8181818181818, 390.0 217.8181818181818, 494 203.8181818181818" stroke="#1976d2" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="225.0909090909091" r="5" fill="#ffc107"/>
+<text x="268" y="229.0909090909091" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">VSYNC</text>
+<circle cx="500" cy="225.0909090909091" r="5" fill="#ffc107"/>
+<text x="512" y="229.0909090909091" font-size="11.5" font-family="Consolas, monospace" fill="#fff">vertical sync</text>
+<path d="M 286 225.0909090909091 C 390.0 247.0909090909091, 390.0 247.0909090909091, 494 225.0909090909091" stroke="#78909c" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="246.36363636363637" r="5" fill="#ffc107"/>
+<text x="268" y="250.36363636363637" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">HREF</text>
+<circle cx="500" cy="246.36363636363637" r="5" fill="#ffc107"/>
+<text x="512" y="250.36363636363637" font-size="11.5" font-family="Consolas, monospace" fill="#fff">horizontal refere...</text>
+<path d="M 286 246.36363636363637 C 390.0 276.3636363636364, 390.0 276.3636363636364, 494 246.36363636363637" stroke="#37474f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="267.6363636363636" r="5" fill="#ffc107"/>
+<text x="268" y="271.6363636363636" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">PCLK</text>
+<circle cx="500" cy="267.6363636363636" r="5" fill="#ffc107"/>
+<text x="512" y="271.6363636363636" font-size="11.5" font-family="Consolas, monospace" fill="#fff">pixel clock</text>
+<path d="M 286 267.6363636363636 C 390.0 281.6363636363636, 390.0 281.6363636363636, 494 267.6363636363636" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="288.9090909090909" r="5" fill="#ffc107"/>
+<text x="268" y="292.9090909090909" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">XCLK</text>
+<circle cx="500" cy="288.9090909090909" r="5" fill="#ffc107"/>
+<text x="512" y="292.9090909090909" font-size="11.5" font-family="Consolas, monospace" fill="#fff">clock out to came...</text>
+<path d="M 286 288.9090909090909 C 390.0 310.9090909090909, 390.0 310.9090909090909, 494 288.9090909090909" stroke="#fbc02d" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="310.1818181818182" r="5" fill="#ffc107"/>
+<text x="268" y="314.1818181818182" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">D0-D7</text>
+<circle cx="500" cy="310.1818181818182" r="5" fill="#ffc107"/>
+<text x="512" y="314.1818181818182" font-size="11.5" font-family="Consolas, monospace" fill="#fff">parallel data, an...</text>
+<path d="M 286 310.1818181818182 C 390.0 340.1818181818182, 390.0 340.1818181818182, 494 310.1818181818182" stroke="#5d4037" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="331.4545454545455" r="5" fill="#ffc107"/>
+<text x="268" y="335.4545454545455" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">RESET</text>
+<circle cx="500" cy="331.4545454545455" r="5" fill="#ffc107"/>
+<text x="512" y="335.4545454545455" font-size="11.5" font-family="Consolas, monospace" fill="#fff">optional, can tie...</text>
+<path d="M 286 331.4545454545455 C 390.0 345.4545454545455, 390.0 345.4545454545455, 494 331.4545454545455" stroke="#d32f2f" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
+<circle cx="280" cy="352.72727272727275" r="5" fill="#ffc107"/>
+<text x="268" y="356.72727272727275" text-anchor="end" font-size="11.5" font-family="Consolas, monospace" fill="#fff">PWDN</text>
+<circle cx="500" cy="352.72727272727275" r="5" fill="#ffc107"/>
+<text x="512" y="356.72727272727275" font-size="11.5" font-family="Consolas, monospace" fill="#fff">optional, can tie...</text>
+<path d="M 286 352.72727272727275 C 390.0 374.72727272727275, 390.0 374.72727272727275, 494 352.72727272727275" stroke="#1a1a1a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.9"/>
 </svg>

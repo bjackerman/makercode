@@ -133,7 +133,7 @@ def extract_wiring_table(md: str):
     if not m:
         return None
     body = m.group(1)
-    tm = re.search(r'((?:^\|.*\|?\s*$\n?)+)', body, re.M)
+    tm = re.search(r'((?:^\|.*\|[ \t]*$\n?)+)', body, re.M)
     if not tm:
         return None
     lines = [l for l in tm.group(1).strip().splitlines() if l.strip()]
@@ -197,7 +197,17 @@ def render(slug: str, platform: str, header, rows) -> str:
     if len(comp_rows) < 2:
         return None  # not enough renderable rows
     n = len(comp_rows)
-    H = max(H, PAD + 90 + n * ROW_H + 90)
+
+    # Layout BEFORE drawing: 11.5px labels need >=14px vertical pitch to stay
+    # legible. Rows compress from 34px down to 14px; beyond that the boards and
+    # canvas grow instead of stacking pins on one point (the old clamp bug).
+    mcu_y = 80
+    top = mcu_y + 60
+    row_h = ROW_H if n * ROW_H <= (BOARD_H - 86) else max(14.0, (BOARD_H - 86) / n)
+    needed = top + n * row_h + 40
+    if needed > BOARD_H:
+        BOARD_H = int(needed)
+    H = max(BOARD_H + PAD * 2, H)
 
     parts = []
     parts.append(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
@@ -212,7 +222,6 @@ def render(slug: str, platform: str, header, rows) -> str:
 
     # MCU board (left)
     mcu_x = PAD
-    mcu_y = 80
     board_color = PLATFORM_COLORS.get(platform, "#37474f")
     parts.append(f'<rect x="{mcu_x}" y="{mcu_y}" width="{BOARD_W}" height="{BOARD_H}" rx="10" '
                  f'fill="{board_color}" stroke="#1b5e20" stroke-width="2"/>')
@@ -231,11 +240,10 @@ def render(slug: str, platform: str, header, rows) -> str:
     parts.append(f'<text x="{comp_x + BOARD_W/2}" y="{comp_y + 30}" text-anchor="middle" '
                  f'font-size="14" font-weight="700" fill="#fff">{esc(comp_hdr[:24])}</text>')
 
-    # Wire rows
-    top = mcu_y + 60
+    # Wire rows (row pitch was computed above, before the boards were drawn)
     y0 = top
     for i, (comp_pin, mcu_pin) in enumerate(comp_rows):
-        y = y0 + i * ROW_H
+        y = y0 + i * row_h
         color = classify_color(mcu_pin, comp_pin)
 
         # pin pads on MCU right edge
