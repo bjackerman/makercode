@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const comps = (await getCollection('components'))
+  .map((c) => ({ slug: c.id, name: c.data.name, tagline: c.data.tagline, priceUSD: c.data.priceUSD, category: c.data.category, order: c.data.order }))
+  .sort((a, b) => a.order - b.order || a.name.localeCompare(b.name));
+
+const groups = {};
+for (const c of comps) (groups[c.category] ??= []).push(c);
+const cat = (c: string) => c.charAt(0).toUpperCase() + c.slice(1) + (c === 'board' ? 's' : 's');
+const catDesc: Record<string, string> = {
+  board: 'The brains. Pinouts, power notes, and the traps that cost an afternoon.',
+  sensor: 'What they measure, how they talk, and their real accuracy on a bench.',
+  display: 'OLED, TFT, e-paper, and addressable LEDs, with the wiring that works.',
+  driver: 'H-bridges, relays, servos, and steppers, with current math included.',
+  module: 'Power, RTC, RF, and charger boards that glue a project together.',
+};
+const catOrder = ['board', 'sensor', 'display', 'driver', 'module'];
+---
+
+<Base title="Component reference - pinouts, specs, and wiring for every part" description="Reference pages for every board, sensor, display, and driver used on the site. Pinouts, specs, gotchas, and links to the tutorials that use each part.">
+  <article class="wrap comp-index">
+    <header class="tut-head">
+      <h1>Component reference</h1>
+      <p class="lede">
+        Every board, sensor, display, and driver the tutorials touch, with pinouts,
+        real specs, and the gotchas each one hides. Each page links to the tutorials
+        that use it.
+      </p>
+    </header>
+
+    {catOrder.map((c) => groups[c] && groups[c].length > 0 && (
+      <section class="comp-group">
+        <h2>{cat(c)} <span class="muted small">({groups[c].length})</span></h2>
+        <p class="muted small">{catDesc[c]}</p>
+        <div class="comp-grid">
+          {groups[c].map((comp) => (
+            <a class="comp-card" href={`/components/${comp.slug}/`}>
+              <span class="comp-name">{comp.name}</span>
+              <span class="comp-tagline">{comp.tagline}</span>
+              <span class="chip">~${comp.priceUSD}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </article>
+</Base>
+
+<style>
+  .comp-group { margin-top: 2.5rem; }
+  .comp-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem; margin-top: 1rem;
+  }
+  .comp-card {
+    display: flex; flex-direction: column; gap: 0.4rem;
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 1rem 1.1rem; text-decoration: none;
+    background: var(--card);
+    align-items: flex-start;
+    color: var(--foreground);
+  }
+  .comp-card:hover { border-color: var(--accent); }
+  .comp-name { font-weight: 700; }
+  .comp-tagline { font-size: 0.85rem; color: var(--muted-foreground); }
+</style>

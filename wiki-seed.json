@@ -1,0 +1,353 @@
+{
+ "meta": {
+  "esp32-wroom-32-devkit": [
+   "ESP32 DevKit (WROOM-32)",
+   "board"
+  ],
+  "arduino-uno-r3": [
+   "Arduino Uno R3",
+   "board"
+  ],
+  "arduino-nano": [
+   "Arduino Nano",
+   "board"
+  ],
+  "raspberry-pi-5": [
+   "Raspberry Pi 5",
+   "board"
+  ],
+  "raspberry-pi-pico": [
+   "Raspberry Pi Pico 2",
+   "board"
+  ],
+  "raspberry-pi-pico-w": [
+   "Raspberry Pi Pico W",
+   "board"
+  ],
+  "bme280": [
+   "BME280",
+   "sensor"
+  ],
+  "dht22": [
+   "DHT22",
+   "sensor"
+  ],
+  "ds18b20": [
+   "DS18B20",
+   "sensor"
+  ],
+  "ds3231": [
+   "DS3231 RTC",
+   "module"
+  ],
+  "hx711": [
+   "HX711",
+   "sensor"
+  ],
+  "mpu6050": [
+   "MPU-6050",
+   "sensor"
+  ],
+  "hc-sr04": [
+   "HC-SR04",
+   "sensor"
+  ],
+  "pir-motion": [
+   "HC-SR501 PIR",
+   "sensor"
+  ],
+  "rcwl-0516": [
+   "RCWL-0516",
+   "sensor"
+  ],
+  "tcrt5000": [
+   "TCRT5000",
+   "sensor"
+  ],
+  "vs1838b": [
+   "VS1838B IR receiver",
+   "sensor"
+  ],
+  "max6675": [
+   "MAX6675",
+   "sensor"
+  ],
+  "tds-sensor": [
+   "TDS sensor",
+   "sensor"
+  ],
+  "bh1750": [
+   "BH1750",
+   "sensor"
+  ],
+  "ads1115": [
+   "ADS1115",
+   "sensor"
+  ],
+  "mcp3008": [
+   "MCP3008",
+   "sensor"
+  ],
+  "neo-6m": [
+   "NEO-6M GPS",
+   "sensor"
+  ],
+  "sct-013": [
+   "SCT-013 CT clamp",
+   "sensor"
+  ],
+  "mq2": [
+   "MQ-2",
+   "sensor"
+  ],
+  "ldr": [
+   "LDR photoresistor",
+   "sensor"
+  ],
+  "ssd1306": [
+   "SSD1306 OLED",
+   "display"
+  ],
+  "st7735": [
+   "ST7735 TFT",
+   "display"
+  ],
+  "ili9341": [
+   "ILI9341 TFT touch",
+   "display"
+  ],
+  "max7219-matrix": [
+   "MAX7219 matrix",
+   "display"
+  ],
+  "ws2812b": [
+   "WS2812B / NeoPixels",
+   "display"
+  ],
+  "l298n": [
+   "L298N motor driver",
+   "driver"
+  ],
+  "relay-module": [
+   "Relay module",
+   "driver"
+  ],
+  "sg90": [
+   "SG90 servo",
+   "driver"
+  ],
+  "28byj-48": [
+   "28BYJ-48 stepper",
+   "driver"
+  ],
+  "tp4056": [
+   "TP4056 charger",
+   "module"
+  ],
+  "max17048": [
+   "MAX17048 fuel gauge",
+   "module"
+  ],
+  "nrf24l01": [
+   "nRF24L01+",
+   "module"
+  ],
+  "rf433": [
+   "433 MHz RF link",
+   "module"
+  ]
+ },
+ "links": {
+  "esp32-wroom-32-devkit": [],
+  "arduino-uno-r3": [],
+  "arduino-nano": [],
+  "raspberry-pi-5": [],
+  "raspberry-pi-pico": [
+   "pico-2-hstx-display",
+   "pico-2-pio-improvements",
+   "pico-2-setup",
+   "pico-2-trustzone"
+  ],
+  "raspberry-pi-pico-w": [
+   "pico-anemometer",
+   "pico-arduino-core",
+   "pico-email-smtp",
+   "pico-w-async-web",
+   "pico-w-ble",
+   "pico-w-mqtt-publish",
+   "pico-w-sensor-web-server",
+   "pico-w-static-ip",
+   "pico-w-web-server"
+  ],
+  "bme280": [
+   "esp32-air-quality-monitor",
+   "esp32-bme280",
+   "esp32-matter-sensor",
+   "esp32-weather-station",
+   "pico-w-sensor-web-server"
+  ],
+  "dht22": [
+   "esp32-dht22",
+   "esp32-matter-sensor",
+   "pico-dht22-micropython",
+   "pico-w-sensor-web-server",
+   "raspberry-pi-dht22-python"
+  ],
+  "ds18b20": [
+   "arduino-ds18b20-temperature",
+   "esp32-ds18b20"
+  ],
+  "ds3231": [
+   "arduino-ds3231-rtc-alarms",
+   "arduino-ds3231-rtc-oled-clock",
+   "arduino-rtc-sd-datalogger",
+   "esp32-rtc-memory",
+   "pico-microsd-datalogger"
+  ],
+  "hx711": [
+   "arduino-hx711-load-cell",
+   "esp32-weight-scale-hx711"
+  ],
+  "mpu6050": [
+   "esp32-anomaly-detection-vibration",
+   "esp32-mpu6050"
+  ],
+  "hc-sr04": [
+   "arduino-obstacle-avoidance-robot",
+   "arduino-ultrasonic-hcsr04",
+   "esp32-hc-sr04-ultrasonic",
+   "esp32-robot-base"
+  ],
+  "pir-motion": [
+   "arduino-night-security-light",
+   "arduino-rcwl-0516-radar",
+   "esp32-camera-email-photo",
+   "esp32-camera-motion-photo-ntfy",
+   "esp32-pir-motion",
+   "esp32-rcwl-0516-microwave-radar",
+   "esp32-trail-camera"
+  ],
+  "rcwl-0516": [
+   "arduino-rcwl-0516-radar",
+   "esp32-rcwl-0516-microwave-radar"
+  ],
+  "tcrt5000": [
+   "arduino-line-follower-robot",
+   "arduino-tcrt5000-line-follower"
+  ],
+  "vs1838b": [
+   "arduino-ir-receiver-remote",
+   "esp32-ir-receiver",
+   "esp32-ir-transmitter"
+  ],
+  "max6675": [
+   "arduino-thermocouple-max6675",
+   "esp32-k-type-thermocouple-max6675"
+  ],
+  "tds-sensor": [
+   "arduino-tds-water-quality",
+   "esp32-tds-water-quality"
+  ],
+  "bh1750": [
+   "esp32-bh1750",
+   "esp32-bh1750-ambient-light"
+  ],
+  "ads1115": [
+   "esp32-ads1115-16bit-adc",
+   "esp32-ads1115-external-adc"
+  ],
+  "mcp3008": [
+   "esp32-mcp3008-spi-adc"
+  ],
+  "neo-6m": [
+   "arduino-gps-neo-6m",
+   "esp32-gps-neo-m8n",
+   "esp32-uart-two-devices",
+   "pico-neo-6m-gps"
+  ],
+  "sct-013": [
+   "esp32-current-transformer-sct013"
+  ],
+  "mq2": [
+   "arduino-smoke-detector-mq2-alarm",
+   "esp32-air-quality-monitor",
+   "esp32-bme680-gas",
+   "esp32-mq2-gas"
+  ],
+  "ldr": [
+   "arduino-light-follower-robot",
+   "arduino-night-security-light"
+  ],
+  "ssd1306": [
+   "arduino-ds3231-rtc-oled-clock",
+   "esp32-air-quality-monitor",
+   "esp32-oled-ssd1306"
+  ],
+  "st7735": [
+   "esp32-st7735-tft-color"
+  ],
+  "ili9341": [
+   "esp32-lvgl-touch-display",
+   "esp32-st7735-tft-color"
+  ],
+  "max7219-matrix": [
+   "arduino-8x8-led-matrix-max7219",
+   "arduino-membrane-keypad",
+   "esp32-max7219-7segment",
+   "raspberry-pi-sense-hat"
+  ],
+  "ws2812b": [
+   "esp32-rgb-led-strip",
+   "esp32-ws2812b-neopixels",
+   "pico-pio-ws2812b"
+  ],
+  "l298n": [
+   "arduino-h-bridge-motor",
+   "arduino-light-follower-robot",
+   "arduino-line-follower-robot",
+   "arduino-obstacle-avoidance-robot",
+   "arduino-servo-motor",
+   "arduino-stepper-motor-uln2003",
+   "esp32-anomaly-detection-vibration",
+   "esp32-pwm-ledc",
+   "esp32-robot-base",
+   "esp32-servo-ledc",
+   "esp32-stepper-a4988",
+   "pico-dc-motor-l298n",
+   "pico-servo-micropython",
+   "pico-stepper-28byj"
+  ],
+  "relay-module": [
+   "arduino-night-security-light",
+   "arduino-relay-control",
+   "esp32-relay-module"
+  ],
+  "sg90": [
+   "arduino-obstacle-avoidance-robot",
+   "arduino-servo-motor",
+   "esp32-camera-pan-tilt-servo",
+   "esp32-pwm-ledc",
+   "esp32-servo-ledc",
+   "pico-servo-micropython"
+  ],
+  "28byj-48": [
+   "arduino-stepper-motor-uln2003",
+   "esp32-stepper-a4988",
+   "pico-stepper-28byj"
+  ],
+  "tp4056": [
+   "esp32-18650-tp4056",
+   "esp32-lipo-charging"
+  ],
+  "max17048": [
+   "esp32-load-cell-battery-fuel-gauge"
+  ],
+  "nrf24l01": [
+   "arduino-nrf24l01"
+  ],
+  "rf433": [
+   "arduino-nrf24l01",
+   "arduino-rf-433mhz"
+  ]
+ }
+}

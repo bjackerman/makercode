@@ -1,0 +1,158 @@
+---
+import Base from './Base.astro';
+
+interface Props {
+  name: string;
+  category: string;
+  tagline: string;
+  interfaces: string[];
+  voltage: string;
+  priceUSD: number;
+  specs: { k: string; v: string }[];
+  pinout: { pin: string; name: string; note: string }[];
+  platforms: string[];
+  usedIn: { slug: string; title: string; platform: string }[];
+  related: { slug: string; name: string; category: string }[];
+  amazonSearch?: string | null;
+}
+
+const {
+  name, category, tagline, interfaces, voltage, priceUSD,
+  specs = [], pinout = [], platforms = [], usedIn = [], related = [],
+  amazonSearch = null,
+} = Astro.props;
+
+const cat = (c: string) => c.charAt(0).toUpperCase() + c.slice(1);
+const ifaceLabels: Record<string, string> = {
+  i2c: 'I2C', spi: 'SPI', uart: 'UART', gpio: 'GPIO', analog: 'Analog',
+  '1-wire': '1-Wire', usb: 'USB', wifi: 'WiFi', bluetooth: 'BLE',
+};
+// Associates disclosure is required on every page that carries affiliate links.
+const DISCLOSURE = 'As an Amazon Associate I earn from qualifying purchases.';
+---
+
+<Base title={`${name} - pinout, specs, and wiring`} description={tagline}>
+  <article class="wrap tutorial comp-page">
+    <header class="tut-head">
+      <div class="meta">
+        <span class="chip chip-platform">{cat(category)}</span>
+        {interfaces.map((i) => <span class="chip">{ifaceLabels[i] || i}</span>)}
+        {voltage && voltage !== 'n/a' && <span class="chip">{voltage}</span>}
+        <span class="chip">~${priceUSD}</span>
+      </div>
+      <h1>{name}</h1>
+      <p class="lede">{tagline}</p>
+      {platforms.length > 0 && (
+        <div class="lang-chips">
+          <span class="muted small">Works with:</span>
+          {platforms.map((p) => <span class="chip chip-lang">{p.replace('-', ' ')}</span>)}
+        </div>
+      )}
+    </header>
+
+    <div class="prose">
+      <slot />
+
+      {pinout.length > 0 && (
+        <section>
+          <h2 id="pinout">Pinout</h2>
+          <table>
+            <thead>
+              <tr><th>Pin</th><th>Function</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              {pinout.map((p) => (
+                <tr>
+                  <td><code>{p.pin}</code></td>
+                  <td>{p.name}</td>
+                  <td>{p.note || '(n/a)'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+
+      <section>
+        <h2 id="specs">Specs</h2>
+        <table>
+          <thead><tr><th>Spec</th><th>Value</th></tr></thead>
+          <tbody>
+            {specs.map((s) => <tr><td>{s.k}</td><td>{s.v}</td></tr>)}
+          </tbody>
+        </table>
+      </section>
+
+      {usedIn.length > 0 && (
+        <section>
+          <h2 id="tutorials">Used in these tutorials</h2>
+          <ul class="comp-links">
+            {usedIn.map((t) => (
+              <li>
+                <a href={`/tutorials/${t.slug}/`}>{t.title}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {related.length > 0 && (
+        <section>
+          <h2 id="related">Related components</h2>
+          <ul class="comp-links">
+            {related.map((rc) => (
+              <li><a href={`/components/${rc.slug}/`}>{rc.name}</a> <span class="muted small">({cat(rc.category)})</span></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <aside class="cost-box comp-buy">
+        {amazonSearch ? (
+          <a class="buy-btn" href={amazonSearch} target="_blank" rel="nofollow sponsored noopener">
+            Check price on Amazon
+          </a>
+        ) : (
+          <span class="buy-btn buy-btn-disabled">Affiliate link coming soon</span>
+        )}
+        <p class="muted small comp-disclosure">{DISCLOSURE}</p>
+      </aside>
+    </div>
+  </article>
+</Base>
+
+<style>
+  .comp-page .meta { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 0.5rem; }
+  .comp-page .chip {
+    display: inline-flex; align-items: center;
+    font-size: 0.8rem; font-weight: 600;
+    padding: 0.18rem 0.6rem; border-radius: 999px;
+    border: 1px solid var(--border); color: var(--muted-foreground);
+    background: transparent;
+  }
+  .comp-page .chip-platform { color: var(--accent); border-color: var(--accent); }
+  .comp-page .lang-chips { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; margin: 0.5rem 0 1rem; }
+  .comp-page .chip-lang { font-size: 0.75rem; text-transform: capitalize; }
+  .comp-page .comp-links { list-style: none; padding-left: 0; }
+  .comp-page .comp-links li { padding: 0.3rem 0; border-bottom: 1px solid var(--border); }
+  .comp-page .comp-links a { color: var(--accent); text-decoration: none; }
+  .comp-page .comp-links a:hover { text-decoration: underline; }
+  .comp-buy {
+    margin-top: 2.5rem; padding: 1.25rem 1.5rem;
+    border: 1px solid var(--border); border-radius: 10px;
+    background: var(--card);
+    display: flex; flex-direction: column; gap: 0.5rem;
+  }
+  .buy-btn {
+    display: inline-block; align-self: flex-start;
+    background: var(--accent); color: var(--card);
+    padding: 0.55rem 1.1rem; border-radius: 8px;
+    font-weight: 700; text-decoration: none; font-size: 0.95rem;
+  }
+  .buy-btn:hover { filter: brightness(1.08); }
+  .buy-btn-disabled {
+    background: transparent; color: var(--muted-foreground);
+    border: 1px dashed var(--border); font-weight: 500; cursor: default;
+  }
+  .comp-disclosure { margin: 0; }
+</style>

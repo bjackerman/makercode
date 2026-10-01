@@ -87,4 +87,25 @@ const courses = defineCollection({
   }),
 });
 
-export const collections = { tutorials, books, courses };
+
+// Components wiki: one page per board, sensor, display, driver, or module.
+// Prose in Brian's voice; specs + pinout as structured data; amazonSearch (Associates
+// search URL with Brian's tag) is THE affiliate link for the page.
+const components = defineCollection({
+  type: 'content',
+  schema: z.object({
+    name: z.string().max(60),
+    category: z.enum(['board', 'sensor', 'display', 'driver', 'module', 'tool']),
+    tagline: z.string().max(120),
+    interfaces: z.array(z.enum(['i2c', 'spi', 'uart', 'gpio', 'analog', '1-wire', 'usb', 'wifi', 'bluetooth', 'pwm'])).min(1),
+    voltage: z.string(),                       // e.g. "3.3V" or "3.3-5V"
+    priceUSD: z.number(),                      // typical street price
+    amazonSearch: z.string().optional(),       // Associates search URL (has the tag)
+    specs: z.array(z.object({ k: z.string(), v: z.string() })).min(1),
+    pinout: z.array(z.object({ pin: z.string(), name: z.string(), note: z.string() })).default([]),
+    platforms: z.array(z.enum(['esp32', 'arduino', 'raspberry-pi', 'pico'])).default([]),
+    order: z.number().int().default(100),
+  }),
+});
+
+export const collections = { tutorials, books, courses, components };

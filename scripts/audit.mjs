@@ -22,6 +22,7 @@ const ROOT = path.resolve(path.dirname(__filename), '..');
 const TUT_DIR = path.join(ROOT, 'src/content/tutorials');
 const BOOKS_DIR = path.join(ROOT, 'src/content/books');
 const COURSES_DIR = path.join(ROOT, 'src/content/courses');
+const COMPONENTS_DIR = path.join(ROOT, 'src/content/components');
 
 const EM_DASH = '\u2014';
 const EN_DASH = '\u2013';
@@ -234,7 +235,7 @@ function walk(dir) {
   });
 }
 
-const targets = [...walk(TUT_DIR), ...walk(BOOKS_DIR), ...walk(COURSES_DIR)];
+const targets = [...walk(TUT_DIR), ...walk(BOOKS_DIR), ...walk(COURSES_DIR), ...walk(COMPONENTS_DIR)];
 const reports = targets.map(auditFile).filter((r) => r.issues.length > 0);
 
 if (reports.length === 0) {

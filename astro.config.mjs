@@ -61,6 +61,46 @@ function chipify(td, hit) {
   walk(td);
 }
 
+
+// Components wiki: link the first prose mention of each known component name.
+// Map of name -> slug is generated to this file as plain JSON text, parsed with JSON5-free JSON.parse.
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+function rehypeComponentLinks() {
+  const map = JSON.parse(readFileSync(new URL('./wiki-comp-names.json', import.meta.url), 'utf8'));
+  const entries = Object.entries(map).sort((a, b) => b[0].length - a[0].length);
+  return (tree) => {
+    const linked = new Set();
+    const rx = (name) =>
+      new RegExp('(^|[^A-Za-z0-9])(' + name.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&') + ')([^A-Za-z0-9]|$)', 'i');
+    visit(tree, 'element', (node) => {
+      if (node.tagName !== 'p' || node._compLinked) return;
+      for (const [name, slug] of entries) {
+        if (linked.has(slug)) continue;
+        let done = false;
+        visit(node, 'text', (tn, _pos, tparent) => {
+          if (done || !tparent || !tn || typeof tn.value !== 'string') return;
+          const m = tn.value.match(rx(name));
+          if (!m) return;
+          // skip inside code ancestors
+          let anc = tparent;
+          while (anc) { if (anc.tagName === 'code') return; anc = anc._parent || anc.parent || null; }
+          const start2 = tn.value.indexOf(m[2], m[1].length);
+          const before = tn.value.slice(0, start2);
+          const after = tn.value.slice(start2 + m[2].length);
+          const parts = [];
+          if (before) parts.push({ type: 'text', value: before });
+          parts.push({ type: 'element', tagName: 'a', properties: { href: '/components/' + slug + '/' }, children: [{ type: 'text', value: m[2] }] });
+          if (after) parts.push({ type: 'text', value: after });
+          tparent.children.splice(tparent.children.indexOf(tn), 1, ...parts);
+          linked.add(slug);
+          done = true;
+        });
+        if (done) { node._compLinked = true; break; }
+      }
+    });
+  };
+}
 function rehypeWiringTables() {
   return (tree) => {
     const edits = [];
@@ -129,7 +169,7 @@ export default defineConfig({
   site: 'https://ctrlaltbrian.com',
   integrations: [mdx(), sitemap()],
   markdown: {
-    rehypePlugins: [rehypeWiringTables],
+    rehypePlugins: [rehypeComponentLinks, rehypeWiringTables],
     shikiConfig: { theme: 'github-dark-dimmed' },
   },
   build: { format: 'directory' },

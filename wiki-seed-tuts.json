@@ -1,0 +1,1057 @@
+[
+ {
+  "slug": "arduino-8x8-led-matrix-max7219",
+  "title": "Arduino: animations on an 8x8 LED matrix (MAX7219)",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-analog-read-potentiometer",
+  "title": "Arduino: read a potentiometer and print the value",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-blink-led",
+  "title": "Arduino: blink an LED (the classic first project)",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ds18b20-temperature",
+  "title": "Arduino: read temperature with a DS18B20 one-wire sensor",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ds3231-rtc-alarms",
+  "title": "Arduino: real timekeeping and alarms with the DS3231 RTC",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ds3231-rtc-oled-clock",
+  "title": "Arduino: build a digital clock with DS3231 + OLED",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-eeprom",
+  "title": "Arduino: persist data with EEPROM, the right way",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-electronic-dice",
+  "title": "Arduino: electronic dice roller with 7-segment display",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-encoder-motor",
+  "title": "Arduino: read a rotary encoder, position and direction",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ethernet-shield-web-server",
+  "title": "Arduino: Ethernet web server when Wi-Fi is not an option",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-gps-neo-6m",
+  "title": "Arduino: location and time from a NEO-6M GPS module",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-h-bridge-motor",
+  "title": "Arduino: drive a DC motor with the L298N H-bridge",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-hx711-load-cell",
+  "title": "Arduino: build a digital scale with a load cell and HX711",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-i2c-sensors",
+  "title": "Arduino: use I2C to talk to sensors and displays",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-interrupts",
+  "title": "Arduino: hardware interrupts, the right way to react to events",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ir-receiver-remote",
+  "title": "Arduino: decode any IR remote with the IRremote library",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-lcd-i2c",
+  "title": "Arduino: drive a 16x2 LCD display (with I2C backpack)",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-light-follower-robot",
+  "title": "Arduino: build a light-following robot with LDRs",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-line-follower-robot",
+  "title": "Arduino: build a line-following robot",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-membrane-keypad",
+  "title": "Arduino: read a 4x4 membrane keypad with 8 pins",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-memory-game",
+  "title": "Arduino: Simon-says memory game",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-mit-app-inventor-bluetooth",
+  "title": "Arduino: control it from an Android app with MIT App Inventor",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-night-security-light",
+  "title": "Arduino: motion-activated night security light",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-nrf24l01",
+  "title": "Arduino: long-range 2.4 GHz radio links with nRF24L01",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-obstacle-avoidance-robot",
+  "title": "Arduino: build an obstacle-avoiding robot from scratch",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-rcwl-0516-radar",
+  "title": "Arduino: microwave radar motion detection with the RCWL-0516",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-relay-control",
+  "title": "Arduino: control relays for home automation",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-rf-433mhz",
+  "title": "Arduino: receive 433 MHz RF remote signals and replay them",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-rtc-sd-datalogger",
+  "title": "Arduino: datalogger with RTC + SD card for timestamped sensor files",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-servo-motor",
+  "title": "Arduino: control a servo motor",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-smoke-detector-mq2-alarm",
+  "title": "Arduino: build a gas alarm with the MQ-2",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-sound-voice-module",
+  "title": "Arduino: voice control with a DFPlayer or voice-recognition module",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-stepper-motor-uln2003",
+  "title": "Arduino: drive a 28BYJ-48 stepper motor with a ULN2003 driver",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-tcrt5000-line-follower",
+  "title": "Arduino: line-follower with the TCRT5000 array and PID",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-tds-water-quality",
+  "title": "Arduino: read water quality with the TDS module",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-thermocouple-max6675",
+  "title": "Arduino: read high temperatures with a K-type thermocouple and MAX6675",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-tm1637-display",
+  "title": "Arduino: drive a 4-digit display with the TM1637",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-traffic-light-system",
+  "title": "Arduino: a full traffic light with pedestrian button",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-ultrasonic-hcsr04",
+  "title": "Arduino: read an HC-SR04 ultrasonic distance sensor",
+  "tags": ""
+ },
+ {
+  "slug": "arduino-watchdog-timer",
+  "title": "Arduino: the watchdog timer, recover from hangs automatically",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-18650-tp4056",
+  "title": "ESP32: wire a 18650 battery with a TP4056 charge controller",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-74hc595-shift-register",
+  "title": "ESP32: drive a 74HC595 shift register for 8 extra output pins",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-acs712-current",
+  "title": "ESP32: measure DC current with the ACS712 current sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-adc-basics",
+  "title": "ESP32: analog read with the ADC, and why ADC2 is broken on Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ads1115-16bit-adc",
+  "title": "ESP32: read bridge sensors with the ADS1115 in differential mode",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ads1115-external-adc",
+  "title": "ESP32: add precision analog inputs with the ADS1115",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-air-quality-monitor",
+  "title": "ESP32: build an indoor air quality monitor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-anomaly-detection-vibration",
+  "title": "ESP32: motor vibration anomaly detection with MPU6050 and a tiny autoencoder",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-apds9960-gesture",
+  "title": "ESP32: gesture, proximity, and color sensing with the APDS9960",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-bh1750-ambient-light",
+  "title": "ESP32: measure ambient light with the BH1750 lux sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-bh1750",
+  "title": "ESP32: measure ambient light in lux with the BH1750",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ble-central",
+  "title": "ESP32: connect to BLE peripherals with the GATT client pattern",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ble-peripheral",
+  "title": "ESP32: advertise as a BLE peripheral with the GATT server pattern",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-bme280",
+  "title": "ESP32: read a BME280 temperature, humidity, and pressure sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-bme680-gas-air-quality",
+  "title": "ESP32: long-term air quality with the BME680 (baseline tracking over MQTT)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-bme680-gas",
+  "title": "ESP32: environmental sensing with the BME680",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-boot-pins",
+  "title": "ESP32: the boot button and boot pins, what they actually do",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-button-debounce",
+  "title": "ESP32: read buttons and debounce them in software",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-buzzer-tone",
+  "title": "ESP32: drive a piezo buzzer with tone()",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-email-photo",
+  "title": "ESP32-CAM: take and email a photo on motion (SMTP)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-face-detection",
+  "title": "ESP32-CAM: face detection with the onboard model",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-motion-photo-ntfy",
+  "title": "ESP32-CAM: take and send a photo on motion via ntfy",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-multiple-photo-ntfy-variants",
+  "title": "ESP32-CAM: photo delivery patterns over ntfy (attach, caption, thumbnail)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-pan-tilt-servo",
+  "title": "ESP32-CAM: pan and tilt mount with two servos",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-camera-stream-web-server",
+  "title": "ESP32-CAM: live MJPEG streaming web server in the browser",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-captive-portal",
+  "title": "ESP32: set up a captive portal for Wi-Fi configuration",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-cloud-mqtt-brokers",
+  "title": "ESP32: hosted MQTT brokers vs self-hosting",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-current-transformer-sct013",
+  "title": "ESP32: measure whole-house AC current with an SCT-013",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-dac-audio-tones",
+  "title": "ESP32: tones and waveforms from the true DAC",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-deep-sleep",
+  "title": "ESP32: deep sleep and battery life, the honest numbers",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-dev-board-vs-bare-module",
+  "title": "ESP32: dev boards vs bare modules, the right pick for battery projects",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-dht22",
+  "title": "ESP32: read a DHT22 temperature and humidity sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-doorbell-notifier",
+  "title": "ESP32: build a Wi-Fi doorbell that pushes to your phone",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ds18b20",
+  "title": "ESP32: read a DS18B20 temperature sensor with OneWire",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-e-paper-display",
+  "title": "ESP32: drive a low-power e-paper display",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-edge-ai-image-classification",
+  "title": "ESP32-S3: image classification on the camera, no cloud",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-email-smtp-alerts",
+  "title": "ESP32: send email alerts over SMTP, no cloud service",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-esp-mesh",
+  "title": "ESP32: ESP-MESH, a self-healing Wi-Fi network",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-esp-now",
+  "title": "ESP32: ESP-NOW, peer-to-peer messages without a router",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-gpio-basics",
+  "title": "ESP32: GPIO basics, digital read, digital write, and the pull-up trick",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-gps-neo-m8n",
+  "title": "ESP32: location and time from a NEO-M8N GPS module",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-hc-sr04-ultrasonic",
+  "title": "ESP32: read an HC-SR04 ultrasonic distance sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-hlk-pm01",
+  "title": "ESP32: mains power with the HLK-PM01 isolated supply",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-home-assistant-esp-home",
+  "title": "ESP32: connect to Home Assistant two ways (ESPHome and MQTT)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-home-sensor-hub",
+  "title": "ESP32: build a home sensor hub with MQTT and Node-RED",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-http-server-in-depth",
+  "title": "ESP32: HTTP server in depth, routing, JSON APIs, and async handlers",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-https-requests",
+  "title": "ESP32: send HTTPS requests with root CA validation",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-i2c-lcd",
+  "title": "ESP32: drive a 16x2 LCD display with the I2C backpack",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-i2s-audio-out-max98357a",
+  "title": "ESP32: play audio through the MAX98357A I2S amp",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-i2s-microphone-inmp441",
+  "title": "ESP32: record audio with an INMP441 I2S microphone",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-influxdb-timeseries",
+  "title": "ESP32: push readings into InfluxDB over HTTP",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-install-toolchain",
+  "title": "ESP32: install the toolchain the right way",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ir-receiver",
+  "title": "ESP32: receive IR remote signals with the VS1838B",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ir-transmitter",
+  "title": "ESP32: send IR codes with an IR LED",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-jtag-debugging",
+  "title": "ESP32: JTAG debugging with OpenOCD and a logic probe",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-k-type-thermocouple-max6675",
+  "title": "ESP32: read high temperatures with a K-type thermocouple and MAX6675",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-lipo-charging",
+  "title": "ESP32: power with a LiPo battery and TP4056 or MCP73831 charger",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-littlefs-web-server",
+  "title": "ESP32: serve a real web app from LittleFS instead of string-built HTML",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-load-cell-battery-fuel-gauge",
+  "title": "ESP32: read battery voltage and fuel gauge (MAX17048) instead of guessing",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-logic-analyzer",
+  "title": "ESP32: debug with a logic analyzer and protocol decoders",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-lora-gateway",
+  "title": "ESP32: LoRa to MQTT gateway, one-channel bridge from off-grid to Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-lora-peer-to-peer",
+  "title": "ESP32: LoRa peer-to-peer, two boards talking without Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-lvgl-touch-display",
+  "title": "ESP32: build a UI with LVGL on a touch display",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-matter-light",
+  "title": "ESP32: control an LED with Matter over Wi-Fi from Apple Home or Google Home",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-matter-sensor",
+  "title": "ESP32: publish a temperature reading via Matter so Apple Home shows 22.5C",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-max7219-7segment",
+  "title": "ESP32: drive a MAX7219 8-digit 7-segment display",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mcp23017-port-expander",
+  "title": "ESP32: add 16 GPIO pins with the MCP23017 I2C port expander",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mcp3008-spi-adc",
+  "title": "ESP32: add 8 analog inputs over SPI with the MCP3008",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mdns",
+  "title": "ESP32: use mDNS so the chip responds to a friendly name",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-meshtastic-intro",
+  "title": "ESP32 + LoRa: Meshtastic, the off-grid mesh firmware",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mpu6050",
+  "title": "ESP32: read an MPU6050 accelerometer and gyroscope over I2C",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mq2-gas",
+  "title": "ESP32: read an MQ-2 gas sensor (the honest reading)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-mqtt-publish-subscribe",
+  "title": "ESP32: publish MQTT messages to a broker",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ntc-thermistor",
+  "title": "ESP32: read temperature with a $1 NTC thermistor (Steinhart-Hart done simply)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ntfy-notifications",
+  "title": "ESP32: push notifications with ntfy.sh, self-hosted",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ntp-time-sync",
+  "title": "ESP32: sync time over NTP and handle timezones + DST correctly",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-nvs-storage",
+  "title": "ESP32: NVS (Non-Volatile Storage), the right way to persist settings",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-oled-ssd1306",
+  "title": "ESP32: drive an SSD1306 OLED display over I2C",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-oscilloscope-basics",
+  "title": "ESP32: oscilloscope basics, what those waveforms actually mean",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ota-signing",
+  "title": "ESP32: sign OTA firmware updates so attackers cannot push their own",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ota-updates",
+  "title": "ESP32: OTA (over-the-air) firmware updates",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-pir-motion",
+  "title": "ESP32: detect motion with a PIR motion sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-plant-monitor",
+  "title": "ESP32: build a plant monitor with soil moisture and auto-watering",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-pulse-counter-energy-meter",
+  "title": "ESP32: count LED pulses on your utility meter to track kWh",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-pwm-ledc",
+  "title": "ESP32: PWM on every pin with the LEDC peripheral",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-qr-code-scanner",
+  "title": "ESP32-CAM: QR code scanning for access control",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-rcwl-0516-microwave-radar",
+  "title": "ESP32: detect motion through walls with the RCWL-0516 radar",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-relay-module",
+  "title": "ESP32: control a relay module for switching higher-voltage loads",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-remote-control-lirc",
+  "title": "ESP32: one web page to replace five remotes (web IR blaster)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-rfid-rc522",
+  "title": "ESP32: read RFID tags with the RC522",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-rgb-led-strip",
+  "title": "ESP32: drive an addressable RGB LED strip over RMT, the right way",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-robot-base",
+  "title": "ESP32: build a 2WD robot base with motor control",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-rtc-memory",
+  "title": "ESP32: RTC memory, the fast persistent storage that survives deep sleep",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-sd-card-datalogging",
+  "title": "ESP32: log sensor data to a microSD card",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-secure-boot",
+  "title": "ESP32: secure boot and flash encryption, the real product build",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-servo-ledc",
+  "title": "ESP32: drive a hobby servo with LEDC",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-soil-moisture",
+  "title": "ESP32: read a soil moisture sensor (capacitive, not resistive)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-solar-battery",
+  "title": "ESP32: solar + 18650 battery for perpetual projects",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-sound-sensor-analog",
+  "title": "ESP32: read sound level with an analog microphone module",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-st7735-tft-color",
+  "title": "ESP32: draw graphics and text on a color TFT (ST7735/ST7789)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-static-ip-mdns",
+  "title": "ESP32: assign a static IP and reserve it in the router",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-stepper-a4988",
+  "title": "ESP32: drive a NEMA 17 stepper motor with the A4988 driver",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-supercapacitor-backup",
+  "title": "ESP32: supercapacitor backup for graceful power-off",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-tcp-sockets",
+  "title": "ESP32: TCP sockets in depth, the protocol your MQTT rides on",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-tds-water-quality",
+  "title": "ESP32: measure water quality (TDS) with the analog TDS sensor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-thread-border-router",
+  "title": "ESP32-H2: set up a Thread border router, the foundation of Matter-over-Thread",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-timer-interrupts",
+  "title": "ESP32: timer interrupts and why loop() timing drifts",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-tlc5940-pwm-driver",
+  "title": "ESP32: drive a TLC5940 16-channel PWM LED driver",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-tls-in-depth",
+  "title": "ESP32: TLS in depth, root CAs, and validating real certificates",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-touch-pins",
+  "title": "ESP32: use the onboard touch pins as buttons",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-trail-camera",
+  "title": "ESP32: build a solar-powered trail camera",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-transistor-load",
+  "title": "ESP32: switch a high-current load with a 2N2222 transistor",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-uart-two-devices",
+  "title": "ESP32: talk to GPS, GSM, or another MCU over UART2",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-usb-battery",
+  "title": "ESP32: run from a USB battery bank (and why most of them break)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-usb-c-pd-trigger",
+  "title": "ESP32: negotiate USB-C PD voltages with a trigger board",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-wake-word-detection",
+  "title": "ESP32-S3: custom wake word detection with ESP-Skainet, no cloud",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-weather-station",
+  "title": "ESP32: build a weather station that logs to Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-web-server-auth",
+  "title": "ESP32: add login auth to your web server (session cookies, the right way)",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-web-server-sensor-dashboard",
+  "title": "ESP32: serve a sensor dashboard from the chip itself",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-websocket-server",
+  "title": "ESP32: WebSocket server, the right protocol for live dashboards",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-weight-scale-hx711",
+  "title": "ESP32: build a digital scale with a load cell and HX711",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-wifi-connect",
+  "title": "ESP32: connect to Wi-Fi and stay connected",
+  "tags": ""
+ },
+ {
+  "slug": "esp32-ws2812b-neopixels",
+  "title": "ESP32: drive WS2812B addressable LEDs (NeoPixels)",
+  "tags": ""
+ },
+ {
+  "slug": "pico-2-hstx-display",
+  "title": "Pico 2: drive a DVI display over HSTX, the new thing on RP2350",
+  "tags": ""
+ },
+ {
+  "slug": "pico-2-pio-improvements",
+  "title": "Pico 2: PIO state machine improvements on RP2350 vs RP2040",
+  "tags": ""
+ },
+ {
+  "slug": "pico-2-setup",
+  "title": "Pico 2: getting started with the RP2350 and MicroPython",
+  "tags": ""
+ },
+ {
+  "slug": "pico-2-trustzone",
+  "title": "Pico 2: TrustZone on the RP2350, when the secure world matters",
+  "tags": ""
+ },
+ {
+  "slug": "pico-anemometer",
+  "title": "Pico: measure wind speed with an anemometer",
+  "tags": ""
+ },
+ {
+  "slug": "pico-arduino-core",
+  "title": "Pico: program the Pico with the Arduino core (when C++ is the right tool)",
+  "tags": ""
+ },
+ {
+  "slug": "pico-dc-motor-l298n",
+  "title": "Pico: drive DC motors with the L298N",
+  "tags": ""
+ },
+ {
+  "slug": "pico-dht22-micropython",
+  "title": "Pico: read a DHT22 with MicroPython",
+  "tags": ""
+ },
+ {
+  "slug": "pico-email-smtp",
+  "title": "Pico W: send email alerts over SMTP",
+  "tags": ""
+ },
+ {
+  "slug": "pico-i2c-micropython",
+  "title": "Pico: I2C in depth with MicroPython, scanners and bus recovery",
+  "tags": ""
+ },
+ {
+  "slug": "pico-internal-temp-sensor",
+  "title": "",
+  "tags": ""
+ },
+ {
+  "slug": "pico-led-micropython",
+  "title": "Pico: blink the onboard LED with MicroPython (the 5-minute start)",
+  "tags": ""
+ },
+ {
+  "slug": "pico-micropython-setup",
+  "title": "Pico: get started with MicroPython on the Raspberry Pi Pico",
+  "tags": ""
+ },
+ {
+  "slug": "pico-microsd-datalogger",
+  "title": "Pico: log sensor data to microSD with timestamps",
+  "tags": ""
+ },
+ {
+  "slug": "pico-multitasking-asyncio",
+  "title": "Pico: run multiple tasks with asyncio",
+  "tags": ""
+ },
+ {
+  "slug": "pico-neo-6m-gps",
+  "title": "Pico: GPS location and time with the NEO-6M",
+  "tags": ""
+ },
+ {
+  "slug": "pico-pio-ws2812b",
+  "title": "Pico: use PIO to drive WS2812B LEDs (NeoPixels)",
+  "tags": ""
+ },
+ {
+  "slug": "pico-pwm-micropython",
+  "title": "Pico: PWM in depth with MicroPython, frequencies and duty cycles",
+  "tags": ""
+ },
+ {
+  "slug": "pico-servo-micropython",
+  "title": "Pico: drive a servo motor with MicroPython",
+  "tags": ""
+ },
+ {
+  "slug": "pico-stepper-28byj",
+  "title": "Pico: drive a 28BYJ-48 stepper motor with a ULN2003 driver",
+  "tags": ""
+ },
+ {
+  "slug": "pico-uart-micropython",
+  "title": "Pico: UART serial with MicroPython, talking to other chips",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-async-web",
+  "title": "Pico W: async web server with uasyncio, the modern pattern",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-ble",
+  "title": "Pico W: Bluetooth Low Energy peripheral with MicroPython and aioble",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-mqtt-publish",
+  "title": "Pico W: publish MQTT messages from MicroPython over Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-sensor-web-server",
+  "title": "Pico W: serve a live sensor dashboard over Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-static-ip",
+  "title": "Pico W: set a static IP for a reliable local device",
+  "tags": ""
+ },
+ {
+  "slug": "pico-w-web-server",
+  "title": "Pico W: serve a web page from the chip over Wi-Fi",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-4g-lte-hat",
+  "title": "Raspberry Pi: internet anywhere with a 4G/LTE HAT",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-backups-images",
+  "title": "Raspberry Pi: back up and clone an SD card the safe way",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-camera",
+  "title": "Raspberry Pi: use the Camera Module v3 with libcamera and Picamera2",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-dht22-python",
+  "title": "Raspberry Pi: read a DHT22 with Python and the GPIO pins",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-docker",
+  "title": "Raspberry Pi: install Docker the right way and run multi-service stacks",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-email-alerts",
+  "title": "Raspberry Pi: send email alerts from shell scripts with msmtp",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-flask-api",
+  "title": "Raspberry Pi: build a sensor REST API with Flask",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-ftp-filezilla",
+  "title": "Raspberry Pi: transfer files with FileZilla over SFTP",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-gpio-python",
+  "title": "Raspberry Pi: GPIO with Python and gpiozero, the right way",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-headless-setup",
+  "title": "Raspberry Pi: headless setup without a monitor",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-home-assistant",
+  "title": "Raspberry Pi: install Home Assistant the right way, with backups and automations",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-influxdb-grafana",
+  "title": "Raspberry Pi: time-series dashboards with InfluxDB + Grafana",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-mediapipe-gestures",
+  "title": "Raspberry Pi: gesture recognition with MediaPipe",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-mjpeg-stream",
+  "title": "Raspberry Pi: live camera stream in the browser with Picamera2 MJPEG",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-mosquitto-mqtt-broker",
+  "title": "Raspberry Pi: install and configure Mosquitto MQTT broker",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-node-red-automation",
+  "title": "Raspberry Pi: run Node-RED for visual automations",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-pihole-ad-blocker",
+  "title": "Raspberry Pi: run Pi-hole to block ads network-wide",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-samba-nas",
+  "title": "Raspberry Pi: serve files on your network with Samba",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-sense-hat",
+  "title": "Raspberry Pi: Sense HAT (LEDs, sensors, joystick)",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-sqlite-logging",
+  "title": "Raspberry Pi: log sensor data to SQLite and query it",
+  "tags": ""
+ },
+ {
+  "slug": "raspberry-pi-wireguard",
+  "title": "Raspberry Pi: WireGuard VPN with PiVPN, your own private tunnel",
+  "tags": ""
+ }
+]
